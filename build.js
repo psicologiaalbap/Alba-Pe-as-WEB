@@ -73,7 +73,10 @@ const posts = fs.readdirSync(path.join(ROOT, 'content/blog')).filter(d => fs.exi
 }).filter(p => !p.draft).sort((a, b) => b.date.localeCompare(a.date));
 
 /* ---------- peces visuals ---------- */
-const LOGO = fs.readFileSync(path.join(ROOT, 'src/assets/img/logo/simbol-tija.svg'), 'utf8').replace('<svg ', '<svg class="logo-mark" aria-hidden="true" ').replace(/role="img" aria-label="[^"]*"/, '');
+const LOGO_RAW = fs.readFileSync(path.join(ROOT, 'src/assets/img/logo/simbol-tija.svg'), 'utf8').replace('<svg ', '<svg class="logo-mark" aria-hidden="true" ').replace(/role="img" aria-label="[^"]*"/, '');
+const LOGO = LOGO_RAW;
+const MARK = LOGO_RAW.replace('class="logo-mark"', 'class="logo-mark kicker-mark"');
+const kick = k => `<p class="kicker">${MARK}${esc(k)}</p>`;
 const ICONS = {
   seed: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32" /><path d="M24 40v-6" /><ellipse cx="24" cy="31" rx="6" ry="3.5" class="fill-soft"/></svg>',
   sprout: '<svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32" /><path d="M24 40V24" /><path d="M24 28c0-6-5-9-11-9 0 6 5 9 11 9Z" class="fill-soft"/><path d="M24 25c0-5 4-8 10-8 0 5-4 8-10 8Z" class="fill-soft"/></svg>',
@@ -129,7 +132,7 @@ ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</scri
 <body class="${bodyClass}">
 <a class="skip" href="#main">${esc(t.nav.skip)}</a>
 <header class="site-header" data-header>
-  <a class="brand" href="${homeHref}" aria-label="${esc(site.name)} · ${esc(t.nav.home)}"><span class="wordmark">Alba Peñas</span></a>
+  <a class="brand" href="${homeHref}" aria-label="${esc(site.name)} · ${esc(t.nav.home)}">${LOGO}<span class="wordmark">Alba Peñas</span></a>
   <div class="header-actions">
     <nav class="lang-mini" aria-label="${esc(t.nav.language)}">${langLinks}</nav>
     <a class="btn btn-small btn-header" href="${sec('contact')}">${esc(t.nav.book)}</a>
@@ -157,7 +160,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="brand" href="${homeHref}"><span class="wordmark wordmark--big">Alba Peñas</span></a>
+      <a class="brand" href="${homeHref}">${LOGO.replace('class="logo-mark"', 'class="logo-mark logo-mark--big"')}<span class="wordmark wordmark--big">Alba Peñas</span></a>
       <p>${esc(t.footer.role)} · Col. ${site.colegiada}<br>${esc(t.footer.tagline)}</p>
     </div>
     <div>
@@ -185,17 +188,17 @@ ${body}
 function home(l) {
   const t = T[l], current = langBase(l), u = linker(current);
   const alternates = Object.fromEntries(LANGS.map(x => [x, langBase(x)]));
-  const kicker = k => `<p class="kicker">${esc(k)}</p>`;
+  const kicker = kick;
   const latest = posts.filter(p => p.tr[l]).slice(0, 3);
   const photoAlba = site.photoAlba
     ? `<img class="about-photo" src="${u(site.photoAlba)}" alt="Alba Peñas" loading="lazy">`
-    : `<div class="about-photo about-photo--pending" role="img" aria-label="${esc(t.about.photoPending)}"><img src="${u('/assets/img/logo/simbol-tija.svg')}" alt=""><span class="hand">${esc(t.about.photoPending)}</span></div>`;
+    : `<div class="about-photo about-photo--pending" role="img" aria-label="${esc(t.about.photoPending)}"><img src="${u('/assets/img/logo/simbol-invers.svg')}" alt=""><span class="hand">${esc(t.about.photoPending)}</span></div>`;
 
   const body = `
 <section class="hero" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
-      <p class="kicker">${esc(t.hero.kicker)}</p>
+      ${kick(t.hero.kicker)}
       <h1>${rich(t.hero.title)}</h1>
       <p class="lead">${esc(t.hero.lead)}</p>
       <div class="hero-ctas"><a class="btn" href="#contact">${esc(t.hero.cta1)} ${ARROW}</a><a class="btn btn-ghost-dark" href="#about">${esc(t.hero.cta2)}</a></div>
@@ -404,7 +407,7 @@ function blogIndex(l) {
   const t = T[l], current = pagePath(l, 'blog'), u = linker(current);
   const alternates = Object.fromEntries(LANGS.map(x => [x, pagePath(x, 'blog')]));
   const list = posts.filter(p => p.tr[l]);
-  const body = `<section class="page-hero"><div class="wrap"><p class="kicker">${esc(t.blog.kicker)}</p><h1>${rich(t.blog.title)}</h1><p class="lead">${esc(t.blog.lead)}</p></div></section>
+  const body = `<section class="page-hero"><div class="wrap">${kick(t.blog.kicker)}<h1>${rich(t.blog.title)}</h1><p class="lead">${esc(t.blog.lead)}</p></div></section>
 <section class="section"><div class="wrap"><div class="post-grid">${list.map(p => postCard(p, l, u)).join('')}</div></div></section>`;
   write(current + 'index.html', layout({ l, current, title: t.meta.blogTitle, description: t.meta.blogDescription, alternates, body,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'Blog', name: t.meta.blogTitle, url: site.siteUrl + current, inLanguage: l }] }));
@@ -416,7 +419,7 @@ function blogPost(p, l) {
   const others = posts.filter(o => o !== p && o.tr[l]).slice(0, 2);
   const body = `<article class="post">
   <header class="post-hero">
-    <div class="wrap narrow"><a class="back" href="${u(pagePath(l, 'blog'))}">← ${esc(t.blog.back)}</a><h1>${esc(tr.title)}</h1><p class="post-meta"><time datetime="${p.date}">${fmtDate(p.date, l)}</time> · ${p.minutes} ${esc(t.blog.minutes)} · Alba Peñas</p></div>
+    <div class="wrap narrow"><a class="back" href="${u(pagePath(l, 'blog'))}">← ${esc(t.blog.back)}</a>${kick(t.blog.kicker)}<h1>${esc(tr.title)}</h1><p class="post-meta"><time datetime="${p.date}">${fmtDate(p.date, l)}</time> · ${p.minutes} ${esc(t.blog.minutes)} · Alba Peñas</p></div>
     <figure class="wrap post-hero-media framed">${img(u, p.image, tr.alt || '', '', '(min-width: 900px) 1100px, 100vw', true)}</figure>
   </header>
   <div class="wrap narrow prose">${tr.html}</div>
@@ -435,7 +438,7 @@ function simplePage(l, key, file) {
   const t = T[l], current = pagePath(l, key), u = linker(current);
   const alternates = Object.fromEntries(LANGS.map(x => [x, pagePath(x, key)]));
   const { data, body } = parseFront(fill(fs.readFileSync(path.join(ROOT, 'content/legal', `${file}.${l}.md`), 'utf8'), l));
-  const html = `<section class="page-hero page-hero--small"><div class="wrap narrow"><h1>${esc(data.title)}</h1></div></section><section class="section section--tight"><div class="wrap narrow prose">${marked.parse(body)}</div></section>`;
+  const html = `<section class="page-hero page-hero--small"><div class="wrap narrow">${kick(site.name)}<h1>${esc(data.title)}</h1></div></section><section class="section section--tight"><div class="wrap narrow prose">${marked.parse(body)}</div></section>`;
   write(current + 'index.html', layout({ l, current, title: `${data.title} · ${site.name}`, description: data.description, alternates, body: html, bodyClass: 'is-legal' }));
 }
 

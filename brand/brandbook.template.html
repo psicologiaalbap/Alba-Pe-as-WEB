@@ -26,7 +26,8 @@ h3 { font-size: 1.15rem; }
 h2 em, h3 em, .c { font-family: var(--cursiva); font-weight: 400; font-style: normal; color: var(--oliva); font-size: 1.08em; }
 p { margin: 0 0 1em; max-width: 65ch; }
 .eyebrow { display: flex; align-items: center; gap: 10px; font-size: .78rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; color: var(--oliva); margin-bottom: 1em; }
-.eyebrow::before { content: ""; width: 22px; height: 3px; border-radius: 2px; background: currentColor; }
+.eyebrow::before { content: ""; width: 22px; height: 22px; margin-top: -4px; background: url("{{SVGURI:tija}}") center / contain no-repeat; }
+.matcha .eyebrow::before { background-image: url("{{SVGURI:inv}}"); }
 .matcha .eyebrow { color: var(--ink); }
 .lead { font-size: 1.15rem; color: var(--muted); }
 .grid { display: grid; gap: 18px; }
@@ -232,13 +233,18 @@ td .dot { display: inline-block; width: 18px; height: 18px; border-radius: 50%; 
 
 <section class="band palido">
   <div class="in">
-    <p class="eyebrow">Símbolo secundario</p>
+    <p class="eyebrow">Símbolo</p>
     <h2>Un bambú <em>sencillo</em></h2>
-    <p class="lead">El logotipo es tu nombre en cursiva. El bambú lo acompaña solo donde el nombre no cabe: favicon de la web, foto de perfil, sellos y detalles. Tallo en matcha, hojas en ink y oliva, y los nudos como huecos para que se lea incluso a 16 px.</p>
+    <p class="lead">El logotipo es tu nombre en cursiva y el bambú lo acompaña: delante del nombre en la cabecera y el pie de la web, en el eyebrow de cada sección, en el favicon y en la foto de perfil. Tallo en matcha, hojas en ink y oliva, y los nudos como huecos para que se lea incluso a 16 px. Sobre matcha o pistacho, el tallo pasa a verde pálido.</p>
     <div class="grid g3" style="margin-top:22px">
       <div class="card" style="padding:0;overflow:hidden"><div class="sym" style="background:var(--crema)">{{SVG:tija}}</div><div style="padding:14px 18px"><b>Color</b><br><small style="color:var(--muted)">Sobre crema, blanco, verde pálido y beiges.</small></div></div>
       <div class="card" style="padding:0;overflow:hidden"><div class="sym" style="background:var(--matcha)">{{SVG:inv}}</div><div style="padding:14px 18px"><b>Sobre verde</b><br><small style="color:var(--muted)">Tallo verde pálido sobre matcha o pistacho.</small></div></div>
       <div class="card" style="padding:0;overflow:hidden"><div class="sym" style="background:var(--blanco)">{{SVG:mono}}</div><div style="padding:14px 18px"><b>Una tinta</b><br><small style="color:var(--muted)">En ink, para sellos y documentos.</small></div></div>
+    </div>
+    <div class="grid g3" style="margin-top:18px">
+      <div class="card" style="display:flex;align-items:center;gap:8px;justify-content:center;background:var(--crema)"><span style="width:44px;display:block">{{SVG:tija}}</span><span class="c" style="font-size:2rem">Alba Peñas</span></div>
+      <div class="card" style="display:flex;align-items:center;gap:8px;justify-content:center;background:var(--matcha)"><span style="width:44px;display:block">{{SVG:inv}}</span><span class="c" style="font-size:2rem;color:var(--ink)">Alba Peñas</span></div>
+      <div class="card" style="display:flex;align-items:center;justify-content:center;background:var(--cafe)"><span class="eyebrow" style="margin:0;color:var(--ink)">Contacto</span></div>
     </div>
     <div class="sizes">
       <div><span style="width:16px">{{SVG:fav}}</span>16 px · pestaña</div>
@@ -254,9 +260,10 @@ td .dot { display: inline-block; width: 18px; height: 18px; border-radius: 50%; 
     <p class="eyebrow">Web</p>
     <h2>La web, con las mismas <em>reglas</em></h2>
     <div class="grid g2" style="margin-top:20px;align-items:start">
-      <div class="web"><div class="bar"><span class="c">Alba Peñas</span><span>Sobre mí · Terapia · Contacto</span></div><div class="hero"><div><h4>Un espacio para hablar con <em>calma</em></h4><p style="font-size:.85rem;color:var(--muted)">Psicóloga General Sanitaria · Gavà y online</p><span class="btn">Pide tu primera cita</span></div>{{IMG:hero-bosc}}</div></div>
+      <div class="web"><div class="bar"><span style="display:flex;align-items:center;gap:6px"><span style="width:26px;display:block">{{SVG:tija}}</span><span class="c">Alba Peñas</span></span><span>Sobre mí · Terapia · Contacto</span></div><div class="hero"><div><h4>Un espacio para hablar con <em>calma</em></h4><p style="font-size:.85rem;color:var(--muted)">Psicóloga General Sanitaria · Gavà y online</p><span class="btn">Pide tu primera cita</span></div>{{IMG:hero-bosc}}</div></div>
       <div><ul class="list">
-        <li>Cabecera en crema con el nombre en cursiva oliva; inicio en verde pálido.</li>
+        <li>Cabecera en crema con el bambú y el nombre en cursiva oliva; inicio en verde pálido.</li>
+        <li>Cada sección empieza con un eyebrow con el bambú pequeño, que cambia de color según el fondo.</li>
         <li>Botones redondos en matcha con texto ink. Nunca texto blanco.</li>
         <li>Cada título lleva una palabra en cursiva (en los cuatro idiomas).</li>
         <li>Secciones que alternan crema, verde pálido, matcha, arena y café con leche; contacto en café con leche con caja crema, pie en matcha.</li>

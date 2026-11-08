@@ -18,7 +18,7 @@ Web estàtica i multilingüe (català per defecte, castellà, anglès i francès
 | Estils (colors, tipografies) | `src/assets/css/style.css` (variables a `:root`) |
 | Interaccions | `src/assets/js/main.js` |
 | Fotos | `src/assets/img/photos/<nom>-800.webp` i `<nom>-1600.webp` |
-| Logo | El logo és el nom «Alba Peñas» en cursiva (Courgette amb la L de Kaushan). El bambú és un símbol secundari: `src/assets/img/logo/` (`simbol-tija.svg` color, `simbol-invers.svg` sobre verd, `simbol-mono.svg` una tinta, `favicon.svg`) |
+| Logo | El logo és el nom «Alba Peñas» en cursiva (Courgette amb la L de Kaushan). El bambú l'acompanya a la capçalera, al peu i a l'eyebrow de cada secció (canvia de color sol segons el fons): `src/assets/img/logo/` (`simbol-tija.svg` color, `simbol-invers.svg` sobre verd, `simbol-mono.svg` una tinta, `favicon.svg`) |
 | Manual de marca d'Alba (la referència que mana) | `brand/Manual-de-marca-Alba-original.pdf` |
 | Generador | `build.js` |
 | Brandbook web + PDF | `brand/brandbook.template.html` → `python3 brand/build-brandbook.py` (HTML) i `node brand/build-pdf.js` (PDF) |

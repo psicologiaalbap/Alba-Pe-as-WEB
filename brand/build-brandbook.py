@@ -6,6 +6,10 @@ svgs = {'tija': 'simbol-tija', 'inv': 'simbol-invers', 'mono': 'simbol-mono', 'f
 def svg(m):
     s = open(os.path.join(root, 'src/assets/img/logo', svgs[m.group(1)] + '.svg')).read()
     return re.sub(r'role="img" aria-label="[^"]*"', 'aria-hidden="true"', s)
+def svguri(m):
+    data = open(os.path.join(root, 'src/assets/img/logo', svgs[m.group(1)] + '.svg'), 'rb').read()
+    return 'data:image/svg+xml;base64,' + base64.b64encode(data).decode()
+t = re.sub(r'\{\{SVGURI:(\w+)\}\}', svguri, t)
 t = re.sub(r'\{\{SVG:(\w+)\}\}', svg, t)
 def img(m):
     n = m.group(1); folder = 'consulta' if n.startswith('consulta') else 'photos'
