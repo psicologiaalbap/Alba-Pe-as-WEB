@@ -30,6 +30,8 @@ marked.setOptions({ gfm: true });
 
 /* ---------- utilitats ---------- */
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const rich = s => esc(s).replace(/\*([^*]+)\*/g, '<em class="cursiva">$1</em>');
+const plain = s => String(s ?? '').replace(/\*/g, '');
 const write = (rel, content) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, content); };
 const copyDir = (src, dst) => { fs.mkdirSync(dst, { recursive: true }); for (const e of fs.readdirSync(src, { withFileTypes: true })) { const s = path.join(src, e.name), d = path.join(dst, e.name); e.isDirectory() ? copyDir(s, d) : fs.copyFileSync(s, d); } };
 const langBase = l => (l === DEFAULT ? '/' : `/${l}/`);
@@ -116,18 +118,18 @@ ${alternates[DEFAULT] ? `<link rel="alternate" hreflang="x-default" href="${site
 <meta property="og:image" content="${og}">
 <meta property="og:locale" content="${t.locale}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#2F4A3A">
+<meta name="theme-color" content="#A7BF7E">
 <link rel="icon" href="${u('/assets/img/logo/favicon.svg')}" type="image/svg+xml">
 <link rel="apple-touch-icon" href="${u('/assets/img/logo/apple-touch-icon.png')}">
-<link rel="preload" href="${u('/assets/fonts/fraunces-latin-full-normal.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${u('/assets/fonts/figtree-latin-wght-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${u('/assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${u('/assets/fonts/courgette-latin-400-normal.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${u('/assets/css/style.css')}?v=${VERSION}">
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 </head>
 <body class="${bodyClass}">
 <a class="skip" href="#main">${esc(t.nav.skip)}</a>
 <header class="site-header" data-header>
-  <a class="brand" href="${homeHref}" aria-label="${esc(site.name)} · ${esc(t.nav.home)}">${LOGO}<span class="brand-name">Alba Peñas<small>${l === 'en' ? 'Psychology' : l === 'fr' ? 'Psychologie' : l === 'es' ? 'Psicología' : 'Psicologia'}</small></span></a>
+  <a class="brand" href="${homeHref}" aria-label="${esc(site.name)} · ${esc(t.nav.home)}"><span class="wordmark">Alba Peñas</span></a>
   <div class="header-actions">
     <nav class="lang-mini" aria-label="${esc(t.nav.language)}">${langLinks}</nav>
     <a class="btn btn-small btn-header" href="${sec('contact')}">${esc(t.nav.book)}</a>
@@ -138,7 +140,7 @@ ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</scri
   <div class="menu-inner">
     <nav class="menu-nav" aria-label="${esc(t.nav.menu)}"><ol>${menuItems}</ol></nav>
     <aside class="menu-aside">
-      <figure class="menu-preview" aria-hidden="true"><img data-menu-preview src="${u('/assets/img/photos/brots-800.webp')}" alt=""><figcaption>${esc(t.bamboo.quote)}</figcaption></figure>
+      <figure class="menu-preview" aria-hidden="true"><img data-menu-preview src="${u('/assets/img/photos/brots-800.webp')}" alt=""><figcaption>${esc(plain(t.bamboo.quote))}</figcaption></figure>
       <div class="menu-meta">
         <a href="${u(pagePath(l, 'blog'))}">${esc(t.nav.blog)} ${ARROW}</a>
         <a href="mailto:${site.email}">${MAIL}${site.email}</a>
@@ -155,11 +157,11 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="brand brand-light" href="${homeHref}">${LOGO}<span class="brand-name">Alba Peñas<small>${l === 'en' ? 'Psychology' : l === 'fr' ? 'Psychologie' : l === 'es' ? 'Psicología' : 'Psicologia'}</small></span></a>
-      <p class="hand">${esc(t.footer.tagline)}</p>
+      <a class="brand" href="${homeHref}"><span class="wordmark wordmark--big">Alba Peñas</span></a>
+      <p>${esc(t.footer.role)} · Col. ${site.colegiada}<br>${esc(t.footer.tagline)}</p>
     </div>
     <div>
-      <p><strong>${esc(site.legalName)}</strong><br>${esc(t.footer.role)} · Col. ${site.colegiada} (COPC)<br>${esc(t.footer.collab)}<br>${esc(t.footer.online)}</p>
+      <p><strong>${esc(site.legalName)}</strong><br>COPC · Col. ${site.colegiada}<br>${esc(t.footer.collab)}<br>${esc(t.footer.online)}</p>
     </div>
     <div class="footer-links">
       <a href="mailto:${site.email}">${MAIL}${site.email}</a>
@@ -183,7 +185,7 @@ ${body}
 function home(l) {
   const t = T[l], current = langBase(l), u = linker(current);
   const alternates = Object.fromEntries(LANGS.map(x => [x, langBase(x)]));
-  const kicker = (k, n) => `<p class="kicker"><span class="kicker-num">${n}</span>${esc(k)}</p>`;
+  const kicker = k => `<p class="kicker">${esc(k)}</p>`;
   const latest = posts.filter(p => p.tr[l]).slice(0, 3);
   const photoAlba = site.photoAlba
     ? `<img class="about-photo" src="${u(site.photoAlba)}" alt="Alba Peñas" loading="lazy">`
@@ -191,33 +193,34 @@ function home(l) {
 
   const body = `
 <section class="hero" id="top">
-  <div class="hero-media">${img(u, 'hero-bosc', '', 'hero-img', '100vw', true)}</div>
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
-      <p class="kicker kicker-light">${esc(t.hero.kicker)}</p>
-      <h1>${t.hero.title}</h1>
+      <p class="kicker">${esc(t.hero.kicker)}</p>
+      <h1>${rich(t.hero.title)}</h1>
       <p class="lead">${esc(t.hero.lead)}</p>
-      <div class="hero-ctas"><a class="btn" href="#contact">${esc(t.hero.cta1)} ${ARROW}</a><a class="btn btn-ghost" href="#about">${esc(t.hero.cta2)}</a></div>
+      <div class="hero-ctas"><a class="btn" href="#contact">${esc(t.hero.cta1)} ${ARROW}</a><a class="btn btn-ghost-dark" href="#about">${esc(t.hero.cta2)}</a></div>
     </div>
-    <div class="mood reveal" data-mood>
+    <div class="hero-side reveal">
+      <figure class="hero-photo framed">${img(u, 'hero-bosc', '', 'hero-img', '(min-width: 900px) 40vw, 100vw', true)}</figure>
+    <div class="mood" data-mood>
       <p class="mood-q">${esc(t.hero.moodQ)}</p>
       <p class="mood-hint">${esc(t.hero.moodHint)}</p>
-      <div class="mood-chips" role="group" aria-label="${esc(t.hero.moodQ)}">${t.hero.moods.map((m, i) => `<button type="button" class="chip" aria-pressed="false" data-msg="${esc(m.msg)}" style="--c:var(--dot-${i + 1})">${esc(m.label)}</button>`).join('')}</div>
+      <div class="mood-chips" role="group" aria-label="${esc(t.hero.moodQ)}">${t.hero.moods.map((m, i) => `<button type="button" class="chip" aria-pressed="false" data-msg="${esc(m.msg)}" style="--c:var(--dot-${(i % 4) + 1})">${esc(m.label)}</button>`).join('')}</div>
       <p class="mood-msg" aria-live="polite" data-mood-msg></p>
     </div>
+    </div>
   </div>
-  <a class="scroll-cue" href="#about" aria-label="${esc(t.nav.about)}"><span></span></a>
-</section>
+  </section>
 
 <section class="section about" id="about">
   <div class="wrap about-grid">
     <div class="about-visual reveal">
       ${photoAlba}
-      <ul class="badges">${t.about.badges.map((b, i) => `<li style="--c:var(--dot-${i + 1})">${esc(b)}</li>`).join('')}</ul>
+      <ul class="badges">${t.about.badges.map((b, i) => `<li style="--c:var(--dot-${(i % 4) + 1})">${esc(b)}</li>`).join('')}</ul>
     </div>
     <div class="about-copy">
       ${kicker(t.about.kicker, '01')}
-      <h2 class="reveal">${esc(t.about.title)}<span class="wave" aria-hidden="true">🌿</span></h2>
+      <h2 class="reveal">${rich(t.about.title)}</h2>
       ${t.about.paragraphs.map(p => `<p class="reveal">${esc(p)}</p>`).join('')}
       <div class="tabs reveal" data-tabs>
         <div class="tab-list" role="tablist">${t.about.tabs.map((tab, i) => `<button role="tab" type="button" id="tab-${tab.id}" aria-controls="panel-${tab.id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}">${esc(tab.label)}</button>`).join('')}<span class="tab-ink" aria-hidden="true"></span></div>
@@ -229,17 +232,16 @@ function home(l) {
 
 <section class="bamboo-quote">
   <div class="wrap">
-    <div class="bamboo-grow" aria-hidden="true" data-grow><i></i><i></i><i></i><i></i><i></i></div>
-    <blockquote class="reveal"><p>${esc(t.bamboo.quote)}</p><footer class="hand">${esc(t.bamboo.sign)}</footer></blockquote>
+        <blockquote class="reveal"><span class="quote-mark" aria-hidden="true">“</span><p>${rich(t.bamboo.quote)}</p><footer class="cursiva">${esc(t.bamboo.sign)}</footer></blockquote>
   </div>
 </section>
 
 <section class="section services" id="services">
   <div class="wrap">
-    <div class="section-head">${kicker(t.services.kicker, '02')}<h2 class="reveal">${esc(t.services.title)}</h2><p class="lead reveal">${esc(t.services.lead)}</p></div>
+    <div class="section-head">${kicker(t.services.kicker, '02')}<h2 class="reveal">${rich(t.services.title)}</h2><p class="lead reveal">${esc(t.services.lead)}</p></div>
     <div class="mode-cards">${t.services.cards.map(c => `
       <article class="mode-card reveal" data-tilt>
-        <div class="mode-media">${img(u, c.img, '', '', '(min-width: 900px) 45vw, 100vw')}</div>
+        <div class="mode-media framed">${img(u, c.img, '', '', '(min-width: 900px) 45vw, 100vw')}</div>
         <div class="mode-body"><span class="tag">${esc(c.tag)}</span><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></div>
       </article>`).join('')}
     </div>
@@ -249,11 +251,10 @@ function home(l) {
 </section>
 
 <section class="section areas" id="areas">
-  <div class="areas-bg">${img(u, 'fulles', '', '', '100vw')}</div>
-  <div class="wrap">
-    <div class="section-head section-head--light">${kicker(t.areas.kicker, '03')}<h2 class="reveal">${esc(t.areas.title)}</h2><p class="lead reveal">${esc(t.areas.lead)}</p></div>
+    <div class="wrap">
+    <div class="section-head">${kicker(t.areas.kicker, '03')}<h2 class="reveal">${rich(t.areas.title)}</h2><p class="lead reveal">${esc(t.areas.lead)}</p></div>
     <div class="areas-box" data-areas>
-      <div class="area-chips" role="tablist" aria-label="${esc(t.areas.kicker)}">${t.areas.items.map((a, i) => `<button type="button" role="tab" class="area-chip" aria-selected="${i === 0}" aria-controls="area-panel" data-text="${esc(a.text)}" style="--c:var(--dot-${(i % 5) + 1})">${esc(a.name)}</button>`).join('')}</div>
+      <div class="area-chips" role="tablist" aria-label="${esc(t.areas.kicker)}">${t.areas.items.map((a, i) => `<button type="button" role="tab" class="area-chip" aria-selected="${i === 0}" aria-controls="area-panel" data-text="${esc(a.text)}" style="--c:var(--dot-${(i % 4) + 1})">${esc(a.name)}</button>`).join('')}</div>
       <div class="area-panel" id="area-panel" role="tabpanel" aria-live="polite"><h3 data-area-title>${esc(t.areas.items[0].name)}</h3><p data-area-text>${esc(t.areas.items[0].text)}</p></div>
     </div>
   </div>
@@ -261,7 +262,7 @@ function home(l) {
 
 <section class="section process" id="process">
   <div class="wrap">
-    <div class="section-head">${kicker(t.process.kicker, '04')}<h2 class="reveal">${esc(t.process.title)}</h2></div>
+    <div class="section-head">${kicker(t.process.kicker, '04')}<h2 class="reveal">${rich(t.process.title)}</h2></div>
     <ol class="steps" data-steps><span class="steps-line" aria-hidden="true"><span data-steps-fill></span></span>${t.process.steps.map((s, i) => `<li class="step reveal" style="--d:${i}"><span class="step-node">${i + 1}</span><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p></li>`).join('')}</ol>
     <p class="center reveal"><a class="btn" href="#contact">${esc(t.hero.cta1)} ${ARROW}</a></p>
   </div>
@@ -269,11 +270,11 @@ function home(l) {
 
 <section class="section space" id="space">
   <div class="wrap space-head">
-    <div>${kicker(t.space.kicker, '05')}<h2 class="reveal">${esc(t.space.title)}</h2></div>
+    <div>${kicker(t.space.kicker, '05')}<h2 class="reveal">${rich(t.space.title)}</h2></div>
     <p class="reveal">${esc(t.space.text)}</p>
   </div>
-  <div class="gallery" data-gallery tabindex="0" aria-label="${esc(t.space.title)}">
-    ${t.space.alts.map((a, i) => `<figure class="gallery-item">${img(u, `consulta-${i + 1}`, a, '', '(min-width: 900px) 40vw, 80vw', false, 'consulta')}</figure>`).join('')}
+  <div class="gallery" data-gallery tabindex="0" aria-label="${esc(plain(t.space.title))}">
+    ${t.space.alts.map((a, i) => `<figure class="gallery-item framed">${img(u, `consulta-${i + 1}`, a, '', '(min-width: 900px) 40vw, 80vw', false, 'consulta')}</figure>`).join('')}
   </div>
   <div class="wrap gallery-progress" aria-hidden="true"><span data-gallery-bar></span></div>
 </section>
@@ -282,7 +283,7 @@ function home(l) {
   <div class="wrap breathe-grid">
     <div>
       ${kicker(t.breathe.kicker, '06')}
-      <h2 class="reveal">${esc(t.breathe.title)}</h2>
+      <h2 class="reveal">${rich(t.breathe.title)}</h2>
       <p class="reveal">${esc(t.breathe.text)}</p>
       <button type="button" class="btn" data-breathe-btn>${esc(t.breathe.start)}</button>
     </div>
@@ -296,7 +297,7 @@ function home(l) {
 
 <section class="section reviews" id="reviews">
   <div class="wrap">
-    <div class="section-head">${kicker(t.reviews.kicker, '07')}<h2 class="reveal">${esc(t.reviews.title)}</h2></div>
+    <div class="section-head">${kicker(t.reviews.kicker, '07')}<h2 class="reveal">${rich(t.reviews.title)}</h2></div>
     <div class="carousel reveal" data-carousel>
       <div class="carousel-track">${t.reviews.items.map((r, i) => `
         <figure class="review" ${i ? 'aria-hidden="true"' : ''}><span class="review-mark" aria-hidden="true">“</span><blockquote><p>${esc(r.text)}</p></blockquote><figcaption><span class="stars" aria-label="5/5">★★★★★</span> ${esc(r.author)}</figcaption></figure>`).join('')}
@@ -313,7 +314,7 @@ function home(l) {
 
 <section class="section blog-preview" id="blog">
   <div class="wrap">
-    <div class="section-head">${kicker(t.blog.kicker, '08')}<h2 class="reveal">${esc(t.blog.title)}</h2><p class="lead reveal">${esc(t.blog.lead)}</p></div>
+    <div class="section-head">${kicker(t.blog.kicker, '08')}<h2 class="reveal">${rich(t.blog.title)}</h2><p class="lead reveal">${esc(t.blog.lead)}</p></div>
     <div class="post-grid">${latest.map(p => postCard(p, l, u)).join('')}</div>
     <p class="center"><a class="btn btn-ghost-dark" href="${u(pagePath(l, 'blog'))}">${esc(t.blog.all)} ${ARROW}</a></p>
   </div>
@@ -323,12 +324,13 @@ function home(l) {
   <div class="wrap insta-grid">
     <div>
       ${kicker(t.instagram.kicker, '♥')}
-      <h2 class="reveal">${esc(t.instagram.title)}</h2>
+      <h2 class="reveal">${rich(t.instagram.title)}</h2>
       <p class="reveal">${esc(t.instagram.text)}</p>
       <a class="btn" href="https://www.instagram.com/${site.instagram}/" target="_blank" rel="noopener">${IG} ${esc(t.instagram.cta)}</a>
     </div>
     <div class="insta-card reveal" data-insta>
       <div class="insta-head"><span class="insta-avatar">${LOGO}</span><div><strong>@${site.instagram}</strong><small>Alba Peñas · ${esc(t.footer.role)}</small></div></div>
+      <div class="insta-highlights" aria-hidden="true"><span style="--c:var(--matcha)">Hola</span><span style="--c:var(--almendra)">Info</span><span style="--c:var(--pistacho)">Tips</span><span style="--c:var(--cafe)">Cita</span></div>
       <div class="insta-grid-ph">${['brots', 'calma', 'diari', 'llac', 'arbre', 'mans'].map(n => `<span>${img(u, n, '', '', '200px')}</span>`).join('')}</div>
       ${site.beholdFeedId ? `<button type="button" class="btn btn-small" data-insta-load>${esc(t.instagram.load)}</button><p class="note">${esc(t.instagram.consent)}</p>` : ''}
     </div>
@@ -337,7 +339,7 @@ function home(l) {
 
 <section class="section faq" id="faq">
   <div class="wrap faq-grid">
-    <div>${kicker(t.faq.kicker, '09')}<h2 class="reveal">${esc(t.faq.title)}</h2></div>
+    <div>${kicker(t.faq.kicker, '09')}<h2 class="reveal">${rich(t.faq.title)}</h2></div>
     <div class="faq-list">${t.faq.items.map(f => `<details class="reveal"><summary>${esc(f.q)}<span class="faq-ico" aria-hidden="true"></span></summary><div><p>${esc(f.a)}</p></div></details>`).join('')}</div>
   </div>
 </section>
@@ -346,7 +348,7 @@ function home(l) {
   <div class="wrap contact-grid">
     <div class="contact-copy">
       ${kicker(t.contact.kicker, '10')}
-      <h2 class="reveal">${esc(t.contact.title)}</h2>
+      <h2 class="reveal">${rich(t.contact.title)}</h2>
       <p class="lead reveal">${esc(t.contact.lead)}</p>
       <ul class="contact-direct">
         <li><a href="mailto:${site.email}">${MAIL}${site.email}</a></li>
@@ -385,7 +387,7 @@ function home(l) {
   }, { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.siteUrl + langBase(l), inLanguage: l },
   { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.items.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }];
 
-  write(current + 'index.html', layout({ l, current, title: t.meta.title, description: t.meta.description, alternates, body, jsonld, isHome: true, bodyClass: 'is-home dark-hero' }));
+  write(current + 'index.html', layout({ l, current, title: t.meta.title, description: t.meta.description, alternates, body, jsonld, isHome: true, bodyClass: 'is-home' }));
 }
 
 function postCard(p, l, u) {
@@ -402,7 +404,7 @@ function blogIndex(l) {
   const t = T[l], current = pagePath(l, 'blog'), u = linker(current);
   const alternates = Object.fromEntries(LANGS.map(x => [x, pagePath(x, 'blog')]));
   const list = posts.filter(p => p.tr[l]);
-  const body = `<section class="page-hero"><div class="wrap"><p class="kicker">${esc(t.blog.kicker)}</p><h1>${esc(t.blog.title)}</h1><p class="lead">${esc(t.blog.lead)}</p></div></section>
+  const body = `<section class="page-hero"><div class="wrap"><p class="kicker">${esc(t.blog.kicker)}</p><h1>${rich(t.blog.title)}</h1><p class="lead">${esc(t.blog.lead)}</p></div></section>
 <section class="section"><div class="wrap"><div class="post-grid">${list.map(p => postCard(p, l, u)).join('')}</div></div></section>`;
   write(current + 'index.html', layout({ l, current, title: t.meta.blogTitle, description: t.meta.blogDescription, alternates, body,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'Blog', name: t.meta.blogTitle, url: site.siteUrl + current, inLanguage: l }] }));
@@ -414,14 +416,14 @@ function blogPost(p, l) {
   const others = posts.filter(o => o !== p && o.tr[l]).slice(0, 2);
   const body = `<article class="post">
   <header class="post-hero">
-    <div class="post-hero-media">${img(u, p.image, tr.alt || '', '', '100vw', true)}</div>
     <div class="wrap narrow"><a class="back" href="${u(pagePath(l, 'blog'))}">← ${esc(t.blog.back)}</a><h1>${esc(tr.title)}</h1><p class="post-meta"><time datetime="${p.date}">${fmtDate(p.date, l)}</time> · ${p.minutes} ${esc(t.blog.minutes)} · Alba Peñas</p></div>
+    <figure class="wrap post-hero-media framed">${img(u, p.image, tr.alt || '', '', '(min-width: 900px) 1100px, 100vw', true)}</figure>
   </header>
   <div class="wrap narrow prose">${tr.html}</div>
   <aside class="wrap narrow post-cta"><div><h2>${esc(t.blog.ctaTitle)}</h2><p>${esc(t.blog.ctaText)}</p></div><a class="btn" href="${u(langBase(l))}#contact">${esc(t.blog.ctaBtn)} ${ARROW}</a></aside>
 </article>
 ${others.length ? `<section class="section"><div class="wrap"><h2 class="center">${esc(t.blog.more)}</h2><div class="post-grid post-grid--2">${others.map(o => postCard(o, l, u)).join('')}</div></div></section>` : ''}`;
-  write(current + 'index.html', layout({ l, current, title: `${tr.title} · ${site.name}`, description: tr.description, alternates, body, bodyClass: 'dark-hero',
+  write(current + 'index.html', layout({ l, current, title: `${tr.title} · ${site.name}`, description: tr.description, alternates, body, bodyClass: 'is-post',
     ogImage: `/assets/img/photos/${p.image}-1600.webp`,
     jsonld: [{ '@context': 'https://schema.org', '@type': 'BlogPosting', headline: tr.title, description: tr.description, datePublished: p.date, inLanguage: l,
       image: `${site.siteUrl}/assets/img/photos/${p.image}-1600.webp`, mainEntityOfPage: site.siteUrl + current,
@@ -440,13 +442,13 @@ function simplePage(l, key, file) {
 function thanks(l) {
   const t = T[l], current = pagePath(l, 'thanks'), u = linker(current);
   const alternates = Object.fromEntries(LANGS.map(x => [x, pagePath(x, 'thanks')]));
-  const body = `<section class="page-hero page-hero--center"><div class="wrap narrow">${LOGO.replace('class="logo-mark"', 'class="logo-mark big-logo"')}<h1>${esc(t.thanks.title)}</h1><p class="lead">${esc(t.thanks.text)}</p><a class="btn" href="${u(langBase(l))}">${esc(t.thanks.back)}</a></div></section>`;
-  write(current + 'index.html', layout({ l, current, title: `${t.thanks.title} · ${site.name}`, description: t.thanks.text, alternates, body }).replace('<head>', '<head>\n<meta name="robots" content="noindex">'));
+  const body = `<section class="page-hero page-hero--center"><div class="wrap narrow">${LOGO.replace('class="logo-mark"', 'class="logo-mark big-logo"')}<h1>${rich(t.thanks.title)}</h1><p class="lead">${esc(t.thanks.text)}</p><a class="btn" href="${u(langBase(l))}">${esc(t.thanks.back)}</a></div></section>`;
+  write(current + 'index.html', layout({ l, current, title: `${plain(t.thanks.title)} · ${site.name}`, description: t.thanks.text, alternates, body }).replace('<head>', '<head>\n<meta name="robots" content="noindex">'));
 }
 
 function notFound() {
   const l = DEFAULT, t = T[l], current = '/404.html';
-  const body = `<section class="page-hero page-hero--center"><div class="wrap narrow">${LOGO.replace('class="logo-mark"', 'class="logo-mark big-logo"')}<h1>${LANGS.map(x => esc(T[x].notFound.title)).slice(0, 2).join(' · ')}</h1><p class="lead">${esc(t.notFound.text)}</p><p>${LANGS.map(x => `<a class="btn btn-ghost-dark" href="${langBase(x)}">${esc(T[x].notFound.back)}</a>`).join(' ')}</p></div></section>`;
+  const body = `<section class="page-hero page-hero--center"><div class="wrap narrow">${LOGO.replace('class="logo-mark"', 'class="logo-mark big-logo"')}<h1>${LANGS.map(x => rich(T[x].notFound.title)).slice(0, 2).join(' · ')}</h1><p class="lead">${esc(t.notFound.text)}</p><p>${LANGS.map(x => `<a class="btn btn-ghost-dark" href="${langBase(x)}">${esc(T[x].notFound.back)}</a>`).join(' ')}</p></div></section>`;
   write('404.html', layout({ l, current: '/', title: `404 · ${site.name}`, description: t.notFound.text, alternates: {}, body }).replace('<head>', '<head>\n<meta name="robots" content="noindex">'));
 }
 

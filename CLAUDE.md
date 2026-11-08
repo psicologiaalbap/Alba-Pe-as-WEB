@@ -18,16 +18,22 @@ Web estàtica i multilingüe (català per defecte, castellà, anglès i francès
 | Estils (colors, tipografies) | `src/assets/css/style.css` (variables a `:root`) |
 | Interaccions | `src/assets/js/main.js` |
 | Fotos | `src/assets/img/photos/<nom>-800.webp` i `<nom>-1600.webp` |
-| Logo (bambú) | `src/assets/img/logo/`: `simbol-tija.svg` (color, el que es fa servir), `simbol-invers.svg` (fons fosc), `simbol-mono.svg` (una tinta), `favicon.svg` |
+| Logo | El logo és el nom «Alba Peñas» en cursiva (Courgette amb la L de Kaushan). El bambú és un símbol secundari: `src/assets/img/logo/` (`simbol-tija.svg` color, `simbol-invers.svg` sobre verd, `simbol-mono.svg` una tinta, `favicon.svg`) |
+| Manual de marca d'Alba (la referència que mana) | `brand/Manual-de-marca-Alba-original.pdf` |
 | Generador | `build.js` |
-| Brandbook | `brand/brandbook.template.html`, que es regenera amb `python3 brand/build-brandbook.py` |
+| Brandbook web + PDF | `brand/brandbook.template.html` → `python3 brand/build-brandbook.py` (HTML) i `node brand/build-pdf.js` (PDF) |
 
 ## Regles que no es poden trencar
 1. **Mai no publiquis preus** ni l'adreça del centre. Alba és *col·laboradora* al centre Psicoparlem de Gavà; escriu-ho sempre així.
-2. **Tot canvi de text va als 4 idiomes**, amb ortografia revisada: l·l i apòstrofs en català, accents i «» en castellà, espais abans de `: ; ? !` en francès, anglès britànic. Lenguatge inclusiu i natural («sol o sola», «escoltat o escoltada»), mai amb barres ni arroves en el text corrent.
+2. **Tot canvi de text va als 4 idiomes**, amb ortografia revisada: l·l i apòstrofs en català, accents i «» en castellà, espais abans de `: ; ? !` en francès, anglès britànic. Lenguatge inclusiu, com diu el manual d'Alba («cansat/da», «sol o sola»); mai arroves.
 3. **Res no es publica directament.** Treballa sempre en una branca nova i obre una pull request. Netlify crea una *Deploy Preview* perquè Alba i l'Alba Acedo ho revisin. Només es fusiona a `main` quan elles ho aprovin.
 4. Sense dades de salut de pacients, sense testimonis nous sense consentiment escrit i sense promeses de resultats («curar», «garantit»). Codi Deontològic del COPC.
-5. Les imatges han de ser reals (Unsplash amb llicència, o fotos pròpies), amb tons verds i càlids. Sense rosa, taronja ni neó, i sense imatges que semblin fetes amb IA. Converteix-les a WebP (800 i 1600 px d'amplada).
+5. **Marca (manual d'Alba):**
+   - Colors: matcha `#A7BF7E` (protagonista), pistatxo `#B3C98F`, verd pàl·lid `#EDF3E2`, crema `#FBF8F2`, cafè amb llet `#D9C3A5`, sorra `#E6D6BB`, ametlla `#E9D9C4`, blanc només per al marc de les fotos. Text: ink `#3A4632`, oliva `#56712F` (nom i paraules destacades, només sobre crema i verd pàl·lid), muted `#6B7363`, torrat `#7A6443`.
+   - Mai text blanc ni crema sobre els verds. Sense degradats, sense ombres marcades i sense emojis als dissenys.
+   - Lletres: Atkinson Hyperlegible (400/700) per a tot el que es llegeix; cursiva Courgette (amb la L de Kaushan) només per al nom i **una paraula destacada per títol**. Als textos, aquesta paraula s'escriu entre asteriscs: `"Un espai per parlar amb *calma*"`.
+   - Targetes 12 px, fotos 20 px amb marc blanc fi, botons rodons en matcha amb text ink.
+   - Imatges reals (Unsplash amb llicència o fotos pròpies), verdes i càlides, sense aspecte d'IA. Converteix-les a WebP (800 i 1600 px d'amplada).
 6. SEO: cada article necessita `title` (fins a uns 60 caràcters), `description` (entre 140 i 160 caràcters), un `slug` traduït sense accents i un `alt` descriptiu.
 7. Abans d'obrir la PR, executa `npm run build` i comprova que no hi ha errors.
 

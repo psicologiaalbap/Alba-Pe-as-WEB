@@ -3,7 +3,14 @@
   "locale": "ca_ES",
   "label": "Català",
   "short": "CA",
-  "slugs": { "home": "", "blog": "blog", "legal": "avis-legal", "privacy": "privacitat", "cookies": "cookies", "thanks": "gracies" },
+  "slugs": {
+    "home": "",
+    "blog": "blog",
+    "legal": "avis-legal",
+    "privacy": "privacitat",
+    "cookies": "cookies",
+    "thanks": "gracies"
+  },
   "meta": {
     "title": "Alba Peñas Psicologia · Psicòloga a Gavà i online",
     "description": "Alba Peñas, psicòloga general sanitària (Col. 32512). Teràpia per a infants, adolescents, adults i gent gran a Gavà (centre Psicoparlem) i online. Ansietat, autoestima, dol, TCA i més.",
@@ -11,124 +18,276 @@
     "blogDescription": "Articles per entendre't millor: ansietat, autoestima, adolescència, gestió emocional i benestar psicològic, escrits per la psicòloga Alba Peñas."
   },
   "nav": {
-    "home": "Inici", "about": "Sobre mi", "services": "Com t'acompanyo", "areas": "En què t'ajudo", "process": "El procés",
-    "space": "L'espai", "breathe": "Respira", "reviews": "Opinions", "blog": "Blog", "faq": "Preguntes", "contact": "Contacte",
-    "menu": "Menú", "close": "Tancar", "skip": "Vés al contingut", "book": "Demana cita", "language": "Idioma"
+    "home": "Inici",
+    "about": "Sobre mi",
+    "services": "Com t'acompanyo",
+    "areas": "En què t'ajudo",
+    "process": "El procés",
+    "space": "L'espai",
+    "breathe": "Respira",
+    "reviews": "Opinions",
+    "blog": "Blog",
+    "faq": "Preguntes",
+    "contact": "Contacte",
+    "menu": "Menú",
+    "close": "Tancar",
+    "skip": "Vés al contingut",
+    "book": "Demana cita",
+    "language": "Idioma"
   },
   "hero": {
-    "kicker": "Psicòloga general sanitària · Col. 32512",
-    "title": "Un espai segur per <em>créixer</em> al teu ritme",
+    "kicker": "Psicòloga General Sanitària · Gavà i online",
+    "title": "Un espai per parlar amb *calma*",
     "lead": "Acompanyo infants, adolescents, adults i gent gran a entendre el que senten i a trobar les seves pròpies eines. Presencialment a Gavà i online.",
-    "cta1": "Vull demanar cita", "cta2": "Conèixer-me",
+    "cta1": "Demana la primera cita",
+    "cta2": "Conèixer-me",
     "moodQ": "Com et sents avui?",
     "moodHint": "Tria una paraula. Només és per a tu.",
     "moods": [
-      { "label": "Ansietat", "msg": "L'ansietat cansa molt, però es pot entendre i gestionar. No has d'aprendre-ho sol ni sola." },
-      { "label": "Tristesa", "msg": "La tristesa també té coses a dir-nos. Escoltar-la amb calma és una manera de cuidar-te." },
-      { "label": "Esgotament", "msg": "Quan tot pesa, aturar-se no és fallar. És el primer pas per recuperar energia." },
-      { "label": "Confusió", "msg": "No saber per on començar és més normal del que sembla. Posar-hi paraules ajuda a ordenar-ho." },
-      { "label": "Ganes de canviar", "msg": "Que bé! Aquesta empenta és un gran punt de partida. Fem-la créixer junts." }
+      {
+        "label": "Ansietat",
+        "msg": "L'ansietat cansa molt, però es pot entendre i gestionar. No has d'aprendre-ho sol ni sola."
+      },
+      {
+        "label": "Tristesa",
+        "msg": "La tristesa també té coses a dir-nos. Escoltar-la amb calma és una manera de cuidar-te."
+      },
+      {
+        "label": "Esgotament",
+        "msg": "Quan tot pesa, aturar-se no és fallar. És el primer pas per recuperar energia."
+      },
+      {
+        "label": "Confusió",
+        "msg": "No saber per on començar és més normal del que sembla. Posar-hi paraules ajuda a ordenar-ho."
+      },
+      {
+        "label": "Ganes de canviar",
+        "msg": "Que bé! Aquesta empenta és un gran punt de partida. Fem-la créixer junts."
+      }
     ]
   },
   "bamboo": {
-    "quote": "El bambú passa anys fent arrels sota terra abans de créixer. La teràpia s'hi assembla: el que construïm a dins és el que després et sosté.",
-    "sign": "La filosofia d'aquest espai"
+    "quote": "Treballo des de la proximitat, el respecte i l'*escolta*.",
+    "sign": "Alba Peñas"
   },
   "about": {
     "kicker": "Sobre mi",
-    "title": "Hola, sóc l'Alba",
+    "title": "Hola, sóc l'*Alba*",
     "paragraphs": [
       "Sóc una persona empàtica, observadora i compromesa. M'agrada treballar des de la proximitat, el respecte i l'escolta, adaptant-me a les necessitats de cada persona i al seu moment vital.",
       "Fa anys que col·laboro com a psicòloga general sanitària al centre Psicoparlem de Gavà, on atenc persones de totes les edats amb motius de consulta molt diversos."
     ],
     "photoPending": "Foto de l'Alba (properament)",
-    "badges": ["Psicòloga General Sanitària", "Col. 32512", "Presencial i online"],
+    "badges": [
+      "Psicòloga General Sanitària",
+      "Col. 32512",
+      "Presencial i online"
+    ],
     "tabs": [
-      { "id": "formacio", "label": "Formació", "html": "<ul class='timeline'><li><strong>Grau en Psicologia</strong></li><li><strong>Màster en Psicologia General Sanitària</strong> · Universitat Ramon Llull</li><li><strong>Màster en Psicologia Integradora</strong></li><li><strong>Formació específica</strong> en ansietat, teràpia breu estratègica, primers auxilis psicològics i tractament de l'anorèxia nerviosa</li></ul><p>Considero la formació contínua una part fonamental de la meva professió. Per això continuo ampliant i actualitzant els meus coneixements, per oferir una atenció rigorosa i de qualitat.</p>" },
-      { "id": "experiencia", "label": "Experiència", "html": "<ul class='timeline'><li><strong>Psicòloga col·laboradora a Psicoparlem (Gavà)</strong> · Teràpia individual amb persones de totes les edats.</li><li><strong>Responsable de l'àrea psicològica en residències de gent gran</strong> · Avaluació i intervenció individual i grupal, i seguiment dels residents.</li><li><strong>Atenció a persones adultes amb discapacitat</strong> · En un entorn residencial.</li><li><strong>Pràctiques en un CSMIJ</strong> · Treball amb infants, adolescents i famílies.</li><li><strong>Pràctiques en Hospital de Dia</strong> · Teràpies grupals i participació en la supervisió de casos.</li></ul>" },
-      { "id": "enfocament", "label": "Com treballo", "html": "<p>Treballo des d'un <strong>enfocament integrador</strong>: no hi ha una única recepta, sinó la que s'ajusta a tu. Combino eines de diferents orientacions amb base científica i les adapto a la teva història, al teu moment i als teus objectius.</p><p>Per a mi, la base de tot és la <strong>relació terapèutica</strong>: un espai on et puguis sentir escoltat o escoltada sense judicis, amb calma i confiança, i on surtis de cada sessió amb alguna cosa útil per a la teva vida.</p>" },
-      { "id": "historia", "label": "Per què psicologia", "html": "<p>Des de petita m'ha cridat l'atenció com les persones del meu voltant carregaven en silenci coses que les feien patir: amigues que no sabien com explicar la seva ansietat, familiars que passaven un dol sense espai per expressar-lo, adolescents que se sentien sols tot i estar envoltats de gent.</p><p>Vaig entendre que moltes vegades el que falta no és força, sinó <strong>un lloc segur on posar-hi paraules</strong> i algú que t'acompanyi a trobar el camí. Per això vaig triar la psicologia: per ser aquest lloc per a qui ho necessiti.</p>" }
+      {
+        "id": "formacio",
+        "label": "Formació",
+        "html": "<ul class='timeline'><li><strong>Grau en Psicologia</strong></li><li><strong>Màster en Psicologia General Sanitària</strong> · Universitat Ramon Llull</li><li><strong>Màster en Psicologia Integradora</strong></li><li><strong>Formació específica</strong> en ansietat, teràpia breu estratègica, primers auxilis psicològics i tractament de l'anorèxia nerviosa</li></ul><p>Considero la formació contínua una part fonamental de la meva professió. Per això continuo ampliant i actualitzant els meus coneixements, per oferir una atenció rigorosa i de qualitat.</p>"
+      },
+      {
+        "id": "experiencia",
+        "label": "Experiència",
+        "html": "<ul class='timeline'><li><strong>Psicòloga col·laboradora a Psicoparlem (Gavà)</strong> · Teràpia individual amb persones de totes les edats.</li><li><strong>Responsable de l'àrea psicològica en residències de gent gran</strong> · Avaluació i intervenció individual i grupal, i seguiment dels residents.</li><li><strong>Atenció a persones adultes amb discapacitat</strong> · En un entorn residencial.</li><li><strong>Pràctiques en un CSMIJ</strong> · Treball amb infants, adolescents i famílies.</li><li><strong>Pràctiques en Hospital de Dia</strong> · Teràpies grupals i participació en la supervisió de casos.</li></ul>"
+      },
+      {
+        "id": "enfocament",
+        "label": "Com treballo",
+        "html": "<p>Treballo des d'un <strong>enfocament integrador</strong>: no hi ha una única recepta, sinó la que s'ajusta a tu. Combino eines de diferents orientacions amb base científica i les adapto a la teva història, al teu moment i als teus objectius.</p><p>Per a mi, la base de tot és la <strong>relació terapèutica</strong>: un espai on et puguis sentir escoltat o escoltada sense judicis, amb calma i confiança, i on surtis de cada sessió amb alguna cosa útil per a la teva vida.</p>"
+      },
+      {
+        "id": "historia",
+        "label": "Per què psicologia",
+        "html": "<p>Des de petita m'ha cridat l'atenció com les persones del meu voltant carregaven en silenci coses que les feien patir: amigues que no sabien com explicar la seva ansietat, familiars que passaven un dol sense espai per expressar-lo, adolescents que se sentien sols tot i estar envoltats de gent.</p><p>Vaig entendre que moltes vegades el que falta no és força, sinó <strong>un lloc segur on posar-hi paraules</strong> i algú que t'acompanyi a trobar el camí. Per això vaig triar la psicologia: per ser aquest lloc per a qui ho necessiti.</p>"
+      }
     ]
   },
   "services": {
     "kicker": "Com t'acompanyo",
-    "title": "Teràpia individual, a prop teu o des de casa",
+    "title": "Teràpia individual, a prop teu o des de *casa*",
     "lead": "Cada sessió dura una hora. Tu tries la modalitat que et faci sentir més còmode o còmoda.",
     "cards": [
-      { "tag": "Presencial", "title": "A Gavà", "text": "Sóc psicòloga col·laboradora al centre Psicoparlem de Gavà, un espai tranquil i acollidor pensat per a la teràpia. T'enviaré l'adreça quan concertem la cita.", "img": "conversa" },
-      { "tag": "Online", "title": "Des d'on siguis", "text": "Sessions per videotrucada, amb la mateixa proximitat i confidencialitat que a la consulta. Ideal si vius lluny, tens poc temps o et sents millor a casa.", "img": "online" }
+      {
+        "tag": "Presencial",
+        "title": "A Gavà",
+        "text": "Sóc psicòloga col·laboradora al centre Psicoparlem de Gavà, un espai tranquil i acollidor pensat per a la teràpia. T'enviaré l'adreça quan concertem la cita.",
+        "img": "conversa"
+      },
+      {
+        "tag": "Online",
+        "title": "Des d'on siguis",
+        "text": "Sessions per videotrucada, amb la mateixa proximitat i confidencialitat que a la consulta. Ideal si vius lluny, tens poc temps o et sents millor a casa.",
+        "img": "online"
+      }
     ],
     "whoTitle": "Per a qui",
     "who": [
-      { "icon": "seed", "title": "Infants", "text": "Acompanyament emocional adaptat a la seva edat, en contacte amb la família." },
-      { "icon": "sprout", "title": "Adolescents", "text": "Un espai propi per entendre's en una etapa de molts canvis." },
-      { "icon": "plant", "title": "Adults", "text": "Per ordenar el que sents i recuperar el benestar." },
-      { "icon": "tree", "title": "Gent gran", "text": "Escolta i suport en els canvis i les pèrdues d'aquesta etapa." }
+      {
+        "icon": "seed",
+        "title": "Infants",
+        "text": "Acompanyament emocional adaptat a la seva edat, en contacte amb la família."
+      },
+      {
+        "icon": "sprout",
+        "title": "Adolescents",
+        "text": "Un espai propi per entendre's en una etapa de molts canvis."
+      },
+      {
+        "icon": "plant",
+        "title": "Adults",
+        "text": "Per ordenar el que sents i recuperar el benestar."
+      },
+      {
+        "icon": "tree",
+        "title": "Gent gran",
+        "text": "Escolta i suport en els canvis i les pèrdues d'aquesta etapa."
+      }
     ],
     "duration": "Sessions de 60 minuts"
   },
   "areas": {
     "kicker": "En què t'ajudo",
-    "title": "Motius pels quals la gent ve a consulta",
+    "title": "Motius pels quals la gent ve a *consulta*",
     "lead": "Toca cada paraula per saber-ne una mica més.",
     "items": [
-      { "name": "Ansietat", "text": "Preocupació constant, nervis, opressió al pit, atacs de pànic. Aprendrem a entendre què et diu l'ansietat i a reduir-ne la intensitat." },
-      { "name": "Gestió emocional", "text": "Identificar, comprendre i regular el que sents, perquè les emocions t'informin sense desbordar-te." },
-      { "name": "Autoestima", "text": "Construir una relació més amable i justa amb tu, deixar enrere l'autoexigència que fa mal." },
-      { "name": "Estrès", "text": "Quan la feina, els estudis o la vida diària et superen. Recuperem l'equilibri i els límits." },
-      { "name": "Depressió", "text": "Tristesa persistent, falta d'energia o d'il·lusió. Treballem pas a pas per tornar a connectar amb el que t'importa." },
-      { "name": "Dol", "text": "Acompanyament en la pèrdua d'una persona estimada o d'una etapa, respectant el teu ritme." },
-      { "name": "Addiccions", "text": "Entendre la funció de la conducta addictiva i construir alternatives més saludables." },
-      { "name": "TCA", "text": "Trastorns de la conducta alimentària: un acompanyament especialitzat i cuidadós en la relació amb el menjar i el cos." },
-      { "name": "Adolescència", "text": "Canvis, identitat, relacions, estudis. Un espai on l'adolescent se senti escoltat i entès." },
-      { "name": "Canvis vitals", "text": "Mudances, separacions, maternitat, jubilació… moments que remouen i que no cal travessar sol o sola." },
-      { "name": "Adaptació", "text": "Processos d'adaptació a noves situacions personals, laborals o de salut." },
-      { "name": "I molt més", "text": "Si no trobes aquí el que et passa, escriu-me igualment. Ho valorarem plegats." }
+      {
+        "name": "Ansietat",
+        "text": "Preocupació constant, nervis, opressió al pit, atacs de pànic. Aprendrem a entendre què et diu l'ansietat i a reduir-ne la intensitat."
+      },
+      {
+        "name": "Gestió emocional",
+        "text": "Identificar, comprendre i regular el que sents, perquè les emocions t'informin sense desbordar-te."
+      },
+      {
+        "name": "Autoestima",
+        "text": "Construir una relació més amable i justa amb tu, deixar enrere l'autoexigència que fa mal."
+      },
+      {
+        "name": "Estrès",
+        "text": "Quan la feina, els estudis o la vida diària et superen. Recuperem l'equilibri i els límits."
+      },
+      {
+        "name": "Depressió",
+        "text": "Tristesa persistent, falta d'energia o d'il·lusió. Treballem pas a pas per tornar a connectar amb el que t'importa."
+      },
+      {
+        "name": "Dol",
+        "text": "Acompanyament en la pèrdua d'una persona estimada o d'una etapa, respectant el teu ritme."
+      },
+      {
+        "name": "Addiccions",
+        "text": "Entendre la funció de la conducta addictiva i construir alternatives més saludables."
+      },
+      {
+        "name": "TCA",
+        "text": "Trastorns de la conducta alimentària: un acompanyament especialitzat i cuidadós en la relació amb el menjar i el cos."
+      },
+      {
+        "name": "Adolescència",
+        "text": "Canvis, identitat, relacions, estudis. Un espai on l'adolescent se senti escoltat i entès."
+      },
+      {
+        "name": "Canvis vitals",
+        "text": "Mudances, separacions, maternitat, jubilació… moments que remouen i que no cal travessar sol o sola."
+      },
+      {
+        "name": "Adaptació",
+        "text": "Processos d'adaptació a noves situacions personals, laborals o de salut."
+      },
+      {
+        "name": "I molt més",
+        "text": "Si no trobes aquí el que et passa, escriu-me igualment. Ho valorarem plegats."
+      }
     ]
   },
   "process": {
     "kicker": "El procés",
-    "title": "Fer el primer pas és més senzill del que sembla",
+    "title": "Fer el primer pas és més *senzill* del que sembla",
     "steps": [
-      { "title": "Escriu-me", "text": "Omple el formulari de contacte amb unes quantes línies. No cal que ho expliquis tot." },
-      { "title": "Et truco", "text": "Et faré una breu trucada informativa per resoldre dubtes i trobar un horari que et vagi bé." },
-      { "title": "Primera sessió", "text": "Ens coneixem, m'expliques què et passa i definim junts què vols treballar." },
-      { "title": "El teu procés", "text": "Avancem al teu ritme, amb eines pràctiques i revisant com et sents al llarg del camí." }
+      {
+        "title": "Escriu-me",
+        "text": "Omple el formulari de contacte amb unes quantes línies. No cal que ho expliquis tot."
+      },
+      {
+        "title": "Et truco",
+        "text": "Et faré una breu trucada informativa per resoldre dubtes i trobar un horari que et vagi bé."
+      },
+      {
+        "title": "Primera sessió",
+        "text": "Ens coneixem, m'expliques què et passa i definim junts què vols treballar."
+      },
+      {
+        "title": "El teu procés",
+        "text": "Avancem al teu ritme, amb eines pràctiques i revisant com et sents al llarg del camí."
+      }
     ]
   },
   "space": {
     "kicker": "L'espai",
-    "title": "Un lloc tranquil per parlar amb calma",
+    "title": "Un lloc *tranquil* per parlar",
     "text": "Visc la consulta com un refugi: llum natural, butaques còmodes i la intimitat necessària per sentir-te a gust. Arrossega les fotos per fer-hi un cop d'ull.",
-    "alts": ["Butaques de la sala de teràpia", "Sala amb butaques i llum natural", "Taula de la consulta", "Racó de la consulta amb moble de fusta", "Consulta i passadís del centre Psicoparlem", "Butaca i finestra de la consulta"]
+    "alts": [
+      "Butaques de la sala de teràpia",
+      "Sala amb butaques i llum natural",
+      "Taula de la consulta",
+      "Racó de la consulta amb moble de fusta",
+      "Consulta i passadís del centre Psicoparlem",
+      "Butaca i finestra de la consulta"
+    ]
   },
   "breathe": {
     "kicker": "Una pausa per a tu",
-    "title": "Respira amb mi un minut",
+    "title": "Respira amb mi un *minut*",
     "text": "Segueix el cercle: inspira quan creix, aguanta quan s'atura i deixa anar l'aire quan es fa petit. Una respiració lenta ajuda el cos a sortir de l'estat d'alerta.",
-    "start": "Començar", "stop": "Aturar", "inhale": "Inspira", "hold": "Aguanta", "exhale": "Deixa anar", "ready": "Preparat/da?", "done": "Ben fet. Com et sents ara?"
+    "start": "Començar",
+    "stop": "Aturar",
+    "inhale": "Inspira",
+    "hold": "Aguanta",
+    "exhale": "Deixa anar",
+    "ready": "Preparat/da?",
+    "done": "Ben fet. Com et sents ara?"
   },
   "reviews": {
     "kicker": "Opinions",
-    "title": "El que diuen les persones que he acompanyat",
+    "title": "El que diuen les persones que he *acompanyat*",
     "note": "Opinions reals compartides amb el consentiment dels pacients.",
-    "prev": "Anterior", "next": "Següent",
+    "prev": "Anterior",
+    "next": "Següent",
     "items": [
-      { "text": "Des del primer dia em va resultar molt fàcil obrir-me amb ella. És molt propera i les eines que m'ha donat m'han ajudat moltíssim.", "author": "Pacient de teràpia individual" },
-      { "text": "L'Alba és tot el que un pacient busca en teràpia: empatia, proximitat i professionalitat. Em va ajudar en un moment en què ho necessitava especialment, escoltant-me sense jutjar i acompanyant-me amb comprensió durant el procés. Només puc agrair-li la dedicació, la implicació i l'afecte amb què sempre em va acompanyar a cada sessió. Sens dubte, una gran professional que recomanaria.", "author": "Pacient de teràpia individual" },
-      { "text": "Fa dos anys i escaig que vaig amb l'Alba, i la veritat és que demanar ajuda ha estat una de les millors decisions que he pres. Hem treballat molt juntes i m'ha ajudat a gestionar i entendre coses que, pel meu compte, segurament no hauria sabut afrontar. La recomano especialment per la seva manera de treballar i d'acompanyar-te durant el procés. És molt important trobar una professional amb qui et sentis còmoda i en confiança, i això ho pots trobar amb ella. La recomano al 200%.", "author": "Pacient · 2 anys de procés" }
+      {
+        "text": "Des del primer dia em va resultar molt fàcil obrir-me amb ella. És molt propera i les eines que m'ha donat m'han ajudat moltíssim.",
+        "author": "Pacient de teràpia individual"
+      },
+      {
+        "text": "L'Alba és tot el que un pacient busca en teràpia: empatia, proximitat i professionalitat. Em va ajudar en un moment en què ho necessitava especialment, escoltant-me sense jutjar i acompanyant-me amb comprensió durant el procés. Només puc agrair-li la dedicació, la implicació i l'afecte amb què sempre em va acompanyar a cada sessió. Sens dubte, una gran professional que recomanaria.",
+        "author": "Pacient de teràpia individual"
+      },
+      {
+        "text": "Fa dos anys i escaig que vaig amb l'Alba, i la veritat és que demanar ajuda ha estat una de les millors decisions que he pres. Hem treballat molt juntes i m'ha ajudat a gestionar i entendre coses que, pel meu compte, segurament no hauria sabut afrontar. La recomano especialment per la seva manera de treballar i d'acompanyar-te durant el procés. És molt important trobar una professional amb qui et sentis còmoda i en confiança, i això ho pots trobar amb ella. La recomano al 200%.",
+        "author": "Pacient · 2 anys de procés"
+      }
     ]
   },
   "blog": {
     "kicker": "Blog",
-    "title": "Lectures per entendre't millor",
+    "title": "Lectures per *entendre't* millor",
     "lead": "Articles breus sobre emocions, relacions i benestar, escrits amb calma i sense tecnicismes.",
-    "readMore": "Llegir l'article", "all": "Veure tots els articles", "minutes": "min de lectura", "back": "Tornar al blog",
-    "more": "Continua llegint", "ctaTitle": "T'has sentit identificat o identificada?", "ctaText": "Si vols treballar-ho en un espai segur, escriu-me i en parlem.", "ctaBtn": "Contactar"
+    "readMore": "Llegir l'article",
+    "all": "Veure tots els articles",
+    "minutes": "min de lectura",
+    "back": "Tornar al blog",
+    "more": "Continua llegint",
+    "ctaTitle": "T'has sentit identificat o identificada?",
+    "ctaText": "Si vols treballar-ho en un espai segur, escriu-me i en parlem.",
+    "ctaBtn": "Contactar"
   },
   "instagram": {
     "kicker": "Instagram",
-    "title": "Petites idees per al dia a dia",
+    "title": "Petites idees per al *dia a dia*",
     "text": "A Instagram comparteixo reflexions, recursos i consells pràctics de psicologia. T'hi espero!",
     "cta": "Segueix-me a Instagram",
     "load": "Mostrar les darreres publicacions",
@@ -136,27 +295,62 @@
   },
   "faq": {
     "kicker": "Preguntes freqüents",
-    "title": "Potser t'estàs preguntant…",
+    "title": "Potser t'estàs *preguntant*…",
     "items": [
-      { "q": "Com sé si necessito anar al psicòleg?", "a": "Si fa temps que alguna cosa et fa patir, t'impedeix descansar, gaudir o relacionar-te com voldries, o simplement sents que necessites un espai per a tu, és un bon moment per demanar ajuda. No cal esperar que tot vagi molt malament." },
-      { "q": "Quant dura cada sessió?", "a": "Les sessions duren una hora. La freqüència la decidim junts segons el que necessitis i el moment del procés." },
-      { "q": "La teràpia online funciona igual?", "a": "Sí. La investigació mostra que la teràpia online és eficaç per a molts motius de consulta. Només necessites un lloc tranquil, una bona connexió i auriculars." },
-      { "q": "Atens infants i adolescents?", "a": "Sí. Treballo amb persones de totes les edats. Amb menors, la família forma part del procés i cal el consentiment dels progenitors o tutors legals." },
-      { "q": "On és la consulta presencial?", "a": "Atenc com a psicòloga col·laboradora al centre Psicoparlem de Gavà. Quan concertem la primera cita t'enviaré l'adreça i com arribar-hi." },
-      { "q": "Quin preu té la teràpia?", "a": "Escriu-me i t'ho explicaré personalment durant la trucada informativa, juntament amb qualsevol altre dubte que tinguis." },
-      { "q": "El que explico és confidencial?", "a": "Totalment. Estic subjecta al secret professional i al Codi Deontològic de la Psicologia. La teva informació es tracta amb la màxima cura." }
+      {
+        "q": "Com sé si necessito anar al psicòleg?",
+        "a": "Si fa temps que alguna cosa et fa patir, t'impedeix descansar, gaudir o relacionar-te com voldries, o simplement sents que necessites un espai per a tu, és un bon moment per demanar ajuda. No cal esperar que tot vagi molt malament."
+      },
+      {
+        "q": "Quant dura cada sessió?",
+        "a": "Les sessions duren una hora. La freqüència la decidim junts segons el que necessitis i el moment del procés."
+      },
+      {
+        "q": "La teràpia online funciona igual?",
+        "a": "Sí. La investigació mostra que la teràpia online és eficaç per a molts motius de consulta. Només necessites un lloc tranquil, una bona connexió i auriculars."
+      },
+      {
+        "q": "Atens infants i adolescents?",
+        "a": "Sí. Treballo amb persones de totes les edats. Amb menors, la família forma part del procés i cal el consentiment dels progenitors o tutors legals."
+      },
+      {
+        "q": "On és la consulta presencial?",
+        "a": "Atenc com a psicòloga col·laboradora al centre Psicoparlem de Gavà. Quan concertem la primera cita t'enviaré l'adreça i com arribar-hi."
+      },
+      {
+        "q": "Quin preu té la teràpia?",
+        "a": "Escriu-me i t'ho explicaré personalment durant la trucada informativa, juntament amb qualsevol altre dubte que tinguis."
+      },
+      {
+        "q": "El que explico és confidencial?",
+        "a": "Totalment. Estic subjecta al secret professional i al Codi Deontològic de la Psicologia. La teva informació es tracta amb la màxima cura."
+      }
     ]
   },
   "contact": {
     "kicker": "Contacte",
-    "title": "Parlem?",
+    "title": "No ho has de passar *sense ajuda*",
     "lead": "Escriu-me i et trucaré per explicar-te com treballo i trobar un horari per a la primera sessió.",
-    "name": "Nom", "email": "Correu electrònic", "phone": "Telèfon (opcional)",
-    "mode": "Modalitat preferida", "modeOptions": ["Presencial (Gavà)", "Online", "Encara no ho sé"],
-    "forWhom": "La consulta és per a…", "forOptions": ["Mi", "El meu fill o filla", "Una altra persona"],
-    "message": "Missatge", "messagePh": "Explica'm breument què et porta aquí i quan et va millor que et truqui. No cal entrar en detalls.",
+    "name": "Nom",
+    "email": "Correu electrònic",
+    "phone": "Telèfon (opcional)",
+    "mode": "Modalitat preferida",
+    "modeOptions": [
+      "Presencial (Gavà)",
+      "Online",
+      "Encara no ho sé"
+    ],
+    "forWhom": "La consulta és per a…",
+    "forOptions": [
+      "Mi",
+      "El meu fill o filla",
+      "Una altra persona"
+    ],
+    "message": "Missatge",
+    "messagePh": "Explica'm breument què et porta aquí i quan et va millor que et truqui. No cal entrar en detalls.",
     "consent": "He llegit i accepto la <a href='{privacy}'>política de privacitat</a>.",
-    "submit": "Enviar missatge", "sending": "Enviant…",
+    "submit": "Enviar missatge",
+    "sending": "Enviant…",
     "direct": "També em pots escriure a",
     "crisis": "Si et trobes en una situació de crisi o tens pensaments de fer-te mal, truca al <strong>112</strong> o al <strong>024</strong> (línia d'atenció a la conducta suïcida), disponibles les 24 hores."
   },
@@ -165,13 +359,19 @@
     "role": "Psicòloga General Sanitària",
     "collab": "Col·laboradora al centre Psicoparlem (Gavà)",
     "online": "Sessions presencials i online",
-    "legal": "Avís legal", "privacy": "Privacitat", "cookies": "Galetes",
+    "legal": "Avís legal",
+    "privacy": "Privacitat",
+    "cookies": "Galetes",
     "rights": "Tots els drets reservats."
   },
   "thanks": {
-    "title": "Gràcies per escriure'm",
+    "title": "Gràcies per *escriure'm*",
     "text": "He rebut el teu missatge. Et respondré com més aviat millor, normalment en un termini de 48 hores laborables.",
     "back": "Tornar a l'inici"
   },
-  "notFound": { "title": "Aquesta pàgina no existeix", "text": "Potser l'enllaç ha canviat. Tornem a un lloc segur.", "back": "Anar a l'inici" }
+  "notFound": {
+    "title": "Aquesta pàgina no *existeix*",
+    "text": "Potser l'enllaç ha canviat. Tornem a un lloc segur.",
+    "back": "Anar a l'inici"
+  }
 }

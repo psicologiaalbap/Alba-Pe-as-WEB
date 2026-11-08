@@ -4,7 +4,7 @@ Web estàtica multilingüe (CA · ES · EN · FR) de la psicòloga Alba Peñas P
 
 - **Manual per a l'Alba:** [`MANUAL-ALBA.md`](MANUAL-ALBA.md)
 - **Instruccions per a Claude:** [`CLAUDE.md`](CLAUDE.md)
-- **Brandbook:** [`brand/brandbook.html`](brand/brandbook.html)
+- **Brandbook:** [`brand/brandbook.html`](brand/brandbook.html) · PDF: [`brand/Brandbook-Alba-Penas.pdf`](brand/Brandbook-Alba-Penas.pdf) · Manual original: [`brand/Manual-de-marca-Alba-original.pdf`](brand/Manual-de-marca-Alba-original.pdf)
 
 ```bash
 npm install

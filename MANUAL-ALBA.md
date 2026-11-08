@@ -13,7 +13,8 @@ Hola, Alba. Este manual explica cómo funciona tu web, qué falta para publicarl
 - **Textos legales**: aviso legal, privacidad y cookies.
 - **Sin cookies de seguimiento**: no hace falta el típico banner de cookies.
 
-Brandbook (colores, logo, tipografías): https://claude.ai/artifact/1qWfKvDpEGniKiNQLgKfXZ
+Brandbook adaptado de tu manual de marca (web y PDF en `brand/Brandbook-Alba-Penas.pdf`): https://claude.ai/artifact/1qWfKvDpEGniKiNQLgKfXZ
+Tu manual original está guardado en `brand/Manual-de-marca-Alba-original.pdf`: tu Claude lo usa como referencia.
 Maqueta navegable: https://claude.ai/artifact/9owZhiyCxvndxSFsJCBdcV
 
 ---
@@ -75,7 +76,7 @@ Tu Claude puede cambiar textos, fotos y colores y escribir artículos. **Nada se
 ### 4.1 Darle acceso (una sola vez)
 1. Entra en https://claude.ai/code y conecta tu cuenta de GitHub.
 2. Abre una sesión con el repositorio `albaacedo/alba-pe-as-web`.
-3. Tu Claude leerá automáticamente el archivo `CLAUDE.md`, que tiene todas las reglas de la web (4 idiomas, nada de precios, revisar la ortografía…).
+3. Tu Claude leerá automáticamente el archivo `CLAUDE.md`, que tiene todas las reglas de la web (4 idiomas, nada de precios, revisar la ortografía, colores y letras de tu manual de marca…).
 
 ### 4.2 Cómo funciona la revisión
 1. Le pides algo a Claude.
