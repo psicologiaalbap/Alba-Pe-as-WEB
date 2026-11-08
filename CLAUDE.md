@@ -18,7 +18,7 @@ Web estàtica i multilingüe (català per defecte, castellà, anglès i francès
 | Estils (colors, tipografies) | `src/assets/css/style.css` (variables a `:root`) |
 | Interaccions | `src/assets/js/main.js` |
 | Fotos | `src/assets/img/photos/<nom>-800.webp` i `<nom>-1600.webp` |
-| Logos | `src/assets/img/logo/` (A = `simbol-tija.svg`, la que es fa servir ara) |
+| Logo (bambú) | `src/assets/img/logo/`: `simbol-tija.svg` (color, el que es fa servir), `simbol-invers.svg` (fons fosc), `simbol-mono.svg` (una tinta), `favicon.svg` |
 | Generador | `build.js` |
 | Brandbook | `brand/brandbook.template.html`, que es regenera amb `python3 brand/build-brandbook.py` |
 

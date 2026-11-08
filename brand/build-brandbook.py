@@ -2,7 +2,7 @@
 import base64, re, subprocess, os
 here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
 t = open(os.path.join(here, 'brandbook.template.html')).read()
-svgs = {'tija': 'simbol-tija', 'a': 'simbol-a', 'arc': 'simbol-arc'}
+svgs = {'tija': 'simbol-tija', 'inv': 'simbol-invers', 'mono': 'simbol-mono', 'fav': 'favicon'}
 count = {}
 def svg(m):
     k = m.group(1); count[k] = count.get(k, 0) + 1

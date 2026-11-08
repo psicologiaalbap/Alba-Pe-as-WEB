@@ -187,7 +187,7 @@ function home(l) {
   const latest = posts.filter(p => p.tr[l]).slice(0, 3);
   const photoAlba = site.photoAlba
     ? `<img class="about-photo" src="${u(site.photoAlba)}" alt="Alba Peñas" loading="lazy">`
-    : `<div class="about-photo about-photo--pending" role="img" aria-label="${esc(t.about.photoPending)}"><img src="${u('/assets/img/logo/simbol-arc.svg')}" alt=""><span class="hand">${esc(t.about.photoPending)}</span></div>`;
+    : `<div class="about-photo about-photo--pending" role="img" aria-label="${esc(t.about.photoPending)}"><img src="${u('/assets/img/logo/simbol-tija.svg')}" alt=""><span class="hand">${esc(t.about.photoPending)}</span></div>`;
 
   const body = `
 <section class="hero" id="top">

@@ -62,6 +62,13 @@ p { margin: 0 0 1em; max-width: 65ch; }
 .logo-info p { color: var(--muted); font-size: .95rem; margin: 0; }
 .rec { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--mel); color: var(--forest); padding: .3em .8em; border-radius: 999px; margin-left: 8px; vertical-align: middle; }
 .lockups { margin-top: 28px; }
+.logo-solo { aspect-ratio: 16 / 10; display: grid; place-items: center; }
+.logo-solo svg { width: 40%; height: 64%; }
+.sizes { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; margin-top: 14px; }
+.sizes div { display: grid; justify-items: center; gap: 8px; }
+.sizes span { display: block; aspect-ratio: 1; }
+.sizes span svg { width: 100%; height: 100%; display: block; }
+.sizes small { font-size: .8rem; color: var(--muted); }
 .lockup { border-radius: 22px; padding: 28px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
 .lockup svg { width: 64px; height: 64px; flex: none; }
 .lk-name { font-family: var(--serif); font-size: 2rem; line-height: 1; font-variation-settings: "SOFT" 100; }
@@ -179,24 +186,32 @@ code.inline { background: var(--mint); padding: .1em .45em; border-radius: 6px; 
 <section class="band paper">
   <div class="in">
     <p class="eyebrow"><span class="chap">2</span>Logotipo</p>
-    <h2>Tres propuestas de bambú</h2>
-    <p class="lead">Las tres son un dibujo de bambú con relleno, con un pequeño sol color miel como punto cálido. La web usa ahora la propuesta A; si elegís otra, se cambia en un solo archivo.</p>
+    <h2>Un bambú sencillo, legible a cualquier tamaño</h2>
+    <p class="lead">Un tallo de tres segmentos, ligeramente inclinado, con tres hojas. Los nudos son huecos y no líneas finas, para que el dibujo siga leyéndose como bambú en un favicon de 16 px, en el avatar de Instagram o en blanco y negro.</p>
     <div class="grid g3" style="margin-top:32px">
-      <article class="logo-card"><div class="logo-stage"><div>{{SVG:tija}}</div><div>{{SVG:tija}}</div></div><div class="logo-info"><h3>A · Tallo <span class="rec">Recomendada</span></h3><p>Un tallo con nudos y hojas que crecen hacia los dos lados. Es la que mejor se lee en pequeño (favicon, avatar de Instagram) y la que más transmite crecimiento.</p></div></article>
-      <article class="logo-card"><div class="logo-stage"><div>{{SVG:a}}</div><div>{{SVG:a}}</div></div><div class="logo-info"><h3>B · La A de bambú</h3><p>Dos tallos se apoyan entre sí y forman la A de Alba, unidos por una hoja. Habla de apoyo mutuo y es más personal, aunque menos inmediata.</p></div></article>
-      <article class="logo-card"><div class="logo-stage"><div>{{SVG:arc}}</div><div>{{SVG:arc}}</div></div><div class="logo-info"><h3>C · Refugio</h3><p>El bambú dentro de un arco, que evoca una puerta o un lugar seguro. Funciona muy bien como sello en documentos y en la portada de los posts.</p></div></article>
+      <article class="logo-card"><div class="logo-solo" style="background:var(--cream)">{{SVG:tija}}</div><div class="logo-info"><h3>Color <span class="rec">Principal</span></h3><p>Sobre fondos claros (crema, blanco, niebla verde). Tallo en Bambú y hojas en Bosque.</p></div></article>
+      <article class="logo-card"><div class="logo-solo" style="background:var(--forest)">{{SVG:inv}}</div><div class="logo-info"><h3>Invertido</h3><p>Sobre Bosque o encima de fotos oscuras. Hojas claras y un toque de lima. La web lo cambia sola.</p></div></article>
+      <article class="logo-card"><div class="logo-solo" style="background:#fff">{{SVG:mono}}</div><div class="logo-info"><h3>Monocromo</h3><p>Para sellos, impresión en una tinta, facturas o documentos en blanco y negro.</p></div></article>
+    </div>
+    <h3 style="margin-top:40px">Prueba de tamaños</h3>
+    <div class="sizes">
+      <div><span style="width:16px">{{SVG:fav}}</span><small>16 px · pestaña</small></div>
+      <div><span style="width:32px">{{SVG:fav}}</span><small>32 px · favicon</small></div>
+      <div><span style="width:24px">{{SVG:tija}}</span><small>24 px · mínimo</small></div>
+      <div><span style="width:48px">{{SVG:tija}}</span><small>48 px · cabecera</small></div>
+      <div><span style="width:110px;border-radius:50%;overflow:hidden;background:var(--mint);padding:16px">{{SVG:tija}}</span><small>Avatar de Instagram</small></div>
     </div>
     <div class="grid g3 lockups">
       <div class="lockup lk-cream">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
-      <div class="lockup lk-forest">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
-      <div class="lockup lk-mint">{{SVG:arc}}<div class="lk-name">Alba Peñas<small>Psicòloga · Col. 32512</small></div></div>
+      <div class="lockup lk-forest">{{SVG:inv}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
+      <div class="lockup lk-mint">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicòloga · Col. 32512</small></div></div>
     </div>
     <ul class="rules">
-      <li>Marca horizontal (símbolo + nombre) para la cabecera web y las firmas; símbolo solo en el favicon y el avatar.</li>
-      <li>Espacio libre alrededor del símbolo: como mínimo, la anchura de una hoja.</li>
-      <li>Tamaño mínimo del símbolo: 24 px en pantalla y 10 mm impreso.</li>
-      <li>Sobre fondo bosque, el símbolo mantiene sus colores; no se invierte a blanco.</li>
-      <li>No se deforma, no se gira y no se le añaden sombras ni contornos.</li>
+      <li>Marca horizontal (símbolo y nombre) para la cabecera web y las firmas. El símbolo solo, para el favicon y el avatar.</li>
+      <li>Espacio libre alrededor del símbolo: como mínimo, la anchura de un segmento del tallo.</li>
+      <li>Tamaño mínimo: 24 px en pantalla y 8 mm impreso. Por debajo de eso, el favicon con fondo Bosque.</li>
+      <li>Sobre un fondo oscuro, usar siempre la versión invertida.</li>
+      <li>No se deforma, no se gira más de lo que ya está y no se le añaden sombras ni contornos.</li>
     </ul>
   </div>
 </section>
@@ -302,13 +317,13 @@ code.inline { background: var(--mint); padding: .1em .45em; border-radius: 6px; 
     <p class="eyebrow"><span class="chap">8</span>Aplicaciones</p>
     <h2>La marca en el día a día</h2>
     <div class="apps" style="margin-top:28px">
-      <div><p class="app-label">Post de Instagram · frase</p><div class="ig">{{SVG:tija}}<h4>Pedir ayuda no es debilidad: es una forma de <em>cuidarte</em>.</h4><span class="hand">@psicologia.albap</span></div></div>
-      <div><p class="app-label">Post de Instagram · carrusel</p><div class="ig ig2">{{SVG:arc}}<div><h4 style="margin-bottom:12px">5 claves para <em>calmar</em> la ansiedad</h4><ol><li>Respira lento</li><li>Ponle nombre</li><li>Vuelve a los sentidos</li></ol></div><span class="hand" style="color:var(--bamboo)">Desliza →</span></div></div>
+      <div><p class="app-label">Post de Instagram · frase</p><div class="ig">{{SVG:inv}}<h4>Pedir ayuda no es debilidad: es una forma de <em>cuidarte</em>.</h4><span class="hand">@psicologia.albap</span></div></div>
+      <div><p class="app-label">Post de Instagram · carrusel</p><div class="ig ig2">{{SVG:tija}}<div><h4 style="margin-bottom:12px">5 claves para <em>calmar</em> la ansiedad</h4><ol><li>Respira lento</li><li>Ponle nombre</li><li>Vuelve a los sentidos</li></ol></div><span class="hand" style="color:var(--bamboo)">Desliza →</span></div></div>
       <div><p class="app-label">Tarjeta de visita · 85 × 55 mm</p>
         <div class="card-biz card-front">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
         <div class="card-biz card-back"><span><b>Alba Peñas Pérez</b><br>Psicòloga General Sanitària · Col. 32512</span><span>psicologia.albap@gmail.com<br>@psicologia.albap<br>Col·laboradora a Psicoparlem (Gavà) · Online</span></div>
       </div>
     </div>
-    <p class="foot" style="margin-top:40px">Archivos fuente en el repositorio: <code class="inline">src/assets/img/logo/</code> (SVG de las tres propuestas) y <code class="inline">src/assets/css/style.css</code> (colores y tipografías de la web).</p>
+    <p class="foot" style="margin-top:40px">Archivos fuente en el repositorio: <code class="inline">src/assets/img/logo/</code> (SVG del símbolo: color, invertido, monocromo y favicon) y <code class="inline">src/assets/css/style.css</code> (colores y tipografías de la web).</p>
   </div>
 </section>

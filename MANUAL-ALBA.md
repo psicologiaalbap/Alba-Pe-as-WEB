@@ -13,7 +13,7 @@ Hola, Alba. Este manual explica cómo funciona tu web, qué falta para publicarl
 - **Textos legales**: aviso legal, privacidad y cookies.
 - **Sin cookies de seguimiento**: no hace falta el típico banner de cookies.
 
-Brandbook (colores, logos, tipografías): https://claude.ai/artifact/1qWfKvDpEGniKiNQLgKfXZ
+Brandbook (colores, logo, tipografías): https://claude.ai/artifact/1qWfKvDpEGniKiNQLgKfXZ
 Maqueta navegable: https://claude.ai/artifact/9owZhiyCxvndxSFsJCBdcV
 
 ---
@@ -24,7 +24,6 @@ Maqueta navegable: https://claude.ai/artifact/9owZhiyCxvndxSFsJCBdcV
 |---|---|
 | **Tu foto** | Pásala a tu Claude: «Pon esta foto en la sección Sobre mí». |
 | **NIF** | Necesario por ley en el aviso legal. Díselo a tu Claude. |
-| **Elegir logo** | A (tallo, la que usa ahora la web), B (A de bambú) o C (refugio). Están en el brandbook. |
 | **Revisar los textos** | Sobre todo «Por qué psicología» (es una propuesta inventada) y los artículos del blog. |
 | **Idiomas de las sesiones** | En inglés y en francés pone que haces terapia en catalán y castellano. Confírmalo. |
 | **Registro sanitario del centro** | Opcional: si Psicoparlem quiere que aparezca su número de registro. |
@@ -91,7 +90,7 @@ Tu Claude puede cambiar textos, fotos y colores y escribir artículos. **Nada se
 - «Cambia la frase del inicio por: …»
 - «Añade una pregunta frecuente: ¿Hacéis informes psicológicos?»
 - «Pon esta foto mía en la sección Sobre mí.»
-- «Cambia el logo por la propuesta B.»
+- «Pon el logo en blanco en la firma del correo.»
 - «Oculta temporalmente el artículo sobre la adolescencia.»
 
 ### 4.4 Instagram dentro de la web
