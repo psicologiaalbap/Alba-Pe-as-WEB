@@ -3,14 +3,7 @@
   "locale": "fr_FR",
   "label": "Français",
   "short": "FR",
-  "slugs": {
-    "home": "",
-    "blog": "blog",
-    "legal": "mentions-legales",
-    "privacy": "confidentialite",
-    "cookies": "cookies",
-    "thanks": "merci"
-  },
+  "slugs": { "home": "", "blog": "blog", "legal": "mentions-legales", "privacy": "confidentialite", "cookies": "cookies", "thanks": "merci" },
   "meta": {
     "title": "Alba Peñas Psychologie · Psychologue à Gavà et en ligne",
     "description": "Alba Peñas, psychologue clinicienne (n° 32512). Thérapie pour enfants, adolescents, adultes et personnes âgées à Gavà, près de Barcelone (centre Psicoparlem), et en ligne. Anxiété, estime de soi, deuil, TCA et plus.",
@@ -18,276 +11,124 @@
     "blogDescription": "Des articles pour mieux se comprendre : anxiété, estime de soi, adolescence, gestion des émotions et bien-être psychologique, écrits par la psychologue Alba Peñas."
   },
   "nav": {
-    "home": "Accueil",
-    "about": "À propos",
-    "services": "Mon accompagnement",
-    "areas": "Ce que je traite",
-    "process": "Le processus",
-    "space": "Le cabinet",
-    "breathe": "Respirer",
-    "reviews": "Avis",
-    "blog": "Blog",
-    "faq": "Questions",
-    "contact": "Contact",
-    "menu": "Menu",
-    "close": "Fermer",
-    "skip": "Aller au contenu",
-    "book": "Prendre rendez-vous",
-    "language": "Langue"
+    "home": "Accueil", "about": "À propos", "services": "Mon accompagnement", "areas": "Ce que je traite", "process": "Le processus",
+    "space": "Le cabinet", "breathe": "Respirer", "reviews": "Avis", "blog": "Blog", "faq": "Questions", "contact": "Contact",
+    "menu": "Menu", "close": "Fermer", "skip": "Aller au contenu", "book": "Prendre rendez-vous", "language": "Langue"
   },
   "hero": {
-    "kicker": "Psychologue clinicienne · Gavà et en ligne",
-    "title": "Un espace pour parler en toute *sérénité*",
+    "kicker": "Psychologue clinicienne · N° 32512",
+    "title": "Un espace sûr pour <em>grandir</em> à votre rythme",
     "lead": "J'accompagne enfants, adolescents, adultes et personnes âgées pour comprendre ce qu'ils ressentent et trouver leurs propres outils. En cabinet à Gavà, près de Barcelone, et en ligne.",
-    "cta1": "Prendre un premier rendez-vous",
-    "cta2": "Me découvrir",
+    "cta1": "Prendre rendez-vous", "cta2": "Me découvrir",
     "moodQ": "Comment vous sentez-vous aujourd'hui ?",
     "moodHint": "Choisissez un mot. C'est juste pour vous.",
     "moods": [
-      {
-        "label": "Anxiété",
-        "msg": "L'anxiété épuise, mais elle peut se comprendre et se gérer. Vous n'avez pas à apprendre seul ou seule."
-      },
-      {
-        "label": "Tristesse",
-        "msg": "La tristesse a aussi des choses à nous dire. L'écouter avec douceur, c'est prendre soin de soi."
-      },
-      {
-        "label": "Épuisement",
-        "msg": "Quand tout pèse, s'arrêter n'est pas échouer. C'est le premier pas pour retrouver de l'énergie."
-      },
-      {
-        "label": "Confusion",
-        "msg": "Ne pas savoir par où commencer est plus courant qu'on ne le croit. Mettre des mots aide à y voir plus clair."
-      },
-      {
-        "label": "Envie de changer",
-        "msg": "Formidable ! Cet élan est un excellent point de départ. Faisons-le grandir ensemble."
-      }
+      { "label": "Anxiété", "msg": "L'anxiété épuise, mais elle peut se comprendre et se gérer. Vous n'avez pas à apprendre seul ou seule." },
+      { "label": "Tristesse", "msg": "La tristesse a aussi des choses à nous dire. L'écouter avec douceur, c'est prendre soin de soi." },
+      { "label": "Épuisement", "msg": "Quand tout pèse, s'arrêter n'est pas échouer. C'est le premier pas pour retrouver de l'énergie." },
+      { "label": "Confusion", "msg": "Ne pas savoir par où commencer est plus courant qu'on ne le croit. Mettre des mots aide à y voir plus clair." },
+      { "label": "Envie de changer", "msg": "Formidable ! Cet élan est un excellent point de départ. Faisons-le grandir ensemble." }
     ]
   },
   "bamboo": {
-    "quote": "Je travaille dans la proximité, le respect et l'*écoute*.",
-    "sign": "Alba Peñas"
+    "quote": "Le bambou passe des années à développer ses racines sous terre avant de pousser. La thérapie lui ressemble : ce que nous construisons à l'intérieur est ce qui vous soutient ensuite.",
+    "sign": "La philosophie de cet espace"
   },
   "about": {
     "kicker": "À propos",
-    "title": "Bonjour, je suis *Alba*",
+    "title": "Bonjour, je suis Alba",
     "paragraphs": [
       "Je suis une personne empathique, observatrice et engagée. J'aime travailler dans la proximité, le respect et l'écoute, en m'adaptant aux besoins de chaque personne et à son moment de vie.",
       "Depuis plusieurs années, je collabore en tant que psychologue clinicienne au centre Psicoparlem de Gavà, où je reçois des personnes de tous âges pour des motifs de consultation très variés."
     ],
     "photoPending": "Photo d'Alba (bientôt)",
-    "badges": [
-      "Psychologue clinicienne",
-      "N° 32512",
-      "En cabinet et en ligne"
-    ],
+    "badges": ["Psychologue clinicienne", "N° 32512", "En cabinet et en ligne"],
     "tabs": [
-      {
-        "id": "formation",
-        "label": "Formation",
-        "html": "<ul class='timeline'><li><strong>Licence en psychologie</strong></li><li><strong>Master en psychologie générale de la santé</strong> · Université Ramon Llull</li><li><strong>Master en psychologie intégrative</strong></li><li><strong>Formations spécifiques</strong> en anxiété, thérapie brève stratégique, premiers secours psychologiques et traitement de l'anorexie mentale</li></ul><p>Je considère la formation continue comme une part essentielle de mon métier : je continue donc à élargir et à actualiser mes connaissances afin d'offrir un accompagnement rigoureux et de qualité.</p>"
-      },
-      {
-        "id": "experience",
-        "label": "Expérience",
-        "html": "<ul class='timeline'><li><strong>Psychologue collaboratrice chez Psicoparlem (Gavà)</strong> · Thérapie individuelle avec des personnes de tous âges.</li><li><strong>Responsable du pôle psychologique en maisons de retraite</strong> · Évaluation et intervention individuelles et en groupe, suivi des résidents.</li><li><strong>Accompagnement d'adultes en situation de handicap</strong> · En milieu résidentiel.</li><li><strong>Stage dans un CSMIJ</strong> (centre de santé mentale infanto-juvénile) · Travail avec des enfants, des adolescents et des familles.</li><li><strong>Stage en hôpital de jour</strong> · Thérapies de groupe et participation à la supervision des cas.</li></ul>"
-      },
-      {
-        "id": "approche",
-        "label": "Ma façon de travailler",
-        "html": "<p>Je travaille selon une <strong>approche intégrative</strong> : il n'existe pas de recette unique, seulement celle qui vous correspond. J'associe des outils de différentes orientations fondées sur des preuves scientifiques et je les adapte à votre histoire, à votre moment et à vos objectifs.</p><p>Pour moi, la base de tout est la <strong>relation thérapeutique</strong> : un espace où vous pouvez vous sentir écouté ou écoutée sans jugement, en confiance, et d'où vous repartez à chaque séance avec quelque chose d'utile pour votre vie.</p>"
-      },
-      {
-        "id": "histoire",
-        "label": "Pourquoi la psychologie",
-        "html": "<p>Depuis toute petite, j'ai remarqué combien les personnes autour de moi portaient en silence ce qui les faisait souffrir : des amies qui ne savaient pas comment expliquer leur anxiété, des proches traversant un deuil sans espace pour l'exprimer, des adolescents qui se sentaient seuls tout en étant entourés.</p><p>J'ai compris que, souvent, ce qui manque n'est pas la force, mais <strong>un lieu sûr pour mettre des mots</strong> et quelqu'un pour vous accompagner sur le chemin. C'est pour cela que j'ai choisi la psychologie : pour être ce lieu pour qui en a besoin.</p>"
-      }
+      { "id": "formation", "label": "Formation", "html": "<ul class='timeline'><li><strong>Licence en psychologie</strong></li><li><strong>Master en psychologie générale de la santé</strong> · Université Ramon Llull</li><li><strong>Master en psychologie intégrative</strong></li><li><strong>Formations spécifiques</strong> en anxiété, thérapie brève stratégique, premiers secours psychologiques et traitement de l'anorexie mentale</li></ul><p>Je considère la formation continue comme une part essentielle de mon métier : je continue donc à élargir et à actualiser mes connaissances afin d'offrir un accompagnement rigoureux et de qualité.</p>" },
+      { "id": "experience", "label": "Expérience", "html": "<ul class='timeline'><li><strong>Psychologue collaboratrice chez Psicoparlem (Gavà)</strong> · Thérapie individuelle avec des personnes de tous âges.</li><li><strong>Responsable du pôle psychologique en maisons de retraite</strong> · Évaluation et intervention individuelles et en groupe, suivi des résidents.</li><li><strong>Accompagnement d'adultes en situation de handicap</strong> · En milieu résidentiel.</li><li><strong>Stage dans un CSMIJ</strong> (centre de santé mentale infanto-juvénile) · Travail avec des enfants, des adolescents et des familles.</li><li><strong>Stage en hôpital de jour</strong> · Thérapies de groupe et participation à la supervision des cas.</li></ul>" },
+      { "id": "approche", "label": "Ma façon de travailler", "html": "<p>Je travaille selon une <strong>approche intégrative</strong> : il n'existe pas de recette unique, seulement celle qui vous correspond. J'associe des outils de différentes orientations fondées sur des preuves scientifiques et je les adapte à votre histoire, à votre moment et à vos objectifs.</p><p>Pour moi, la base de tout est la <strong>relation thérapeutique</strong> : un espace où vous pouvez vous sentir écouté ou écoutée sans jugement, en confiance, et d'où vous repartez à chaque séance avec quelque chose d'utile pour votre vie.</p>" },
+      { "id": "histoire", "label": "Pourquoi la psychologie", "html": "<p>Depuis toute petite, j'ai remarqué combien les personnes autour de moi portaient en silence ce qui les faisait souffrir : des amies qui ne savaient pas comment expliquer leur anxiété, des proches traversant un deuil sans espace pour l'exprimer, des adolescents qui se sentaient seuls tout en étant entourés.</p><p>J'ai compris que, souvent, ce qui manque n'est pas la force, mais <strong>un lieu sûr pour mettre des mots</strong> et quelqu'un pour vous accompagner sur le chemin. C'est pour cela que j'ai choisi la psychologie : pour être ce lieu pour qui en a besoin.</p>" }
     ]
   },
   "services": {
     "kicker": "Mon accompagnement",
-    "title": "Une thérapie individuelle, en cabinet ou depuis *chez vous*",
+    "title": "Une thérapie individuelle, près de chez vous ou depuis chez vous",
     "lead": "Chaque séance dure une heure. Vous choisissez la modalité dans laquelle vous vous sentez le plus à l'aise.",
     "cards": [
-      {
-        "tag": "En cabinet",
-        "title": "À Gavà",
-        "text": "Je suis psychologue collaboratrice au centre Psicoparlem de Gavà, un lieu calme et chaleureux pensé pour la thérapie. Je vous enverrai l'adresse lors de la prise de rendez-vous.",
-        "img": "conversa"
-      },
-      {
-        "tag": "En ligne",
-        "title": "Où que vous soyez",
-        "text": "Des séances en visioconférence, avec la même proximité et la même confidentialité qu'en cabinet. Idéal si vous habitez loin, manquez de temps ou vous sentez mieux chez vous.",
-        "img": "online"
-      }
+      { "tag": "En cabinet", "title": "À Gavà", "text": "Je suis psychologue collaboratrice au centre Psicoparlem de Gavà, un lieu calme et chaleureux pensé pour la thérapie. Je vous enverrai l'adresse lors de la prise de rendez-vous.", "img": "conversa" },
+      { "tag": "En ligne", "title": "Où que vous soyez", "text": "Des séances en visioconférence, avec la même proximité et la même confidentialité qu'en cabinet. Idéal si vous habitez loin, manquez de temps ou vous sentez mieux chez vous.", "img": "online" }
     ],
     "whoTitle": "Pour qui",
     "who": [
-      {
-        "icon": "seed",
-        "title": "Enfants",
-        "text": "Un accompagnement émotionnel adapté à leur âge, en lien avec la famille."
-      },
-      {
-        "icon": "sprout",
-        "title": "Adolescents",
-        "text": "Un espace à eux pour se comprendre dans une période de grands changements."
-      },
-      {
-        "icon": "plant",
-        "title": "Adultes",
-        "text": "Pour mettre de l'ordre dans ce que vous ressentez et retrouver le bien-être."
-      },
-      {
-        "icon": "tree",
-        "title": "Personnes âgées",
-        "text": "Écoute et soutien face aux changements et aux pertes de cette étape."
-      }
+      { "icon": "seed", "title": "Enfants", "text": "Un accompagnement émotionnel adapté à leur âge, en lien avec la famille." },
+      { "icon": "sprout", "title": "Adolescents", "text": "Un espace à eux pour se comprendre dans une période de grands changements." },
+      { "icon": "plant", "title": "Adultes", "text": "Pour mettre de l'ordre dans ce que vous ressentez et retrouver le bien-être." },
+      { "icon": "tree", "title": "Personnes âgées", "text": "Écoute et soutien face aux changements et aux pertes de cette étape." }
     ],
     "duration": "Séances de 60 minutes"
   },
   "areas": {
     "kicker": "Ce que je traite",
-    "title": "Les raisons pour lesquelles on vient *consulter*",
+    "title": "Les raisons pour lesquelles on vient consulter",
     "lead": "Touchez chaque mot pour en savoir un peu plus.",
     "items": [
-      {
-        "name": "Anxiété",
-        "text": "Inquiétude constante, nervosité, oppression dans la poitrine, crises de panique. Nous apprendrons à comprendre ce que l'anxiété vous dit et à en réduire l'intensité."
-      },
-      {
-        "name": "Gestion des émotions",
-        "text": "Identifier, comprendre et réguler ce que vous ressentez, pour que vos émotions vous informent sans vous submerger."
-      },
-      {
-        "name": "Estime de soi",
-        "text": "Construire une relation plus douce et plus juste avec vous-même, en laissant derrière vous l'exigence qui fait mal."
-      },
-      {
-        "name": "Stress",
-        "text": "Quand le travail, les études ou le quotidien vous dépassent. Nous retrouvons l'équilibre et les limites."
-      },
-      {
-        "name": "Dépression",
-        "text": "Tristesse persistante, manque d'énergie ou d'envie. Nous avançons pas à pas pour vous reconnecter à ce qui compte pour vous."
-      },
-      {
-        "name": "Deuil",
-        "text": "Un accompagnement face à la perte d'un être cher ou d'une étape de vie, en respectant votre rythme."
-      },
-      {
-        "name": "Addictions",
-        "text": "Comprendre la fonction du comportement addictif et construire des alternatives plus saines."
-      },
-      {
-        "name": "TCA",
-        "text": "Troubles du comportement alimentaire : un accompagnement spécialisé et attentif dans la relation à la nourriture et au corps."
-      },
-      {
-        "name": "Adolescence",
-        "text": "Changements, identité, relations, études. Un espace où l'adolescent se sent écouté et compris."
-      },
-      {
-        "name": "Changements de vie",
-        "text": "Déménagement, séparation, parentalité, retraite… des moments qui bousculent et qu'il n'est pas nécessaire de traverser seul ou seule."
-      },
-      {
-        "name": "Adaptation",
-        "text": "S'adapter à de nouvelles situations personnelles, professionnelles ou de santé."
-      },
-      {
-        "name": "Et bien plus",
-        "text": "Si vous ne trouvez pas ici ce que vous vivez, écrivez-moi quand même. Nous en parlerons ensemble."
-      }
+      { "name": "Anxiété", "text": "Inquiétude constante, nervosité, oppression dans la poitrine, crises de panique. Nous apprendrons à comprendre ce que l'anxiété vous dit et à en réduire l'intensité." },
+      { "name": "Gestion des émotions", "text": "Identifier, comprendre et réguler ce que vous ressentez, pour que vos émotions vous informent sans vous submerger." },
+      { "name": "Estime de soi", "text": "Construire une relation plus douce et plus juste avec vous-même, en laissant derrière vous l'exigence qui fait mal." },
+      { "name": "Stress", "text": "Quand le travail, les études ou le quotidien vous dépassent. Nous retrouvons l'équilibre et les limites." },
+      { "name": "Dépression", "text": "Tristesse persistante, manque d'énergie ou d'envie. Nous avançons pas à pas pour vous reconnecter à ce qui compte pour vous." },
+      { "name": "Deuil", "text": "Un accompagnement face à la perte d'un être cher ou d'une étape de vie, en respectant votre rythme." },
+      { "name": "Addictions", "text": "Comprendre la fonction du comportement addictif et construire des alternatives plus saines." },
+      { "name": "TCA", "text": "Troubles du comportement alimentaire : un accompagnement spécialisé et attentif dans la relation à la nourriture et au corps." },
+      { "name": "Adolescence", "text": "Changements, identité, relations, études. Un espace où l'adolescent se sent écouté et compris." },
+      { "name": "Changements de vie", "text": "Déménagement, séparation, parentalité, retraite… des moments qui bousculent et qu'il n'est pas nécessaire de traverser seul ou seule." },
+      { "name": "Adaptation", "text": "S'adapter à de nouvelles situations personnelles, professionnelles ou de santé." },
+      { "name": "Et bien plus", "text": "Si vous ne trouvez pas ici ce que vous vivez, écrivez-moi quand même. Nous en parlerons ensemble." }
     ]
   },
   "process": {
     "kicker": "Le processus",
-    "title": "Faire le premier pas est plus *simple* qu'il n'y paraît",
+    "title": "Faire le premier pas est plus simple qu'il n'y paraît",
     "steps": [
-      {
-        "title": "Écrivez-moi",
-        "text": "Remplissez le formulaire de contact en quelques lignes. Inutile de tout expliquer."
-      },
-      {
-        "title": "Je vous appelle",
-        "text": "Je vous passerai un bref appel d'information pour répondre à vos questions et trouver un horaire qui vous convient."
-      },
-      {
-        "title": "Première séance",
-        "text": "Nous faisons connaissance, vous me racontez ce qui se passe et nous définissons ensemble ce que vous souhaitez travailler."
-      },
-      {
-        "title": "Votre parcours",
-        "text": "Nous avançons à votre rythme, avec des outils pratiques, en faisant le point sur votre ressenti tout au long du chemin."
-      }
+      { "title": "Écrivez-moi", "text": "Remplissez le formulaire de contact en quelques lignes. Inutile de tout expliquer." },
+      { "title": "Je vous appelle", "text": "Je vous passerai un bref appel d'information pour répondre à vos questions et trouver un horaire qui vous convient." },
+      { "title": "Première séance", "text": "Nous faisons connaissance, vous me racontez ce qui se passe et nous définissons ensemble ce que vous souhaitez travailler." },
+      { "title": "Votre parcours", "text": "Nous avançons à votre rythme, avec des outils pratiques, en faisant le point sur votre ressenti tout au long du chemin." }
     ]
   },
   "space": {
     "kicker": "Le cabinet",
-    "title": "Un lieu *paisible* pour parler",
+    "title": "Un lieu calme pour parler en toute sérénité",
     "text": "Je conçois le cabinet comme un refuge : lumière naturelle, fauteuils confortables et l'intimité nécessaire pour vous sentir à l'aise. Faites glisser les photos pour jeter un coup d'œil.",
-    "alts": [
-      "Fauteuils de la salle de thérapie",
-      "Salle avec fauteuils et lumière naturelle",
-      "Bureau du cabinet",
-      "Coin du cabinet avec un meuble en bois",
-      "Cabinet et couloir du centre Psicoparlem",
-      "Fauteuil et fenêtre du cabinet"
-    ]
+    "alts": ["Fauteuils de la salle de thérapie", "Salle avec fauteuils et lumière naturelle", "Bureau du cabinet", "Coin du cabinet avec un meuble en bois", "Cabinet et couloir du centre Psicoparlem", "Fauteuil et fenêtre du cabinet"]
   },
   "breathe": {
     "kicker": "Une pause pour vous",
-    "title": "Respirez avec moi pendant une *minute*",
+    "title": "Respirez avec moi pendant une minute",
     "text": "Suivez le cercle : inspirez quand il grandit, retenez quand il s'arrête et relâchez l'air quand il rapetisse. Une respiration lente aide le corps à sortir de l'état d'alerte.",
-    "start": "Commencer",
-    "stop": "Arrêter",
-    "inhale": "Inspirez",
-    "hold": "Retenez",
-    "exhale": "Relâchez",
-    "ready": "Prêt·e ?",
-    "done": "Bravo. Comment vous sentez-vous maintenant ?"
+    "start": "Commencer", "stop": "Arrêter", "inhale": "Inspirez", "hold": "Retenez", "exhale": "Relâchez", "ready": "Prêt·e ?", "done": "Bravo. Comment vous sentez-vous maintenant ?"
   },
   "reviews": {
     "kicker": "Avis",
-    "title": "Ce que disent les personnes que j'ai *accompagnées*",
+    "title": "Ce que disent les personnes que j'ai accompagnées",
     "note": "Avis authentiques partagés avec le consentement des patients (traduits de l'espagnol).",
-    "prev": "Précédent",
-    "next": "Suivant",
+    "prev": "Précédent", "next": "Suivant",
     "items": [
-      {
-        "text": "Dès le premier jour, il m'a été très facile de m'ouvrir à elle. Elle est très proche et les outils qu'elle m'a donnés m'ont énormément aidé.",
-        "author": "Personne en thérapie individuelle"
-      },
-      {
-        "text": "Alba est tout ce qu'un patient recherche en thérapie : empathie, proximité et professionnalisme. Elle m'a aidé à un moment où j'en avais particulièrement besoin, en m'écoutant sans juger et en m'accompagnant avec compréhension tout au long du processus. Je ne peux que la remercier pour son dévouement, son implication et l'affection avec laquelle elle m'a toujours accompagné à chaque séance. Sans aucun doute, une grande professionnelle que je recommanderais.",
-        "author": "Personne en thérapie individuelle"
-      },
-      {
-        "text": "Je vois Alba depuis un peu plus de deux ans, et demander de l'aide a vraiment été l'une des meilleures décisions de ma vie. Nous avons beaucoup travaillé ensemble et elle m'a aidée à gérer et à comprendre des choses que, seule, je n'aurais sûrement pas su affronter. Je la recommande particulièrement pour sa façon de travailler et de vous accompagner tout au long du processus. Il est très important de trouver une professionnelle avec qui l'on se sent à l'aise et en confiance, et c'est ce que vous trouverez avec elle. Je la recommande à 200 %.",
-        "author": "Personne suivie depuis 2 ans"
-      }
+      { "text": "Dès le premier jour, il m'a été très facile de m'ouvrir à elle. Elle est très proche et les outils qu'elle m'a donnés m'ont énormément aidé.", "author": "Personne en thérapie individuelle" },
+      { "text": "Alba est tout ce qu'un patient recherche en thérapie : empathie, proximité et professionnalisme. Elle m'a aidé à un moment où j'en avais particulièrement besoin, en m'écoutant sans juger et en m'accompagnant avec compréhension tout au long du processus. Je ne peux que la remercier pour son dévouement, son implication et l'affection avec laquelle elle m'a toujours accompagné à chaque séance. Sans aucun doute, une grande professionnelle que je recommanderais.", "author": "Personne en thérapie individuelle" },
+      { "text": "Je vois Alba depuis un peu plus de deux ans, et demander de l'aide a vraiment été l'une des meilleures décisions de ma vie. Nous avons beaucoup travaillé ensemble et elle m'a aidée à gérer et à comprendre des choses que, seule, je n'aurais sûrement pas su affronter. Je la recommande particulièrement pour sa façon de travailler et de vous accompagner tout au long du processus. Il est très important de trouver une professionnelle avec qui l'on se sent à l'aise et en confiance, et c'est ce que vous trouverez avec elle. Je la recommande à 200 %.", "author": "Personne suivie depuis 2 ans" }
     ]
   },
   "blog": {
     "kicker": "Blog",
-    "title": "Des lectures pour mieux vous *comprendre*",
+    "title": "Des lectures pour mieux vous comprendre",
     "lead": "De courts articles sur les émotions, les relations et le bien-être, écrits avec douceur et sans jargon.",
-    "readMore": "Lire l'article",
-    "all": "Voir tous les articles",
-    "minutes": "min de lecture",
-    "back": "Retour au blog",
-    "more": "Continuer la lecture",
-    "ctaTitle": "Vous vous êtes reconnu ou reconnue ?",
-    "ctaText": "Si vous souhaitez en parler dans un espace sûr, écrivez-moi.",
-    "ctaBtn": "Me contacter"
+    "readMore": "Lire l'article", "all": "Voir tous les articles", "minutes": "min de lecture", "back": "Retour au blog",
+    "more": "Continuer la lecture", "ctaTitle": "Vous vous êtes reconnu ou reconnue ?", "ctaText": "Si vous souhaitez en parler dans un espace sûr, écrivez-moi.", "ctaBtn": "Me contacter"
   },
   "instagram": {
     "kicker": "Instagram",
-    "title": "De petites idées pour le *quotidien*",
+    "title": "De petites idées pour le quotidien",
     "text": "Sur Instagram, je partage des réflexions, des ressources et des conseils pratiques de psychologie (en espagnol et en catalan). À bientôt !",
     "cta": "Me suivre sur Instagram",
     "load": "Afficher les dernières publications",
@@ -295,66 +136,28 @@
   },
   "faq": {
     "kicker": "Questions fréquentes",
-    "title": "Vous vous demandez *peut-être*…",
+    "title": "Vous vous demandez peut-être…",
     "items": [
-      {
-        "q": "Comment savoir si j'ai besoin de consulter un psychologue ?",
-        "a": "Si quelque chose vous fait souffrir depuis un moment, vous empêche de vous reposer, de profiter ou d'être en relation comme vous le souhaiteriez, ou si vous ressentez simplement le besoin d'un espace pour vous, c'est un bon moment pour demander de l'aide. Inutile d'attendre que tout aille très mal."
-      },
-      {
-        "q": "Combien de temps dure une séance ?",
-        "a": "Les séances durent une heure. Nous décidons ensemble de la fréquence selon vos besoins et l'étape du processus."
-      },
-      {
-        "q": "La thérapie en ligne est-elle aussi efficace ?",
-        "a": "Oui. La recherche montre que la thérapie en ligne est efficace pour de nombreux motifs de consultation. Il vous suffit d'un endroit calme, d'une bonne connexion et d'écouteurs."
-      },
-      {
-        "q": "Recevez-vous des enfants et des adolescents ?",
-        "a": "Oui. Je travaille avec des personnes de tous âges. Pour les mineurs, la famille fait partie du processus et le consentement des parents ou tuteurs légaux est nécessaire."
-      },
-      {
-        "q": "Où se trouve le cabinet ?",
-        "a": "Je consulte en tant que psychologue collaboratrice au centre Psicoparlem de Gavà. Lors de la prise du premier rendez-vous, je vous enverrai l'adresse et l'itinéraire."
-      },
-      {
-        "q": "Dans quelles langues se déroulent les séances ?",
-        "a": "Les séances ont lieu en catalan ou en espagnol. Écrivez-moi et nous verrons comment je peux au mieux vous aider."
-      },
-      {
-        "q": "Quel est le tarif ?",
-        "a": "Écrivez-moi et je vous l'expliquerai personnellement lors de l'appel d'information, ainsi que toute autre question que vous pourriez avoir."
-      },
-      {
-        "q": "Ce que je raconte est-il confidentiel ?",
-        "a": "Absolument. Je suis tenue au secret professionnel et au Code de déontologie de la psychologie. Vos informations sont traitées avec le plus grand soin."
-      }
+      { "q": "Comment savoir si j'ai besoin de consulter un psychologue ?", "a": "Si quelque chose vous fait souffrir depuis un moment, vous empêche de vous reposer, de profiter ou d'être en relation comme vous le souhaiteriez, ou si vous ressentez simplement le besoin d'un espace pour vous, c'est un bon moment pour demander de l'aide. Inutile d'attendre que tout aille très mal." },
+      { "q": "Combien de temps dure une séance ?", "a": "Les séances durent une heure. Nous décidons ensemble de la fréquence selon vos besoins et l'étape du processus." },
+      { "q": "La thérapie en ligne est-elle aussi efficace ?", "a": "Oui. La recherche montre que la thérapie en ligne est efficace pour de nombreux motifs de consultation. Il vous suffit d'un endroit calme, d'une bonne connexion et d'écouteurs." },
+      { "q": "Recevez-vous des enfants et des adolescents ?", "a": "Oui. Je travaille avec des personnes de tous âges. Pour les mineurs, la famille fait partie du processus et le consentement des parents ou tuteurs légaux est nécessaire." },
+      { "q": "Où se trouve le cabinet ?", "a": "Je consulte en tant que psychologue collaboratrice au centre Psicoparlem de Gavà. Lors de la prise du premier rendez-vous, je vous enverrai l'adresse et l'itinéraire." },
+      { "q": "Dans quelles langues se déroulent les séances ?", "a": "Les séances ont lieu en catalan ou en espagnol. Écrivez-moi et nous verrons comment je peux au mieux vous aider." },
+      { "q": "Quel est le tarif ?", "a": "Écrivez-moi et je vous l'expliquerai personnellement lors de l'appel d'information, ainsi que toute autre question que vous pourriez avoir." },
+      { "q": "Ce que je raconte est-il confidentiel ?", "a": "Absolument. Je suis tenue au secret professionnel et au Code de déontologie de la psychologie. Vos informations sont traitées avec le plus grand soin." }
     ]
   },
   "contact": {
     "kicker": "Contact",
-    "title": "Vous n'avez pas à traverser cela *seul ou seule*",
+    "title": "On en parle ?",
     "lead": "Écrivez-moi et je vous appellerai pour vous expliquer ma façon de travailler et trouver un créneau pour la première séance.",
-    "name": "Nom",
-    "email": "E-mail",
-    "phone": "Téléphone (facultatif)",
-    "mode": "Modalité préférée",
-    "modeOptions": [
-      "En cabinet (Gavà)",
-      "En ligne",
-      "Je ne sais pas encore"
-    ],
-    "forWhom": "La consultation est pour…",
-    "forOptions": [
-      "Moi",
-      "Mon enfant",
-      "Une autre personne"
-    ],
-    "message": "Message",
-    "messagePh": "Expliquez-moi brièvement ce qui vous amène et à quel moment je peux vous appeler. Inutile d'entrer dans les détails.",
+    "name": "Nom", "email": "E-mail", "phone": "Téléphone (facultatif)",
+    "mode": "Modalité préférée", "modeOptions": ["En cabinet (Gavà)", "En ligne", "Je ne sais pas encore"],
+    "forWhom": "La consultation est pour…", "forOptions": ["Moi", "Mon enfant", "Une autre personne"],
+    "message": "Message", "messagePh": "Expliquez-moi brièvement ce qui vous amène et à quel moment je peux vous appeler. Inutile d'entrer dans les détails.",
     "consent": "J'ai lu et j'accepte la <a href='{privacy}'>politique de confidentialité</a>.",
-    "submit": "Envoyer le message",
-    "sending": "Envoi…",
+    "submit": "Envoyer le message", "sending": "Envoi…",
     "direct": "Vous pouvez aussi m'écrire à",
     "crisis": "Si vous traversez une crise ou avez des pensées de vous faire du mal, appelez le <strong>112</strong> (urgences européennes) ou, en Espagne, le <strong>024</strong> (ligne de prévention du suicide), disponibles 24 h/24."
   },
@@ -363,19 +166,13 @@
     "role": "Psychologue clinicienne",
     "collab": "Collaboratrice au centre Psicoparlem (Gavà)",
     "online": "Séances en cabinet et en ligne",
-    "legal": "Mentions légales",
-    "privacy": "Confidentialité",
-    "cookies": "Cookies",
+    "legal": "Mentions légales", "privacy": "Confidentialité", "cookies": "Cookies",
     "rights": "Tous droits réservés."
   },
   "thanks": {
-    "title": "Merci de m'avoir *écrit*",
+    "title": "Merci de m'avoir écrit",
     "text": "J'ai bien reçu votre message. Je vous répondrai dès que possible, généralement sous 48 heures ouvrées.",
     "back": "Retour à l'accueil"
   },
-  "notFound": {
-    "title": "Cette page n'*existe* pas",
-    "text": "Le lien a peut-être changé. Revenons en lieu sûr.",
-    "back": "Aller à l'accueil"
-  }
+  "notFound": { "title": "Cette page n'existe pas", "text": "Le lien a peut-être changé. Revenons en lieu sûr.", "back": "Aller à l'accueil" }
 }

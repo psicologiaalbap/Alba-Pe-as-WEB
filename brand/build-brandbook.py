@@ -4,10 +4,10 @@ here = os.path.dirname(os.path.abspath(__file__)); root = os.path.dirname(here)
 t = open(os.path.join(here, 'brandbook.template.html')).read()
 svgs = {'tija': 'simbol-tija', 'inv': 'simbol-invers', 'mono': 'simbol-mono', 'fav': 'favicon'}
 def svg(m):
-    s = open(os.path.join(root, 'src/assets/img/logo', svgs[m.group(1)] + '.svg')).read()
+    s = open(os.path.join(here, 'logo', svgs[m.group(1)] + '.svg')).read()
     return re.sub(r'role="img" aria-label="[^"]*"', 'aria-hidden="true"', s)
 def svguri(m):
-    data = open(os.path.join(root, 'src/assets/img/logo', svgs[m.group(1)] + '.svg'), 'rb').read()
+    data = open(os.path.join(here, 'logo', svgs[m.group(1)] + '.svg'), 'rb').read()
     return 'data:image/svg+xml;base64,' + base64.b64encode(data).decode()
 t = re.sub(r'\{\{SVGURI:(\w+)\}\}', svguri, t)
 t = re.sub(r'\{\{SVG:(\w+)\}\}', svg, t)
@@ -18,7 +18,7 @@ def img(m):
     return f'<div class="frame"><img alt="" src="data:image/jpeg;base64,{base64.b64encode(data).decode()}"></div>'
 t = re.sub(r'\{\{IMG:([\w-]+)\}\}', img, t)
 def font(m):
-    data = open(os.path.join(root, 'src/assets/fonts', m.group(1) + '.woff2'), 'rb').read()
+    data = open(os.path.join(here, 'fonts', m.group(1) + '.woff2'), 'rb').read()
     return 'data:font/woff2;base64,' + base64.b64encode(data).decode()
 t = re.sub(r'\{\{FONT:([\w-]+)\}\}', font, t)
 open(os.path.join(here, 'brandbook.html'), 'w').write(t)

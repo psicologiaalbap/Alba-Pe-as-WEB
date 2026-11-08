@@ -198,11 +198,11 @@
   });
 
   /* ---------- fulla que cau en clicar el logo ---------- */
-  if (!reduced) $$('.site-header .brand').forEach(brand => brand.addEventListener('mouseenter', () => {
+  if (!reduced) $$('.brand .logo-mark').forEach(logo => logo.closest('.brand').addEventListener('mouseenter', () => {
     const leaf = document.createElement('span');
     leaf.className = 'falling-leaf';
-    const r = brand.getBoundingClientRect();
-    leaf.style.left = `${r.left + r.width * .8}px`; leaf.style.top = `${r.top + r.height * .2}px`;
+    const r = logo.getBoundingClientRect();
+    leaf.style.left = `${r.left + r.width * .7}px`; leaf.style.top = `${r.top + r.height * .3}px`;
     document.body.appendChild(leaf); setTimeout(() => leaf.remove(), 2600);
   }));
 })();

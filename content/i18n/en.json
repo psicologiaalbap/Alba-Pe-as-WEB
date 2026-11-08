@@ -3,14 +3,7 @@
   "locale": "en_GB",
   "label": "English",
   "short": "EN",
-  "slugs": {
-    "home": "",
-    "blog": "blog",
-    "legal": "legal-notice",
-    "privacy": "privacy",
-    "cookies": "cookies",
-    "thanks": "thank-you"
-  },
+  "slugs": { "home": "", "blog": "blog", "legal": "legal-notice", "privacy": "privacy", "cookies": "cookies", "thanks": "thank-you" },
   "meta": {
     "title": "Alba Peñas Psychology · Psychologist in Gavà and online",
     "description": "Alba Peñas, registered health psychologist (Lic. 32512). Therapy for children, teenagers, adults and older adults in Gavà, near Barcelona (Psicoparlem centre), and online. Anxiety, self-esteem, grief, eating disorders and more.",
@@ -18,276 +11,124 @@
     "blogDescription": "Articles to help you understand yourself better: anxiety, self-esteem, adolescence, emotional regulation and wellbeing, written by psychologist Alba Peñas."
   },
   "nav": {
-    "home": "Home",
-    "about": "About me",
-    "services": "How I can help",
-    "areas": "What I work on",
-    "process": "The process",
-    "space": "The space",
-    "breathe": "Breathe",
-    "reviews": "Reviews",
-    "blog": "Blog",
-    "faq": "FAQ",
-    "contact": "Contact",
-    "menu": "Menu",
-    "close": "Close",
-    "skip": "Skip to content",
-    "book": "Book a session",
-    "language": "Language"
+    "home": "Home", "about": "About me", "services": "How I can help", "areas": "What I work on", "process": "The process",
+    "space": "The space", "breathe": "Breathe", "reviews": "Reviews", "blog": "Blog", "faq": "FAQ", "contact": "Contact",
+    "menu": "Menu", "close": "Close", "skip": "Skip to content", "book": "Book a session", "language": "Language"
   },
   "hero": {
-    "kicker": "Registered Health Psychologist · Gavà & online",
-    "title": "A space to talk things through *calmly*",
+    "kicker": "Registered health psychologist · Lic. 32512",
+    "title": "A safe space to <em>grow</em> at your own pace",
     "lead": "I support children, teenagers, adults and older adults in understanding what they feel and finding their own tools. In person in Gavà, near Barcelona, and online.",
-    "cta1": "Book your first session",
-    "cta2": "Get to know me",
+    "cta1": "Book a session", "cta2": "Get to know me",
     "moodQ": "How are you feeling today?",
     "moodHint": "Pick a word. It's just for you.",
     "moods": [
-      {
-        "label": "Anxious",
-        "msg": "Anxiety is exhausting, but it can be understood and managed. You don't have to learn how on your own."
-      },
-      {
-        "label": "Sad",
-        "msg": "Sadness has something to tell us too. Listening to it gently is a way of taking care of yourself."
-      },
-      {
-        "label": "Exhausted",
-        "msg": "When everything feels heavy, stopping is not failing. It's the first step towards getting your energy back."
-      },
-      {
-        "label": "Lost",
-        "msg": "Not knowing where to start is more common than it seems. Putting it into words helps to make sense of it."
-      },
-      {
-        "label": "Ready for change",
-        "msg": "Wonderful! That drive is a great starting point. Let's help it grow together."
-      }
+      { "label": "Anxious", "msg": "Anxiety is exhausting, but it can be understood and managed. You don't have to learn how on your own." },
+      { "label": "Sad", "msg": "Sadness has something to tell us too. Listening to it gently is a way of taking care of yourself." },
+      { "label": "Exhausted", "msg": "When everything feels heavy, stopping is not failing. It's the first step towards getting your energy back." },
+      { "label": "Lost", "msg": "Not knowing where to start is more common than it seems. Putting it into words helps to make sense of it." },
+      { "label": "Ready for change", "msg": "Wonderful! That drive is a great starting point. Let's help it grow together." }
     ]
   },
   "bamboo": {
-    "quote": "I work from a place of closeness, respect and *listening*.",
-    "sign": "Alba Peñas"
+    "quote": "Bamboo spends years growing roots underground before it shoots up. Therapy is similar: what we build inside is what holds you up later.",
+    "sign": "The philosophy behind this space"
   },
   "about": {
     "kicker": "About me",
-    "title": "Hi, I'm *Alba*",
+    "title": "Hi, I'm Alba",
     "paragraphs": [
       "I am empathetic, observant and committed. I like to work from a place of warmth, respect and listening, adapting to each person's needs and stage of life.",
       "For several years I have worked as a health psychologist at the Psicoparlem centre in Gavà, where I see people of all ages with a wide range of concerns."
     ],
     "photoPending": "Photo of Alba (coming soon)",
-    "badges": [
-      "Registered Health Psychologist",
-      "Lic. 32512",
-      "In person & online"
-    ],
+    "badges": ["Registered Health Psychologist", "Lic. 32512", "In person & online"],
     "tabs": [
-      {
-        "id": "education",
-        "label": "Education",
-        "html": "<ul class='timeline'><li><strong>Bachelor's degree in Psychology</strong></li><li><strong>Master's degree in General Health Psychology</strong> · Ramon Llull University</li><li><strong>Master's degree in Integrative Psychology</strong></li><li><strong>Specialised training</strong> in anxiety, brief strategic therapy, psychological first aid and the treatment of anorexia nervosa</li></ul><p>I see ongoing training as an essential part of my profession, so I keep expanding and updating my knowledge to offer rigorous, high-quality care.</p>"
-      },
-      {
-        "id": "experience",
-        "label": "Experience",
-        "html": "<ul class='timeline'><li><strong>Associate psychologist at Psicoparlem (Gavà)</strong> · Individual therapy with people of all ages.</li><li><strong>Head of psychology in care homes for older adults</strong> · Individual and group assessment and intervention, and follow-up of residents.</li><li><strong>Support for adults with disabilities</strong> · In a residential setting.</li><li><strong>Placement at a CSMIJ</strong> (child and adolescent mental health centre) · Working with children, teenagers and families.</li><li><strong>Placement at a Day Hospital</strong> · Group therapy and participation in case supervision.</li></ul>"
-      },
-      {
-        "id": "approach",
-        "label": "How I work",
-        "html": "<p>I work from an <strong>integrative approach</strong>: there is no one-size-fits-all recipe, only the one that fits you. I combine evidence-based tools from different orientations and adapt them to your story, your moment and your goals.</p><p>For me, the foundation of everything is the <strong>therapeutic relationship</strong>: a space where you can feel heard without judgement, calmly and with trust, and where you leave each session with something useful for your life.</p>"
-      },
-      {
-        "id": "story",
-        "label": "Why psychology",
-        "html": "<p>Ever since I was young, I noticed how people around me silently carried things that made them suffer: friends who didn't know how to explain their anxiety, relatives going through grief with no space to express it, teenagers who felt alone even when surrounded by people.</p><p>I realised that often what's missing isn't strength, but <strong>a safe place to put things into words</strong> and someone to walk alongside you as you find your way. That's why I chose psychology: to be that place for anyone who needs it.</p>"
-      }
+      { "id": "education", "label": "Education", "html": "<ul class='timeline'><li><strong>Bachelor's degree in Psychology</strong></li><li><strong>Master's degree in General Health Psychology</strong> · Ramon Llull University</li><li><strong>Master's degree in Integrative Psychology</strong></li><li><strong>Specialised training</strong> in anxiety, brief strategic therapy, psychological first aid and the treatment of anorexia nervosa</li></ul><p>I see ongoing training as an essential part of my profession, so I keep expanding and updating my knowledge to offer rigorous, high-quality care.</p>" },
+      { "id": "experience", "label": "Experience", "html": "<ul class='timeline'><li><strong>Associate psychologist at Psicoparlem (Gavà)</strong> · Individual therapy with people of all ages.</li><li><strong>Head of psychology in care homes for older adults</strong> · Individual and group assessment and intervention, and follow-up of residents.</li><li><strong>Support for adults with disabilities</strong> · In a residential setting.</li><li><strong>Placement at a CSMIJ</strong> (child and adolescent mental health centre) · Working with children, teenagers and families.</li><li><strong>Placement at a Day Hospital</strong> · Group therapy and participation in case supervision.</li></ul>" },
+      { "id": "approach", "label": "How I work", "html": "<p>I work from an <strong>integrative approach</strong>: there is no one-size-fits-all recipe, only the one that fits you. I combine evidence-based tools from different orientations and adapt them to your story, your moment and your goals.</p><p>For me, the foundation of everything is the <strong>therapeutic relationship</strong>: a space where you can feel heard without judgement, calmly and with trust, and where you leave each session with something useful for your life.</p>" },
+      { "id": "story", "label": "Why psychology", "html": "<p>Ever since I was young, I noticed how people around me silently carried things that made them suffer: friends who didn't know how to explain their anxiety, relatives going through grief with no space to express it, teenagers who felt alone even when surrounded by people.</p><p>I realised that often what's missing isn't strength, but <strong>a safe place to put things into words</strong> and someone to walk alongside you as you find your way. That's why I chose psychology: to be that place for anyone who needs it.</p>" }
     ]
   },
   "services": {
     "kicker": "How I can help",
-    "title": "Individual therapy, close to you or from *home*",
+    "title": "Individual therapy, close to you or from home",
     "lead": "Each session lasts one hour. You choose the format that feels most comfortable for you.",
     "cards": [
-      {
-        "tag": "In person",
-        "title": "In Gavà",
-        "text": "I work as an associate psychologist at the Psicoparlem centre in Gavà, a calm and welcoming space designed for therapy. I'll send you the address when we book your appointment.",
-        "img": "conversa"
-      },
-      {
-        "tag": "Online",
-        "title": "Wherever you are",
-        "text": "Video sessions with the same warmth and confidentiality as in person. Ideal if you live far away, are short on time or simply feel better at home.",
-        "img": "online"
-      }
+      { "tag": "In person", "title": "In Gavà", "text": "I work as an associate psychologist at the Psicoparlem centre in Gavà, a calm and welcoming space designed for therapy. I'll send you the address when we book your appointment.", "img": "conversa" },
+      { "tag": "Online", "title": "Wherever you are", "text": "Video sessions with the same warmth and confidentiality as in person. Ideal if you live far away, are short on time or simply feel better at home.", "img": "online" }
     ],
     "whoTitle": "Who I work with",
     "who": [
-      {
-        "icon": "seed",
-        "title": "Children",
-        "text": "Emotional support adapted to their age, in contact with the family."
-      },
-      {
-        "icon": "sprout",
-        "title": "Teenagers",
-        "text": "A space of their own to make sense of a time of many changes."
-      },
-      {
-        "icon": "plant",
-        "title": "Adults",
-        "text": "To untangle what you feel and regain your wellbeing."
-      },
-      {
-        "icon": "tree",
-        "title": "Older adults",
-        "text": "Listening and support through the changes and losses of this stage."
-      }
+      { "icon": "seed", "title": "Children", "text": "Emotional support adapted to their age, in contact with the family." },
+      { "icon": "sprout", "title": "Teenagers", "text": "A space of their own to make sense of a time of many changes." },
+      { "icon": "plant", "title": "Adults", "text": "To untangle what you feel and regain your wellbeing." },
+      { "icon": "tree", "title": "Older adults", "text": "Listening and support through the changes and losses of this stage." }
     ],
     "duration": "60-minute sessions"
   },
   "areas": {
     "kicker": "What I work on",
-    "title": "Common reasons people come to *therapy*",
+    "title": "Common reasons people come to therapy",
     "lead": "Tap each word to find out a little more.",
     "items": [
-      {
-        "name": "Anxiety",
-        "text": "Constant worry, nerves, tightness in the chest, panic attacks. We'll learn what your anxiety is telling you and how to lower its intensity."
-      },
-      {
-        "name": "Emotional regulation",
-        "text": "Identifying, understanding and regulating what you feel, so your emotions inform you without overwhelming you."
-      },
-      {
-        "name": "Self-esteem",
-        "text": "Building a kinder, fairer relationship with yourself and letting go of harmful self-criticism."
-      },
-      {
-        "name": "Stress",
-        "text": "When work, studies or daily life become too much. Together we restore balance and boundaries."
-      },
-      {
-        "name": "Depression",
-        "text": "Persistent sadness, lack of energy or motivation. We work step by step to reconnect with what matters to you."
-      },
-      {
-        "name": "Grief",
-        "text": "Support through the loss of a loved one or of a stage of life, respecting your own pace."
-      },
-      {
-        "name": "Addictions",
-        "text": "Understanding the role an addictive behaviour plays and building healthier alternatives."
-      },
-      {
-        "name": "Eating disorders",
-        "text": "Specialised, careful support with your relationship with food and your body."
-      },
-      {
-        "name": "Adolescence",
-        "text": "Changes, identity, relationships, school. A space where teenagers feel heard and understood."
-      },
-      {
-        "name": "Life changes",
-        "text": "Moving house, separation, parenthood, retirement… moments that shake us and that you don't have to face alone."
-      },
-      {
-        "name": "Adjustment",
-        "text": "Adapting to new personal, work or health situations."
-      },
-      {
-        "name": "And more",
-        "text": "If you can't find what you're going through here, write to me anyway. We'll look at it together."
-      }
+      { "name": "Anxiety", "text": "Constant worry, nerves, tightness in the chest, panic attacks. We'll learn what your anxiety is telling you and how to lower its intensity." },
+      { "name": "Emotional regulation", "text": "Identifying, understanding and regulating what you feel, so your emotions inform you without overwhelming you." },
+      { "name": "Self-esteem", "text": "Building a kinder, fairer relationship with yourself and letting go of harmful self-criticism." },
+      { "name": "Stress", "text": "When work, studies or daily life become too much. Together we restore balance and boundaries." },
+      { "name": "Depression", "text": "Persistent sadness, lack of energy or motivation. We work step by step to reconnect with what matters to you." },
+      { "name": "Grief", "text": "Support through the loss of a loved one or of a stage of life, respecting your own pace." },
+      { "name": "Addictions", "text": "Understanding the role an addictive behaviour plays and building healthier alternatives." },
+      { "name": "Eating disorders", "text": "Specialised, careful support with your relationship with food and your body." },
+      { "name": "Adolescence", "text": "Changes, identity, relationships, school. A space where teenagers feel heard and understood." },
+      { "name": "Life changes", "text": "Moving house, separation, parenthood, retirement… moments that shake us and that you don't have to face alone." },
+      { "name": "Adjustment", "text": "Adapting to new personal, work or health situations." },
+      { "name": "And more", "text": "If you can't find what you're going through here, write to me anyway. We'll look at it together." }
     ]
   },
   "process": {
     "kicker": "The process",
-    "title": "Taking the first step is *easier* than it seems",
+    "title": "Taking the first step is easier than it seems",
     "steps": [
-      {
-        "title": "Write to me",
-        "text": "Fill in the contact form with a few lines. You don't need to explain everything."
-      },
-      {
-        "title": "I'll call you",
-        "text": "I'll give you a short informational call to answer your questions and find a time that suits you."
-      },
-      {
-        "title": "First session",
-        "text": "We get to know each other, you tell me what's going on and we agree on what you'd like to work on."
-      },
-      {
-        "title": "Your process",
-        "text": "We move forward at your pace, with practical tools, checking in on how you feel along the way."
-      }
+      { "title": "Write to me", "text": "Fill in the contact form with a few lines. You don't need to explain everything." },
+      { "title": "I'll call you", "text": "I'll give you a short informational call to answer your questions and find a time that suits you." },
+      { "title": "First session", "text": "We get to know each other, you tell me what's going on and we agree on what you'd like to work on." },
+      { "title": "Your process", "text": "We move forward at your pace, with practical tools, checking in on how you feel along the way." }
     ]
   },
   "space": {
     "kicker": "The space",
-    "title": "A *quiet* place to talk",
+    "title": "A quiet place to talk calmly",
     "text": "I see the practice as a refuge: natural light, comfortable armchairs and the privacy you need to feel at ease. Drag the photos to take a look.",
-    "alts": [
-      "Armchairs in the therapy room",
-      "Room with armchairs and natural light",
-      "Desk in the practice",
-      "Corner of the practice with a wooden cabinet",
-      "Practice and corridor of the Psicoparlem centre",
-      "Armchair and window in the practice"
-    ]
+    "alts": ["Armchairs in the therapy room", "Room with armchairs and natural light", "Desk in the practice", "Corner of the practice with a wooden cabinet", "Practice and corridor of the Psicoparlem centre", "Armchair and window in the practice"]
   },
   "breathe": {
     "kicker": "A pause for you",
-    "title": "Breathe with me for a *minute*",
+    "title": "Breathe with me for a minute",
     "text": "Follow the circle: breathe in as it grows, hold when it pauses and let the air out as it shrinks. Slow breathing helps your body step out of alert mode.",
-    "start": "Start",
-    "stop": "Stop",
-    "inhale": "Breathe in",
-    "hold": "Hold",
-    "exhale": "Let go",
-    "ready": "Ready?",
-    "done": "Well done. How do you feel now?"
+    "start": "Start", "stop": "Stop", "inhale": "Breathe in", "hold": "Hold", "exhale": "Let go", "ready": "Ready?", "done": "Well done. How do you feel now?"
   },
   "reviews": {
     "kicker": "Reviews",
-    "title": "What the people I've *supported* say",
+    "title": "What the people I've supported say",
     "note": "Genuine reviews shared with patients' consent (translated from Spanish).",
-    "prev": "Previous",
-    "next": "Next",
+    "prev": "Previous", "next": "Next",
     "items": [
-      {
-        "text": "From the very first day I found it really easy to open up to her. She's very approachable and the tools she's given me have helped me enormously.",
-        "author": "Individual therapy patient"
-      },
-      {
-        "text": "Alba is everything a patient looks for in therapy: empathy, warmth and professionalism. She helped me at a time when I especially needed it, listening without judging and supporting me with understanding throughout the process. I can only thank her for the dedication, commitment and care with which she accompanied me in every session. Without a doubt, a great professional I would recommend.",
-        "author": "Individual therapy patient"
-      },
-      {
-        "text": "I've been seeing Alba for just over two years, and asking for help has honestly been one of the best decisions I've ever made. We've worked hard together and she's helped me manage and understand things that I probably wouldn't have known how to face on my own. I especially recommend her for the way she works and supports you through the process. It's so important to find a professional you feel comfortable with and can trust, and you'll find that with her. I recommend her 200%.",
-        "author": "Patient · 2 years of therapy"
-      }
+      { "text": "From the very first day I found it really easy to open up to her. She's very approachable and the tools she's given me have helped me enormously.", "author": "Individual therapy patient" },
+      { "text": "Alba is everything a patient looks for in therapy: empathy, warmth and professionalism. She helped me at a time when I especially needed it, listening without judging and supporting me with understanding throughout the process. I can only thank her for the dedication, commitment and care with which she accompanied me in every session. Without a doubt, a great professional I would recommend.", "author": "Individual therapy patient" },
+      { "text": "I've been seeing Alba for just over two years, and asking for help has honestly been one of the best decisions I've ever made. We've worked hard together and she's helped me manage and understand things that I probably wouldn't have known how to face on my own. I especially recommend her for the way she works and supports you through the process. It's so important to find a professional you feel comfortable with and can trust, and you'll find that with her. I recommend her 200%.", "author": "Patient · 2 years of therapy" }
     ]
   },
   "blog": {
     "kicker": "Blog",
-    "title": "Reading to *understand* yourself better",
+    "title": "Reading to understand yourself better",
     "lead": "Short articles on emotions, relationships and wellbeing, written calmly and without jargon.",
-    "readMore": "Read article",
-    "all": "See all articles",
-    "minutes": "min read",
-    "back": "Back to the blog",
-    "more": "Keep reading",
-    "ctaTitle": "Did this resonate with you?",
-    "ctaText": "If you'd like to work on it in a safe space, write to me and we'll talk.",
-    "ctaBtn": "Get in touch"
+    "readMore": "Read article", "all": "See all articles", "minutes": "min read", "back": "Back to the blog",
+    "more": "Keep reading", "ctaTitle": "Did this resonate with you?", "ctaText": "If you'd like to work on it in a safe space, write to me and we'll talk.", "ctaBtn": "Get in touch"
   },
   "instagram": {
     "kicker": "Instagram",
-    "title": "Small ideas for *everyday* life",
+    "title": "Small ideas for everyday life",
     "text": "On Instagram I share reflections, resources and practical psychology tips (in Spanish and Catalan). See you there!",
     "cta": "Follow me on Instagram",
     "load": "Show latest posts",
@@ -295,66 +136,28 @@
   },
   "faq": {
     "kicker": "FAQ",
-    "title": "You might be *wondering*…",
+    "title": "You might be wondering…",
     "items": [
-      {
-        "q": "How do I know if I need to see a psychologist?",
-        "a": "If something has been making you suffer for a while, stopping you from resting, enjoying life or relating to others the way you'd like, or if you simply feel you need a space for yourself, it's a good time to ask for help. You don't have to wait until things are really bad."
-      },
-      {
-        "q": "How long is each session?",
-        "a": "Sessions last one hour. We decide on the frequency together, depending on your needs and the stage of the process."
-      },
-      {
-        "q": "Does online therapy work as well?",
-        "a": "Yes. Research shows online therapy is effective for many concerns. All you need is a quiet place, a good connection and headphones."
-      },
-      {
-        "q": "Do you see children and teenagers?",
-        "a": "Yes. I work with people of all ages. With minors, the family is part of the process and consent from parents or legal guardians is required."
-      },
-      {
-        "q": "Where are in-person sessions held?",
-        "a": "I work as an associate psychologist at the Psicoparlem centre in Gavà. When we book your first appointment, I'll send you the address and directions."
-      },
-      {
-        "q": "In which languages do you offer therapy?",
-        "a": "Sessions are held in Catalan or Spanish. Write to me and we'll see how I can best help you."
-      },
-      {
-        "q": "How much does therapy cost?",
-        "a": "Write to me and I'll explain it personally during the informational call, along with any other questions you may have."
-      },
-      {
-        "q": "Is what I share confidential?",
-        "a": "Completely. I am bound by professional secrecy and the Code of Ethics for Psychology. Your information is handled with the utmost care."
-      }
+      { "q": "How do I know if I need to see a psychologist?", "a": "If something has been making you suffer for a while, stopping you from resting, enjoying life or relating to others the way you'd like, or if you simply feel you need a space for yourself, it's a good time to ask for help. You don't have to wait until things are really bad." },
+      { "q": "How long is each session?", "a": "Sessions last one hour. We decide on the frequency together, depending on your needs and the stage of the process." },
+      { "q": "Does online therapy work as well?", "a": "Yes. Research shows online therapy is effective for many concerns. All you need is a quiet place, a good connection and headphones." },
+      { "q": "Do you see children and teenagers?", "a": "Yes. I work with people of all ages. With minors, the family is part of the process and consent from parents or legal guardians is required." },
+      { "q": "Where are in-person sessions held?", "a": "I work as an associate psychologist at the Psicoparlem centre in Gavà. When we book your first appointment, I'll send you the address and directions." },
+      { "q": "In which languages do you offer therapy?", "a": "Sessions are held in Catalan or Spanish. Write to me and we'll see how I can best help you." },
+      { "q": "How much does therapy cost?", "a": "Write to me and I'll explain it personally during the informational call, along with any other questions you may have." },
+      { "q": "Is what I share confidential?", "a": "Completely. I am bound by professional secrecy and the Code of Ethics for Psychology. Your information is handled with the utmost care." }
     ]
   },
   "contact": {
     "kicker": "Contact",
-    "title": "You don't have to go through it *alone*",
+    "title": "Shall we talk?",
     "lead": "Write to me and I'll call you to explain how I work and find a time for your first session.",
-    "name": "Name",
-    "email": "Email",
-    "phone": "Phone (optional)",
-    "mode": "Preferred format",
-    "modeOptions": [
-      "In person (Gavà)",
-      "Online",
-      "Not sure yet"
-    ],
-    "forWhom": "The appointment is for…",
-    "forOptions": [
-      "Me",
-      "My child",
-      "Someone else"
-    ],
-    "message": "Message",
-    "messagePh": "Tell me briefly what brings you here and when it's best to call you. No need to go into detail.",
+    "name": "Name", "email": "Email", "phone": "Phone (optional)",
+    "mode": "Preferred format", "modeOptions": ["In person (Gavà)", "Online", "Not sure yet"],
+    "forWhom": "The appointment is for…", "forOptions": ["Me", "My child", "Someone else"],
+    "message": "Message", "messagePh": "Tell me briefly what brings you here and when it's best to call you. No need to go into detail.",
     "consent": "I have read and accept the <a href='{privacy}'>privacy policy</a>.",
-    "submit": "Send message",
-    "sending": "Sending…",
+    "submit": "Send message", "sending": "Sending…",
     "direct": "You can also write to me at",
     "crisis": "If you are in crisis or having thoughts of harming yourself, call <strong>112</strong> or <strong>024</strong> (Spain's suicide prevention line), available 24 hours a day."
   },
@@ -363,19 +166,13 @@
     "role": "Registered Health Psychologist",
     "collab": "Associate at the Psicoparlem centre (Gavà)",
     "online": "In-person and online sessions",
-    "legal": "Legal notice",
-    "privacy": "Privacy",
-    "cookies": "Cookies",
+    "legal": "Legal notice", "privacy": "Privacy", "cookies": "Cookies",
     "rights": "All rights reserved."
   },
   "thanks": {
-    "title": "Thank you for *writing*",
+    "title": "Thank you for writing",
     "text": "I've received your message. I'll get back to you as soon as possible, usually within 48 working hours.",
     "back": "Back to home"
   },
-  "notFound": {
-    "title": "This page doesn't *exist*",
-    "text": "The link may have changed. Let's go back somewhere safe.",
-    "back": "Go to home"
-  }
+  "notFound": { "title": "This page doesn't exist", "text": "The link may have changed. Let's go back somewhere safe.", "back": "Go to home" }
 }
