@@ -1,0 +1,177 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "label": "Castellano",
+  "short": "ES",
+  "slugs": { "home": "", "blog": "blog", "legal": "aviso-legal", "privacy": "privacidad", "cookies": "cookies", "thanks": "gracias" },
+  "meta": {
+    "title": "Alba Peñas Psicología · Psicóloga en Gavà y online",
+    "description": "Alba Peñas, psicóloga general sanitaria (Col. 32512). Terapia para niños, adolescentes, adultos y personas mayores en Gavà (centro Psicoparlem) y online. Ansiedad, autoestima, duelo, TCA y más.",
+    "blogTitle": "Blog de psicología · Alba Peñas Psicología",
+    "blogDescription": "Artículos para entenderte mejor: ansiedad, autoestima, adolescencia, gestión emocional y bienestar psicológico, escritos por la psicóloga Alba Peñas."
+  },
+  "nav": {
+    "home": "Inicio", "about": "Sobre mí", "services": "Cómo te acompaño", "areas": "En qué te ayudo", "process": "El proceso",
+    "space": "El espacio", "breathe": "Respira", "reviews": "Opiniones", "blog": "Blog", "faq": "Preguntas", "contact": "Contacto",
+    "menu": "Menú", "close": "Cerrar", "skip": "Ir al contenido", "book": "Pide cita", "language": "Idioma"
+  },
+  "hero": {
+    "kicker": "Psicóloga general sanitaria · Col. 32512",
+    "title": "Un espacio seguro para <em>crecer</em> a tu ritmo",
+    "lead": "Acompaño a niños, adolescentes, adultos y personas mayores a entender lo que sienten y a encontrar sus propias herramientas. De forma presencial en Gavà y online.",
+    "cta1": "Quiero pedir cita", "cta2": "Conocerme",
+    "moodQ": "¿Cómo te sientes hoy?",
+    "moodHint": "Elige una palabra. Es solo para ti.",
+    "moods": [
+      { "label": "Ansiedad", "msg": "La ansiedad agota, pero se puede entender y gestionar. No tienes que aprender a hacerlo en soledad." },
+      { "label": "Tristeza", "msg": "La tristeza también tiene cosas que decirnos. Escucharla con calma es una forma de cuidarte." },
+      { "label": "Agotamiento", "msg": "Cuando todo pesa, parar no es fallar. Es el primer paso para recuperar energía." },
+      { "label": "Confusión", "msg": "No saber por dónde empezar es más normal de lo que parece. Ponerle palabras ayuda a ordenarlo." },
+      { "label": "Ganas de cambiar", "msg": "¡Qué bien! Ese impulso es un gran punto de partida. Hagámoslo crecer juntos." }
+    ]
+  },
+  "bamboo": {
+    "quote": "El bambú pasa años echando raíces bajo tierra antes de crecer. La terapia se le parece: lo que construimos por dentro es lo que después te sostiene.",
+    "sign": "La filosofía de este espacio"
+  },
+  "about": {
+    "kicker": "Sobre mí",
+    "title": "Hola, soy Alba",
+    "paragraphs": [
+      "Soy una persona empática, observadora y comprometida. Me gusta trabajar desde la cercanía, el respeto y la escucha, adaptándome a las necesidades de cada persona y a su momento vital.",
+      "Desde hace varios años colaboro como psicóloga general sanitaria en el centro Psicoparlem de Gavà, donde atiendo a personas de todas las edades con motivos de consulta muy diversos."
+    ],
+    "photoPending": "Foto de Alba (próximamente)",
+    "badges": ["Psicóloga General Sanitaria", "Col. 32512", "Presencial y online"],
+    "tabs": [
+      { "id": "formacion", "label": "Formación", "html": "<ul class='timeline'><li><strong>Grado en Psicología</strong></li><li><strong>Máster en Psicología General Sanitaria</strong> · Universitat Ramon Llull</li><li><strong>Máster en Psicología Integradora</strong></li><li><strong>Formación específica</strong> en ansiedad, terapia breve estratégica, primeros auxilios psicológicos y tratamiento de la anorexia nerviosa</li></ul><p>Considero la formación continua una parte fundamental de mi profesión, por lo que sigo ampliando y actualizando mis conocimientos para ofrecer una atención rigurosa y de calidad.</p>" },
+      { "id": "experiencia", "label": "Experiencia", "html": "<ul class='timeline'><li><strong>Psicóloga colaboradora en Psicoparlem (Gavà)</strong> · Terapia individual con personas de todas las edades.</li><li><strong>Responsable del área psicológica en residencias de personas mayores</strong> · Evaluación e intervención individual y grupal, y seguimiento de los residentes.</li><li><strong>Atención a personas adultas con discapacidad</strong> · En un entorno residencial.</li><li><strong>Prácticas en un CSMIJ</strong> · Trabajo con niños, adolescentes y familias.</li><li><strong>Prácticas en Hospital de Día</strong> · Terapias grupales y participación en la supervisión de casos.</li></ul>" },
+      { "id": "enfoque", "label": "Cómo trabajo", "html": "<p>Trabajo desde un <strong>enfoque integrador</strong>: no hay una única receta, sino la que se ajusta a ti. Combino herramientas de distintas orientaciones con base científica y las adapto a tu historia, a tu momento y a tus objetivos.</p><p>Para mí, la base de todo es la <strong>relación terapéutica</strong>: un espacio donde puedas sentirte escuchado o escuchada sin juicios, con calma y confianza, y del que salgas en cada sesión con algo útil para tu vida.</p>" },
+      { "id": "historia", "label": "Por qué psicología", "html": "<p>Desde pequeña me llamaba la atención cómo las personas de mi entorno cargaban en silencio con cosas que las hacían sufrir: amigas que no sabían cómo explicar su ansiedad, familiares que atravesaban un duelo sin espacio para expresarlo, adolescentes que se sentían solos aun estando rodeados de gente.</p><p>Entendí que muchas veces lo que falta no es fuerza, sino <strong>un lugar seguro donde ponerle palabras</strong> y alguien que te acompañe a encontrar el camino. Por eso elegí la psicología: para ser ese lugar para quien lo necesite.</p>" }
+    ]
+  },
+  "services": {
+    "kicker": "Cómo te acompaño",
+    "title": "Terapia individual, cerca de ti o desde casa",
+    "lead": "Cada sesión dura una hora. Tú eliges la modalidad con la que te sientas más cómodo o cómoda.",
+    "cards": [
+      { "tag": "Presencial", "title": "En Gavà", "text": "Soy psicóloga colaboradora en el centro Psicoparlem de Gavà, un espacio tranquilo y acogedor pensado para la terapia. Te enviaré la dirección cuando concertemos la cita.", "img": "conversa" },
+      { "tag": "Online", "title": "Desde donde estés", "text": "Sesiones por videollamada, con la misma cercanía y confidencialidad que en consulta. Ideal si vives lejos, tienes poco tiempo o te sientes mejor en casa.", "img": "online" }
+    ],
+    "whoTitle": "Para quién",
+    "who": [
+      { "icon": "seed", "title": "Niños y niñas", "text": "Acompañamiento emocional adaptado a su edad, en contacto con la familia." },
+      { "icon": "sprout", "title": "Adolescentes", "text": "Un espacio propio para entenderse en una etapa de muchos cambios." },
+      { "icon": "plant", "title": "Adultos", "text": "Para ordenar lo que sientes y recuperar el bienestar." },
+      { "icon": "tree", "title": "Personas mayores", "text": "Escucha y apoyo ante los cambios y las pérdidas de esta etapa." }
+    ],
+    "duration": "Sesiones de 60 minutos"
+  },
+  "areas": {
+    "kicker": "En qué te ayudo",
+    "title": "Motivos por los que las personas vienen a consulta",
+    "lead": "Toca cada palabra para saber un poco más.",
+    "items": [
+      { "name": "Ansiedad", "text": "Preocupación constante, nervios, opresión en el pecho, ataques de pánico. Aprenderemos a entender qué te dice la ansiedad y a reducir su intensidad." },
+      { "name": "Gestión emocional", "text": "Identificar, comprender y regular lo que sientes, para que tus emociones te informen sin desbordarte." },
+      { "name": "Autoestima", "text": "Construir una relación más amable y justa contigo, dejando atrás la autoexigencia que hace daño." },
+      { "name": "Estrés", "text": "Cuando el trabajo, los estudios o el día a día te superan. Recuperamos el equilibrio y los límites." },
+      { "name": "Depresión", "text": "Tristeza persistente, falta de energía o de ilusión. Trabajamos paso a paso para volver a conectar con lo que te importa." },
+      { "name": "Duelo", "text": "Acompañamiento ante la pérdida de un ser querido o de una etapa, respetando tu ritmo." },
+      { "name": "Adicciones", "text": "Entender la función de la conducta adictiva y construir alternativas más saludables." },
+      { "name": "TCA", "text": "Trastornos de la conducta alimentaria: un acompañamiento especializado y cuidadoso en la relación con la comida y el cuerpo." },
+      { "name": "Adolescencia", "text": "Cambios, identidad, relaciones, estudios. Un espacio donde el adolescente se sienta escuchado y comprendido." },
+      { "name": "Cambios vitales", "text": "Mudanzas, separaciones, maternidad, jubilación… momentos que remueven y que no hace falta atravesar en soledad." },
+      { "name": "Adaptación", "text": "Procesos de adaptación a nuevas situaciones personales, laborales o de salud." },
+      { "name": "Y mucho más", "text": "Si no encuentras aquí lo que te ocurre, escríbeme igualmente. Lo valoraremos juntos." }
+    ]
+  },
+  "process": {
+    "kicker": "El proceso",
+    "title": "Dar el primer paso es más sencillo de lo que parece",
+    "steps": [
+      { "title": "Escríbeme", "text": "Rellena el formulario de contacto con unas pocas líneas. No hace falta que lo cuentes todo." },
+      { "title": "Te llamo", "text": "Te haré una breve llamada informativa para resolver dudas y encontrar un horario que te encaje." },
+      { "title": "Primera sesión", "text": "Nos conocemos, me cuentas qué te ocurre y definimos juntos qué quieres trabajar." },
+      { "title": "Tu proceso", "text": "Avanzamos a tu ritmo, con herramientas prácticas y revisando cómo te sientes a lo largo del camino." }
+    ]
+  },
+  "space": {
+    "kicker": "El espacio",
+    "title": "Un lugar tranquilo para hablar con calma",
+    "text": "Vivo la consulta como un refugio: luz natural, sillones cómodos y la intimidad necesaria para que te sientas a gusto. Arrastra las fotos para echar un vistazo.",
+    "alts": ["Sillones de la sala de terapia", "Sala con sillones y luz natural", "Mesa de la consulta", "Rincón de la consulta con mueble de madera", "Consulta y pasillo del centro Psicoparlem", "Sillón y ventana de la consulta"]
+  },
+  "breathe": {
+    "kicker": "Una pausa para ti",
+    "title": "Respira conmigo un minuto",
+    "text": "Sigue el círculo: inspira cuando crece, mantén cuando se detiene y suelta el aire cuando se hace pequeño. Una respiración lenta ayuda al cuerpo a salir del estado de alerta.",
+    "start": "Empezar", "stop": "Parar", "inhale": "Inspira", "hold": "Mantén", "exhale": "Suelta", "ready": "¿Preparado/a?", "done": "Muy bien. ¿Cómo te sientes ahora?"
+  },
+  "reviews": {
+    "kicker": "Opiniones",
+    "title": "Lo que dicen las personas a las que he acompañado",
+    "note": "Opiniones reales compartidas con el consentimiento de los pacientes.",
+    "prev": "Anterior", "next": "Siguiente",
+    "items": [
+      { "text": "Desde el primer día me resultó muy fácil abrirme con ella. Es muy cercana y las herramientas que me ha dado me han ayudado muchísimo.", "author": "Paciente de terapia individual" },
+      { "text": "Alba es todo lo que un paciente busca en terapia: empatía, cercanía y profesionalidad. Me ayudó en un momento en el que lo necesitaba especialmente, escuchándome sin juzgar y acompañándome con comprensión durante el proceso. Solo puedo agradecerle su dedicación, implicación y el cariño con el que siempre me acompañó en cada sesión. Sin duda, una gran profesional a la que recomendaría.", "author": "Paciente de terapia individual" },
+      { "text": "Llevo yendo con Alba dos años y poco, y la verdad es que pedir ayuda ha sido una de las mejores decisiones que he tomado. Hemos trabajado mucho juntas y me ha ayudado a gestionar y entender cosas que, por mi cuenta, seguramente no habría sabido afrontar. La recomiendo especialmente por su manera de trabajar y de acompañarte durante el proceso. Es muy importante encontrar a una profesional con la que te sientas cómoda y en confianza, y eso lo puedes encontrar con ella. La recomiendo al 200 %.", "author": "Paciente · 2 años de proceso" }
+    ]
+  },
+  "blog": {
+    "kicker": "Blog",
+    "title": "Lecturas para entenderte mejor",
+    "lead": "Artículos breves sobre emociones, relaciones y bienestar, escritos con calma y sin tecnicismos.",
+    "readMore": "Leer el artículo", "all": "Ver todos los artículos", "minutes": "min de lectura", "back": "Volver al blog",
+    "more": "Sigue leyendo", "ctaTitle": "¿Te has sentido identificado o identificada?", "ctaText": "Si quieres trabajarlo en un espacio seguro, escríbeme y lo hablamos.", "ctaBtn": "Contactar"
+  },
+  "instagram": {
+    "kicker": "Instagram",
+    "title": "Pequeñas ideas para el día a día",
+    "text": "En Instagram comparto reflexiones, recursos y consejos prácticos de psicología. ¡Te espero!",
+    "cta": "Sígueme en Instagram",
+    "load": "Mostrar las últimas publicaciones",
+    "consent": "Al cargar las publicaciones se conectará con un servicio externo que puede instalar cookies."
+  },
+  "faq": {
+    "kicker": "Preguntas frecuentes",
+    "title": "Quizá te estés preguntando…",
+    "items": [
+      { "q": "¿Cómo sé si necesito ir al psicólogo?", "a": "Si hace tiempo que algo te hace sufrir, te impide descansar, disfrutar o relacionarte como te gustaría, o simplemente sientes que necesitas un espacio para ti, es un buen momento para pedir ayuda. No hace falta esperar a que todo vaya muy mal." },
+      { "q": "¿Cuánto dura cada sesión?", "a": "Las sesiones duran una hora. La frecuencia la decidimos juntos según lo que necesites y el momento del proceso." },
+      { "q": "¿La terapia online funciona igual?", "a": "Sí. La investigación muestra que la terapia online es eficaz para muchos motivos de consulta. Solo necesitas un lugar tranquilo, buena conexión y auriculares." },
+      { "q": "¿Atiendes a niños y adolescentes?", "a": "Sí. Trabajo con personas de todas las edades. Con menores, la familia forma parte del proceso y es necesario el consentimiento de los progenitores o tutores legales." },
+      { "q": "¿Dónde está la consulta presencial?", "a": "Atiendo como psicóloga colaboradora en el centro Psicoparlem de Gavà. Cuando concertemos la primera cita te enviaré la dirección y cómo llegar." },
+      { "q": "¿Qué precio tiene la terapia?", "a": "Escríbeme y te lo explicaré personalmente durante la llamada informativa, junto con cualquier otra duda que tengas." },
+      { "q": "¿Lo que cuento es confidencial?", "a": "Totalmente. Estoy sujeta al secreto profesional y al Código Deontológico de la Psicología. Tu información se trata con el máximo cuidado." }
+    ]
+  },
+  "contact": {
+    "kicker": "Contacto",
+    "title": "¿Hablamos?",
+    "lead": "Escríbeme y te llamaré para explicarte cómo trabajo y encontrar un horario para la primera sesión.",
+    "name": "Nombre", "email": "Correo electrónico", "phone": "Teléfono (opcional)",
+    "mode": "Modalidad preferida", "modeOptions": ["Presencial (Gavà)", "Online", "Aún no lo sé"],
+    "forWhom": "La consulta es para…", "forOptions": ["Mí", "Mi hijo o hija", "Otra persona"],
+    "message": "Mensaje", "messagePh": "Cuéntame brevemente qué te trae aquí y cuándo te va mejor que te llame. No hace falta entrar en detalles.",
+    "consent": "He leído y acepto la <a href='{privacy}'>política de privacidad</a>.",
+    "submit": "Enviar mensaje", "sending": "Enviando…",
+    "direct": "También puedes escribirme a",
+    "crisis": "Si te encuentras en una situación de crisis o tienes pensamientos de hacerte daño, llama al <strong>112</strong> o al <strong>024</strong> (línea de atención a la conducta suicida), disponibles las 24 horas."
+  },
+  "footer": {
+    "tagline": "Psicología cercana para crecer a tu ritmo.",
+    "role": "Psicóloga General Sanitaria",
+    "collab": "Colaboradora en el centro Psicoparlem (Gavà)",
+    "online": "Sesiones presenciales y online",
+    "legal": "Aviso legal", "privacy": "Privacidad", "cookies": "Cookies",
+    "rights": "Todos los derechos reservados."
+  },
+  "thanks": {
+    "title": "Gracias por escribirme",
+    "text": "He recibido tu mensaje. Te responderé lo antes posible, normalmente en un plazo de 48 horas laborables.",
+    "back": "Volver al inicio"
+  },
+  "notFound": { "title": "Esta página no existe", "text": "Quizá el enlace ha cambiado. Volvamos a un lugar seguro.", "back": "Ir al inicio" }
+}

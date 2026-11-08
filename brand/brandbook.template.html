@@ -1,0 +1,314 @@
+<title>Brandbook Alba Peñas Psicología</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Figtree:ital,wght@0,400..800;1,400..600&family=Caveat:wght@600&display=swap">
+<style>
+/* Layout: libro de marca vertical, bandas a ancho completo que alternan crema y bosque; cada capítulo es una banda. Tema único claro, elegido a propósito. */
+:root {
+  color-scheme: light;
+  --forest: #2F4A3A; --forest-2: #3F6B4C; --bamboo: #6B935C; --bamboo-l: #8DB07A; --sage: #A9C29B; --mint: #E4EDDF;
+  --cream: #F7F3EA; --sand: #EDE4D3; --paper: #FFFDF8; --ink: #22302A; --muted: #56665C; --line: rgba(47,74,58,.15);
+  --mel: #D9B86A; --euca: #8DBFB3; --llima: #C2CF7A; --argila: #CDB49A; --molsa: #6F8F55;
+  --serif: "Fraunces", Georgia, serif; --sans: "Figtree", system-ui, sans-serif; --hand: "Caveat", cursive;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+.band { padding-block: clamp(56px, 8vw, 110px); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.in { max-width: 1120px; margin-inline: auto; }
+.dark { background: var(--forest); color: var(--cream); }
+.dark h2, .dark h3 { color: #fff; }
+.paper { background: var(--paper); }
+h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; font-variation-settings: "SOFT" 100, "WONK" 0; color: var(--forest); line-height: 1.12; margin: 0 0 .5em; text-wrap: balance; }
+h1 { font-size: clamp(2.6rem, 2rem + 4vw, 5.2rem); }
+h2 { font-size: clamp(1.9rem, 1.5rem + 2vw, 3rem); }
+h3 { font-size: 1.35rem; font-weight: 500; }
+p { margin: 0 0 1em; max-width: 65ch; }
+.eyebrow { font-size: .78rem; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: var(--bamboo); margin-bottom: 1em; display: flex; gap: 12px; align-items: center; }
+.dark .eyebrow { color: var(--llima); }
+.chap { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--mint); color: var(--forest); letter-spacing: 0; }
+.dark .chap { background: rgba(255,255,255,.14); color: #fff; }
+.lead { font-size: 1.2rem; color: var(--muted); }
+.dark .lead { color: rgba(247,243,234,.85); }
+.hand { font-family: var(--hand); font-size: 1.5rem; color: var(--bamboo); line-height: 1.2; }
+.grid { display: grid; gap: 20px; }
+.g2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.g3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); }
+.g4 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+.g2 > *, .g3 > *, .g4 > * { min-width: 0; }
+
+/* portada */
+.cover { min-height: 0; display: grid; grid-template-columns: auto 1fr; gap: clamp(28px, 6vw, 80px); align-items: center; }
+.cover-mark { width: clamp(150px, 22vw, 240px); aspect-ratio: 1; border-radius: 50% 50% 28px 28px; background: var(--cream); display: grid; place-items: center; }
+.cover-mark svg { width: 72%; height: 72%; }
+.cover h1 { color: #fff; margin-bottom: .2em; }
+.cover h1 em { font-style: italic; color: var(--llima); font-variation-settings: "SOFT" 100, "WONK" 1; }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.meta span { font-size: .85rem; padding: .35em .9em; border-radius: 999px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); }
+
+/* valores */
+.value { background: var(--paper); border-radius: 22px; padding: 24px; box-shadow: inset 0 0 0 1px var(--line); }
+.value i { display: block; width: 12px; height: 12px; border-radius: 50%; margin-bottom: 14px; }
+.value p { color: var(--muted); margin: 0; font-size: .97rem; }
+
+/* logo */
+.logo-card { border-radius: 26px; overflow: hidden; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); display: flex; flex-direction: column; }
+.logo-stage { display: grid; grid-template-columns: 1fr 1fr; }
+.logo-stage div { aspect-ratio: 1; display: grid; place-items: center; }
+.logo-stage div:first-child { background: var(--cream); }
+.logo-stage div:last-child { background: var(--forest); }
+.logo-stage svg { width: 62%; height: 62%; }
+.logo-info { padding: 20px 22px 24px; }
+.logo-info p { color: var(--muted); font-size: .95rem; margin: 0; }
+.rec { display: inline-block; font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; background: var(--mel); color: var(--forest); padding: .3em .8em; border-radius: 999px; margin-left: 8px; vertical-align: middle; }
+.lockups { margin-top: 28px; }
+.lockup { border-radius: 22px; padding: 28px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.lockup svg { width: 64px; height: 64px; flex: none; }
+.lk-name { font-family: var(--serif); font-size: 2rem; line-height: 1; font-variation-settings: "SOFT" 100; }
+.lk-name small { display: block; font-family: var(--sans); font-size: .7rem; letter-spacing: .3em; text-transform: uppercase; margin-top: 8px; opacity: .8; }
+.lk-cream { background: var(--cream); box-shadow: inset 0 0 0 1px var(--line); color: var(--forest); }
+.lk-forest { background: var(--forest); color: var(--cream); }
+.lk-mint { background: var(--mint); color: var(--forest); flex-direction: column; text-align: center; }
+.rules { display: grid; gap: 10px; padding: 0; margin: 22px 0 0; list-style: none; }
+.rules li { display: flex; gap: 10px; align-items: baseline; }
+.rules li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--bamboo); translate: 0 -1px; }
+
+/* color */
+.swatch { border-radius: 22px; overflow: hidden; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); }
+.chip-c { height: 120px; display: flex; align-items: flex-end; padding: 12px 14px; font-size: .78rem; font-weight: 700; letter-spacing: .06em; }
+.sw-info { padding: 14px 16px 16px; font-size: .9rem; }
+.sw-info strong { display: block; font-family: var(--serif); font-size: 1.15rem; font-weight: 500; color: var(--forest); }
+.sw-info code { font-family: ui-monospace, Menlo, monospace; font-size: .82rem; color: var(--muted); }
+.sw-info span { display: block; color: var(--muted); font-size: .85rem; margin-top: 4px; }
+.dots { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap: 14px; }
+.dot { display: flex; gap: 12px; align-items: center; background: var(--paper); border-radius: 999px; padding: 8px 16px 8px 8px; box-shadow: inset 0 0 0 1px var(--line); font-size: .9rem; }
+.dot i { width: 34px; height: 34px; border-radius: 50%; flex: none; }
+.dot code { display: block; font-size: .75rem; color: var(--muted); }
+.ratio { display: flex; height: 54px; border-radius: 16px; overflow: hidden; margin-top: 26px; }
+.ratio div { display: grid; place-items: center; font-size: .78rem; font-weight: 700; }
+
+/* tipografía */
+.type-card { background: var(--paper); border-radius: 26px; padding: 28px; box-shadow: inset 0 0 0 1px var(--line); }
+.type-card .big { font-size: clamp(3rem, 2rem + 4vw, 5rem); line-height: 1; color: var(--forest); margin-bottom: 14px; }
+.type-card p.small { color: var(--muted); font-size: .92rem; }
+.scale { display: grid; gap: 14px; margin-top: 26px; }
+.scale div { display: grid; grid-template-columns: 110px 1fr; gap: 16px; align-items: baseline; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+.scale code { font-family: ui-monospace, Menlo, monospace; font-size: .78rem; color: var(--muted); }
+
+/* foto */
+.photos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 12px; }
+.photos img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 18px; }
+.photos img:nth-child(odd) { border-radius: 90px 90px 18px 18px; }
+.do-dont { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 20px; margin-top: 26px; }
+.do-dont > div { border-radius: 22px; padding: 22px 24px; }
+.do { background: var(--mint); }
+.dont { background: var(--sand); }
+.do-dont h4 { font-family: var(--sans); font-size: .85rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; margin-bottom: 10px; }
+.do-dont ul { margin: 0; padding-left: 1.1em; }
+.do-dont li { margin-bottom: 6px; }
+
+/* voz */
+.quote { font-family: var(--serif); font-size: clamp(1.3rem, 1.1rem + 1vw, 1.8rem); line-height: 1.35; font-weight: 300; font-variation-settings: "SOFT" 100; color: #fff; border-left: 3px solid var(--mel); padding-left: 22px; margin: 0 0 22px; }
+.voice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px; }
+.voice div { background: rgba(255,255,255,.07); border-radius: 20px; padding: 20px 22px; }
+.voice b { color: var(--llima); display: block; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 6px; }
+.voice p { margin: 0; color: rgba(247,243,234,.9); }
+
+/* componentes */
+.ui-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 18px; }
+.btn { display: inline-flex; align-items: center; gap: .5em; padding: .9em 1.5em; border-radius: 999px; background: var(--forest); color: #fff; font-weight: 600; border: 0; font: inherit; font-weight: 600; }
+.btn.ghost { background: transparent; color: var(--forest); box-shadow: inset 0 0 0 1.5px var(--forest); }
+.btn.light { background: var(--cream); color: var(--forest); }
+.pill { display: inline-flex; align-items: center; gap: .5em; padding: .45em 1em; border-radius: 999px; background: var(--paper); box-shadow: inset 0 0 0 1px var(--line); font-size: .9rem; font-weight: 600; }
+.pill i { width: 9px; height: 9px; border-radius: 50%; }
+.pill.on { background: var(--forest); color: #fff; box-shadow: none; }
+.node { display: flex; align-items: center; gap: 4px; }
+.node span { width: 40px; height: 16px; border-radius: 4px; background: linear-gradient(var(--bamboo-l), var(--bamboo)); position: relative; }
+.node span + span::before { content: ""; position: absolute; left: -5px; top: -3px; bottom: -3px; width: 4px; border-radius: 3px; background: var(--forest); }
+
+/* aplicaciones */
+.apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; align-items: start; }
+.app-label { font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin-bottom: 10px; }
+.ig { aspect-ratio: 1; border-radius: 22px; background: var(--forest); color: var(--cream); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden; max-width: 100%; }
+.ig::after { content: ""; position: absolute; width: 60%; aspect-ratio: 1; right: -18%; bottom: -18%; border-radius: 50%; background: radial-gradient(circle, rgba(141,176,122,.4), transparent 70%); }
+.ig h4 { color: #fff; font-size: 1.7rem; font-weight: 400; margin: 0; position: relative; z-index: 1; }
+.ig h4 em { color: var(--llima); }
+.ig .hand { color: var(--mel); position: relative; z-index: 1; }
+.ig svg { width: 46px; height: 46px; }
+.ig2 { background: var(--mint); color: var(--forest); }
+.ig2 h4 { color: var(--forest); }
+.ig2 h4 em { color: var(--bamboo); }
+.ig2 ol { position: relative; z-index: 1; margin: 0; padding-left: 1.2em; font-size: 1rem; }
+.card-biz { aspect-ratio: 85 / 55; border-radius: 14px; padding: 22px; display: flex; flex-direction: column; justify-content: space-between; max-width: 100%; }
+.card-front { background: var(--cream); box-shadow: 0 20px 40px -24px rgba(34,48,42,.5), inset 0 0 0 1px var(--line); color: var(--forest); }
+.card-back { background: var(--forest); color: var(--cream); margin-top: 16px; font-size: .85rem; }
+.card-front .lk-name { font-size: 1.5rem; }
+.card-front svg { width: 44px; height: 44px; }
+.card-back b { color: #fff; }
+.foot { font-size: .85rem; color: var(--muted); }
+code.inline { background: var(--mint); padding: .1em .45em; border-radius: 6px; font-size: .88em; }
+@media (max-width: 640px) { .cover { grid-template-columns: 1fr; } .scale div { grid-template-columns: 1fr; gap: 4px; } }
+</style>
+
+<section class="band dark">
+  <div class="in cover">
+    <div class="cover-mark">{{SVG:tija}}</div>
+    <div>
+      <p class="eyebrow">Brandbook · versión 2 · noviembre 2026</p>
+      <h1>Alba Peñas <em>Psicología</em></h1>
+      <p class="lead">Guía de identidad visual: un espacio seguro para crecer al propio ritmo. Calma, profesionalidad, creatividad y cercanía, expresadas a través del bambú y una paleta de verdes cálidos.</p>
+      <div class="meta"><span>Psicóloga General Sanitaria</span><span>Col. 32512</span><span>Psicoparlem · Gavà</span><span>Online</span><span>@psicologia.albap</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">1</span>Esencia</p>
+    <h2>El bambú echa raíces antes de crecer</h2>
+    <p class="lead">Durante sus primeros años, el bambú apenas se ve: crece hacia dentro, bajo tierra. Después sube con fuerza y se dobla sin romperse. Es la metáfora de la terapia de Alba: lo que se construye por dentro es lo que después sostiene.</p>
+    <div class="grid g4" style="margin-top:32px">
+      <div class="value"><i style="background:var(--euca)"></i><h3>Calma</h3><p>Espacios amplios, ritmo pausado, colores naturales y nada que grite.</p></div>
+      <div class="value"><i style="background:var(--forest)"></i><h3>Profesionalidad</h3><p>Datos claros: colegiada 32512, formación, rigor. La calidez nunca resta seriedad.</p></div>
+      <div class="value"><i style="background:var(--llima)"></i><h3>Creatividad</h3><p>Pequeñas interacciones, trazo a mano y puntos de color que sorprenden con suavidad.</p></div>
+      <div class="value"><i style="background:var(--mel)"></i><h3>Cercanía</h3><p>Hablamos de tú, con palabras sencillas, sin tecnicismos ni juicios.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">2</span>Logotipo</p>
+    <h2>Tres propuestas de bambú</h2>
+    <p class="lead">Las tres son un dibujo de bambú con relleno, con un pequeño sol color miel como punto cálido. La web usa ahora la propuesta A; si elegís otra, se cambia en un solo archivo.</p>
+    <div class="grid g3" style="margin-top:32px">
+      <article class="logo-card"><div class="logo-stage"><div>{{SVG:tija}}</div><div>{{SVG:tija}}</div></div><div class="logo-info"><h3>A · Tallo <span class="rec">Recomendada</span></h3><p>Un tallo con nudos y hojas que crecen hacia los dos lados. Es la que mejor se lee en pequeño (favicon, avatar de Instagram) y la que más transmite crecimiento.</p></div></article>
+      <article class="logo-card"><div class="logo-stage"><div>{{SVG:a}}</div><div>{{SVG:a}}</div></div><div class="logo-info"><h3>B · La A de bambú</h3><p>Dos tallos se apoyan entre sí y forman la A de Alba, unidos por una hoja. Habla de apoyo mutuo y es más personal, aunque menos inmediata.</p></div></article>
+      <article class="logo-card"><div class="logo-stage"><div>{{SVG:arc}}</div><div>{{SVG:arc}}</div></div><div class="logo-info"><h3>C · Refugio</h3><p>El bambú dentro de un arco, que evoca una puerta o un lugar seguro. Funciona muy bien como sello en documentos y en la portada de los posts.</p></div></article>
+    </div>
+    <div class="grid g3 lockups">
+      <div class="lockup lk-cream">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
+      <div class="lockup lk-forest">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
+      <div class="lockup lk-mint">{{SVG:arc}}<div class="lk-name">Alba Peñas<small>Psicòloga · Col. 32512</small></div></div>
+    </div>
+    <ul class="rules">
+      <li>Marca horizontal (símbolo + nombre) para la cabecera web y las firmas; símbolo solo en el favicon y el avatar.</li>
+      <li>Espacio libre alrededor del símbolo: como mínimo, la anchura de una hoja.</li>
+      <li>Tamaño mínimo del símbolo: 24 px en pantalla y 10 mm impreso.</li>
+      <li>Sobre fondo bosque, el símbolo mantiene sus colores; no se invierte a blanco.</li>
+      <li>No se deforma, no se gira y no se le añaden sombras ni contornos.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">3</span>Color</p>
+    <h2>Verdes de bosque y neutros cálidos</h2>
+    <p class="lead">El verde aporta calma y crecimiento; los neutros cálidos, acogida. Sin rosas, sin naranjas y sin tonos estridentes. Los «puntos de color» se usan en pequeño: en chips, viñetas y detalles.</p>
+    <div class="grid g4" style="margin-top:32px">
+      <div class="swatch"><div class="chip-c" style="background:var(--forest);color:#fff">Principal</div><div class="sw-info"><strong>Bosque</strong><code>#2F4A3A</code><span>Títulos, botones, bandas oscuras</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--forest-2);color:#fff"></div><div class="sw-info"><strong>Hoja oscura</strong><code>#3F6B4C</code><span>Hojas del logo, estados activos</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--bamboo);color:#fff"></div><div class="sw-info"><strong>Bambú</strong><code>#6B935C</code><span>Acentos, enlaces, eyebrows</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--bamboo-l)"></div><div class="sw-info"><strong>Brote</strong><code>#8DB07A</code><span>Tallo del logo, degradados</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--sage)"></div><div class="sw-info"><strong>Salvia</strong><code>#A9C29B</code><span>Iconos y líneas suaves</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--mint)"></div><div class="sw-info"><strong>Niebla verde</strong><code>#E4EDDF</code><span>Fondos de tarjetas y etiquetas</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--cream);box-shadow:inset 0 -1px 0 var(--line)"></div><div class="sw-info"><strong>Crema</strong><code>#F7F3EA</code><span>Fondo principal de la web</span></div></div>
+      <div class="swatch"><div class="chip-c" style="background:var(--sand)"></div><div class="sw-info"><strong>Arena</strong><code>#EDE4D3</code><span>Bandas cálidas (opiniones)</span></div></div>
+    </div>
+    <h3 style="margin-top:44px">Puntos de color</h3>
+    <div class="dots">
+      <div class="dot"><i style="background:var(--mel)"></i><div>Miel<code>#D9B86A</code></div></div>
+      <div class="dot"><i style="background:var(--euca)"></i><div>Eucalipto<code>#8DBFB3</code></div></div>
+      <div class="dot"><i style="background:var(--llima)"></i><div>Lima suave<code>#C2CF7A</code></div></div>
+      <div class="dot"><i style="background:var(--argila)"></i><div>Arcilla<code>#CDB49A</code></div></div>
+      <div class="dot"><i style="background:var(--molsa)"></i><div>Musgo<code>#6F8F55</code></div></div>
+    </div>
+    <div class="ratio" aria-label="Proporción de uso del color">
+      <div style="flex:58;background:var(--cream);box-shadow:inset 0 0 0 1px var(--line)">Crema 58%</div>
+      <div style="flex:24;background:var(--forest);color:#fff">Bosque 24%</div>
+      <div style="flex:10;background:var(--mint)">Niebla 10%</div>
+      <div style="flex:5;background:var(--bamboo);color:#fff">5%</div>
+      <div style="flex:3;background:var(--mel)"></div>
+    </div>
+    <p class="foot" style="margin-top:10px">Contraste: el texto Tinta <code class="inline">#22302A</code> sobre Crema y el blanco sobre Bosque superan el nivel AA de WCAG.</p>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">4</span>Tipografía</p>
+    <h2>Cercana, sencilla y con carácter</h2>
+    <div class="grid g3" style="margin-top:28px">
+      <div class="type-card"><div class="big" style="font-family:var(--serif);font-variation-settings:'SOFT' 100">Aa</div><h3 style="font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bamboo)">Títulos · Fraunces Soft</h3><p class="small">Serif de remates suaves y redondeados (eje «Soft» al 100). Transmite calidez y oficio sin parecer antigua. En cursiva destaca una palabra clave del titular.</p></div>
+      <div class="type-card"><div class="big" style="font-family:var(--sans);font-weight:500">Aa</div><h3 style="font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bamboo)">Texto · Figtree</h3><p class="small">Sans geométrica amable, muy legible en móvil. Para párrafos, botones, formularios y menús. Pesos 400, 600 y 700.</p></div>
+      <div class="type-card"><div class="big" style="font-family:var(--hand);color:var(--bamboo)">Aa</div><h3 style="font-family:var(--sans);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bamboo)">Acento · Caveat</h3><p class="small">Letra manuscrita para firmas y notas breves («La filosofía de este espacio»). Nunca en párrafos ni en más de una línea.</p></div>
+    </div>
+    <div class="scale">
+      <div><code>H1 · 72 px</code><span style="font-family:var(--serif);font-size:clamp(2rem,1.4rem + 3vw,4.4rem);line-height:1.05;color:var(--forest);font-variation-settings:'SOFT' 100">Un espacio seguro para <em style="color:var(--bamboo);font-variation-settings:'SOFT' 100,'WONK' 1">crecer</em></span></div>
+      <div><code>H2 · 48 px</code><span style="font-family:var(--serif);font-size:clamp(1.6rem,1.3rem + 1.6vw,3rem);color:var(--forest);font-variation-settings:'SOFT' 100">Hola, soy Alba</span></div>
+      <div><code>H3 · 24 px</code><span style="font-family:var(--serif);font-size:1.5rem;color:var(--forest);font-weight:500">Terapia online</span></div>
+      <div><code>Texto · 17 px</code><span>Acompaño a niños, adolescentes, adultos y personas mayores a entender lo que sienten y a encontrar sus propias herramientas.</span></div>
+      <div><code>Etiqueta · 13 px</code><span style="font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--bamboo)">Psicóloga general sanitaria · Col. 32512</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">5</span>Fotografía</p>
+    <h2>Luz natural, naturaleza y personas reales</h2>
+    <p class="lead">Imágenes tranquilas, con verdes y luz cálida, que hablan de crecer, pausar y acompañar. Las fotos de la consulta se muestran tal cual: transmiten confianza porque son reales.</p>
+    <div class="photos" style="margin-top:28px">{{IMG:hero-bosc}}{{IMG:brots}}{{IMG:conversa}}{{IMG:calma}}{{IMG:consulta-1}}{{IMG:mans}}</div>
+    <div class="do-dont">
+      <div class="do"><h4>Sí</h4><ul><li>Naturaleza (bosque, brotes, hojas, agua en calma)</li><li>Manos, gestos y conversaciones naturales</li><li>Encuadres con espacio libre para respirar</li><li>Esquinas en arco, como una ventana o una puerta</li></ul></div>
+      <div class="dont"><h4>No</h4><ul><li>Personas llorando o con la cara entre las manos</li><li>Cerebros, puzles o divanes de clichés</li><li>Imágenes con aspecto de IA o filtros saturados</li><li>Tonos rosas, naranjas o neón</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">6</span>Tono de voz</p>
+    <h2>Habla como Alba en consulta</h2>
+    <p class="quote">«No hace falta esperar a que todo vaya muy mal para pedir ayuda.»</p>
+    <div class="voice">
+      <div><b>Tuteo cercano</b><p>«Escríbeme y lo hablamos.» En lugar de: «Contacte con nosotros».</p></div>
+      <div><b>Sin juicio</b><p>«Pedir ayuda es una forma de cuidarte.» Nunca: «Si sufres, es que algo falla en ti».</p></div>
+      <div><b>Lenguaje inclusivo y natural</b><p>«Solo o sola», «escuchado o escuchada», o fórmulas neutras, sin barras ni arrobas.</p></div>
+      <div><b>Claro y riguroso</b><p>Frases cortas, sin tecnicismos; y cuando hay datos (colegiación, formación), se dan exactos.</p></div>
+    </div>
+    <p style="margin-top:26px;color:rgba(247,243,234,.85)">Idiomas: catalán por defecto, castellano, inglés y francés. Revisar siempre la ortografía (l·l, apóstrofos, acentos) antes de publicar.</p>
+  </div>
+</section>
+
+<section class="band paper">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">7</span>Elementos gráficos y web</p>
+    <h2>Pequeñas piezas que se repiten</h2>
+    <div class="ui-row"><span class="btn">Quiero pedir cita →</span><span class="btn ghost">Conocerme</span><span style="background:var(--forest);padding:10px;border-radius:999px"><span class="btn light">Sobre fondo oscuro</span></span></div>
+    <div class="ui-row"><span class="pill on"><i style="background:var(--mel)"></i>Ansiedad</span><span class="pill"><i style="background:var(--euca)"></i>Tristeza</span><span class="pill"><i style="background:var(--llima)"></i>Agotamiento</span><span class="pill"><i style="background:var(--argila)"></i>Confusión</span><span class="pill"><i style="background:var(--molsa)"></i>Ganas de cambiar</span></div>
+    <div class="ui-row"><div class="node"><span></span><span></span><span></span><span></span></div><span class="foot">Los nudos del bambú sirven como separador y como barra de progreso (navegación lateral de la web).</span></div>
+    <ul class="rules">
+      <li>Esquinas redondeadas generosas (22–36 px) y arcos en la parte superior de las fotos destacadas.</li>
+      <li>Interacciones suaves: el contenido aparece al hacer scroll, las hojas caen al pasar el ratón por el logo y el círculo respira.</li>
+      <li>Iconos de línea de 2 px que van de semilla a árbol (niños → personas mayores).</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <p class="eyebrow"><span class="chap">8</span>Aplicaciones</p>
+    <h2>La marca en el día a día</h2>
+    <div class="apps" style="margin-top:28px">
+      <div><p class="app-label">Post de Instagram · frase</p><div class="ig">{{SVG:tija}}<h4>Pedir ayuda no es debilidad: es una forma de <em>cuidarte</em>.</h4><span class="hand">@psicologia.albap</span></div></div>
+      <div><p class="app-label">Post de Instagram · carrusel</p><div class="ig ig2">{{SVG:arc}}<div><h4 style="margin-bottom:12px">5 claves para <em>calmar</em> la ansiedad</h4><ol><li>Respira lento</li><li>Ponle nombre</li><li>Vuelve a los sentidos</li></ol></div><span class="hand" style="color:var(--bamboo)">Desliza →</span></div></div>
+      <div><p class="app-label">Tarjeta de visita · 85 × 55 mm</p>
+        <div class="card-biz card-front">{{SVG:tija}}<div class="lk-name">Alba Peñas<small>Psicologia</small></div></div>
+        <div class="card-biz card-back"><span><b>Alba Peñas Pérez</b><br>Psicòloga General Sanitària · Col. 32512</span><span>psicologia.albap@gmail.com<br>@psicologia.albap<br>Col·laboradora a Psicoparlem (Gavà) · Online</span></div>
+      </div>
+    </div>
+    <p class="foot" style="margin-top:40px">Archivos fuente en el repositorio: <code class="inline">src/assets/img/logo/</code> (SVG de las tres propuestas) y <code class="inline">src/assets/css/style.css</code> (colores y tipografías de la web).</p>
+  </div>
+</section>

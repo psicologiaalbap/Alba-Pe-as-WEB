@@ -1,0 +1,20 @@
+{
+  "_comment": "Dades generals de la web. Canvia aquí qualsevol dada i torna a fer 'npm run build'.",
+  "siteUrl": "https://www.albapenaspsicologia.com",
+  "name": "Alba Peñas Psicologia",
+  "legalName": "Alba Peñas Pérez",
+  "nif": "[NIF PENDENT]",
+  "colegiada": "32512",
+  "colegi": "Col·legi Oficial de Psicologia de Catalunya (COPC)",
+  "email": "psicologia.albap@gmail.com",
+  "phone": "",
+  "instagram": "psicologia.albap",
+  "beholdFeedId": "",
+  "centre": "Psicoparlem",
+  "centreCity": "Gavà",
+  "centreRegistry": "",
+  "languages": ["ca", "es", "en", "fr"],
+  "defaultLanguage": "ca",
+  "photoAlba": "",
+  "legalUpdated": "2026-11-08"
+}
