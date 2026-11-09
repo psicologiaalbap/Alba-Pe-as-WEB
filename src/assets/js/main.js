@@ -40,6 +40,15 @@
     a.addEventListener('mouseenter', swap); a.addEventListener('focus', swap);
   });
 
+  /* ---------- el logo porta a dalt de tot ---------- */
+  $$('[data-home-link]').forEach(a => a.addEventListener('click', e => {
+    if (a.getAttribute('href') !== '#top') return;
+    e.preventDefault();
+    if (document.body.classList.contains('menu-open')) setMenu(false);
+    scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' });
+    history.replaceState(null, '', location.pathname + location.search);
+  }));
+
   /* ---------- aparició en fer scroll ---------- */
   const io = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }), { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
   $$('.reveal, [data-grow]').forEach(el => io.observe(el));

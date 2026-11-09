@@ -128,7 +128,7 @@ ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</scri
 <body class="${bodyClass}">
 <a class="skip" href="#main">${esc(t.nav.skip)}</a>
 <header class="site-header" data-header>
-  <a class="brand" href="${homeHref}" aria-label="${esc(site.name)} · ${esc(t.nav.home)}">${LOGO}<span class="brand-name">Alba Peñas<small>${l === 'en' ? 'Psychology' : l === 'fr' ? 'Psychologie' : l === 'es' ? 'Psicología' : 'Psicologia'}</small></span></a>
+  <a class="brand" href="${isHome ? '#top' : homeHref}" data-home-link aria-label="${esc(site.name)} · ${esc(t.nav.home)}">${LOGO}<span class="brand-name">Alba Peñas<small>${l === 'en' ? 'Psychology' : l === 'fr' ? 'Psychologie' : l === 'es' ? 'Psicología' : 'Psicologia'}</small></span></a>
   <div class="header-actions">
     <nav class="lang-mini" aria-label="${esc(t.nav.language)}">${langLinks}</nav>
     <a class="btn btn-small btn-header" href="${sec('contact')}">${esc(t.nav.book)}</a>
@@ -156,7 +156,7 @@ ${body}
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div class="footer-brand">
-      <a class="brand brand-light" href="${homeHref}">${LOGO}<span class="brand-name">Alba Peñas<small>${l === 'en' ? 'Psychology' : l === 'fr' ? 'Psychologie' : l === 'es' ? 'Psicología' : 'Psicologia'}</small></span></a>
+      <a class="brand brand-light" href="${isHome ? '#top' : homeHref}" data-home-link>${LOGO}<span class="brand-name">Alba Peñas<small>${l === 'en' ? 'Psychology' : l === 'fr' ? 'Psychologie' : l === 'es' ? 'Psicología' : 'Psicologia'}</small></span></a>
       <p class="hand">${esc(t.footer.tagline)}</p>
     </div>
     <div>
