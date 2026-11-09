@@ -494,10 +494,9 @@ body:not(.is-home) main { padding-top: var(--header-h); }
 .dark-hero .site-header:not(.is-scrolled) .logo-mark .ll2, .menu-open .site-header .logo-mark .ll2, .brand-light .logo-mark .ll2 { fill: #C2CF7A; }
 .logo-mark path, .logo-mark rect { transition: fill .4s; }
 
-/* Portada amb vídeo: caixa «Com et sents» llegible sobre la llum del vídeo */
+/* Portada: caixa «Com et sents» llegible sobre la foto */
 .mood { background: rgba(31, 49, 39, .42); }
 @media (max-width: 900px) {
-  .hero-img { object-position: 18% center; }
   .hero-media::after { background: linear-gradient(180deg, rgba(31, 49, 39, .32) 0%, rgba(31, 49, 39, .5) 100%); }
   .mood { background: rgba(31, 49, 39, .5); }
 }

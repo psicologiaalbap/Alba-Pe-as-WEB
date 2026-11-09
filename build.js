@@ -192,7 +192,7 @@ function home(l) {
 
   const body = `
 <section class="hero" id="top">
-  <div class="hero-media"><video class="hero-img hero-video" muted loop playsinline preload="none" poster="${u('/assets/img/photos/hero-fulles-1600.webp')}" data-src-small="${u('/assets/video/hero-fulles-540.mp4')}" data-src-large="${u('/assets/video/hero-fulles-1080.mp4')}" aria-hidden="true"></video></div>
+  <div class="hero-media">${img(u, 'hero-bosc', '', 'hero-img', '100vw', true)}</div>
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
       <p class="kicker kicker-light"><span class="kicker-num">${MARK}</span>${esc(t.hero.kicker)}</p>
