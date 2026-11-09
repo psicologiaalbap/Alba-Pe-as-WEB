@@ -59,6 +59,13 @@
     addEventListener('scroll', update, { passive: true }); update();
   }
 
+  /* ---------- vídeo de portada (versió lleugera al mòbil; res si es demana menys moviment) ---------- */
+  const heroVideo = $('.hero-video');
+  if (heroVideo && !reduced && !(navigator.connection && navigator.connection.saveData)) {
+    heroVideo.src = innerWidth < 900 ? heroVideo.dataset.srcSmall : heroVideo.dataset.srcLarge;
+    heroVideo.play().catch(() => {});
+  }
+
   /* ---------- parallax hero ---------- */
   const heroImg = $('.hero-img');
   if (heroImg && !reduced) addEventListener('scroll', () => { if (scrollY < innerHeight) heroImg.style.setProperty('--parallax', `${scrollY * 0.25}px`); }, { passive: true });

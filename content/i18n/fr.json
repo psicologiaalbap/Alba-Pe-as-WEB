@@ -55,7 +55,7 @@
     "title": "Une thérapie individuelle, près de chez vous ou depuis chez vous",
     "lead": "Chaque séance dure une heure. Vous choisissez la modalité dans laquelle vous vous sentez le plus à l'aise.",
     "cards": [
-      { "tag": "En cabinet", "title": "À Gavà", "text": "Je suis psychologue collaboratrice au centre Psicoparlem de Gavà, un lieu calme et chaleureux pensé pour la thérapie. Je vous enverrai l'adresse lors de la prise de rendez-vous.", "img": "conversa" },
+      { "tag": "En cabinet", "title": "À Gavà", "text": "Je suis psychologue collaboratrice au centre Psicoparlem de Gavà, un lieu calme et chaleureux pensé pour la thérapie. Je vous enverrai l'adresse lors de la prise de rendez-vous.", "img": "consulta-2" },
       { "tag": "En ligne", "title": "Où que vous soyez", "text": "Des séances en visioconférence, avec la même proximité et la même confidentialité qu'en cabinet. Idéal si vous habitez loin, manquez de temps ou vous sentez mieux chez vous.", "img": "online" }
     ],
     "whoTitle": "Pour qui",
@@ -150,7 +150,7 @@
   },
   "contact": {
     "kicker": "Contact",
-    "title": "On en parle ?",
+    "title": "Commençons quand vous le souhaitez",
     "lead": "Écrivez-moi et je vous appellerai pour vous expliquer ma façon de travailler et trouver un créneau pour la première séance.",
     "name": "Nom", "email": "E-mail", "phone": "Téléphone (facultatif)",
     "mode": "Modalité préférée", "modeOptions": ["En cabinet (Gavà)", "En ligne", "Je ne sais pas encore"],

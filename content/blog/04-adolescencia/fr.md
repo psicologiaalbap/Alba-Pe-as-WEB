@@ -2,7 +2,7 @@
 title: "Adolescence : accompagner sans perdre le lien"
 slug: adolescence-accompagner
 description: L'adolescence est une période de changements intenses pour toute la famille. Quelques clés pour comprendre ce que vivent les adolescents, comment préserver le lien et quand la thérapie peut aider.
-alt: Groupe de jeunes assis ensemble face au paysage
+alt: Groupe de jeunes assis ensemble et souriants
 ---
 *« Avant, il me racontait tout, et maintenant il me parle à peine. »* C'est l'une des phrases que j'entends le plus souvent de la part des parents. L'adolescence est une période de **grands changements physiques, émotionnels et sociaux**, et il est normal que la relation se transforme aussi.
 

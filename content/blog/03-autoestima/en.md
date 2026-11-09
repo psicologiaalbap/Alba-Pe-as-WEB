@@ -2,7 +2,7 @@
 title: "Self-esteem: learning to speak to yourself more kindly"
 slug: self-esteem-speak-to-yourself-kindly
 description: The way you talk to yourself shapes how you feel. Discover what self-esteem really is and three simple exercises to build a kinder relationship with yourself.
-alt: Small tree in a pot against a dark green background
+alt: Small plant growing in a pot
 ---
 If a friend told you *"I'm useless"*, you'd probably answer with kindness. But when we say it to ourselves, we often believe it without question. Self-esteem has a lot to do with **the inner voice** that accompanies us every day.
 

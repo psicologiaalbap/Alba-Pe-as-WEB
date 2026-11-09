@@ -2,7 +2,7 @@
 title: "Autoestima: aprendre a parlar-te amb més amabilitat"
 slug: autoestima-parlar-te-amb-amabilitat
 description: La manera com et parles influeix en com et sents. Descobreix què és realment l'autoestima i tres exercicis senzills per cultivar una relació més amable amb tu.
-alt: Petit arbre en un test sobre fons verd fosc
+alt: Planta petita creixent en un test
 ---
 Si una amiga et digués *«no serveixo per a res»*, segurament li respondries amb afecte. Però quan som nosaltres qui ens ho diem, sovint ens ho creiem sense discutir-ho. L'autoestima té molt a veure amb **la veu interior** que ens acompanya cada dia.
 

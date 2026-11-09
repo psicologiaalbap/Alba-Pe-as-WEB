@@ -2,7 +2,7 @@
 title: "Autoestima: aprender a hablarte con más amabilidad"
 slug: autoestima-hablarte-con-amabilidad
 description: La forma en que te hablas influye en cómo te sientes. Descubre qué es realmente la autoestima y tres ejercicios sencillos para cultivar una relación más amable contigo.
-alt: Pequeño árbol en una maceta sobre fondo verde oscuro
+alt: Pequeña planta creciendo en una maceta
 ---
 Si una amiga te dijera *«no sirvo para nada»*, seguramente le responderías con cariño. Pero cuando somos nosotros quienes nos lo decimos, a menudo nos lo creemos sin discutirlo. La autoestima tiene mucho que ver con **la voz interior** que nos acompaña cada día.
 

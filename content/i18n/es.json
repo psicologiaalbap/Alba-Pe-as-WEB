@@ -55,7 +55,7 @@
     "title": "Terapia individual, cerca de ti o desde casa",
     "lead": "Cada sesión dura una hora. Tú eliges la modalidad con la que te sientas más cómodo o cómoda.",
     "cards": [
-      { "tag": "Presencial", "title": "En Gavà", "text": "Soy psicóloga colaboradora en el centro Psicoparlem de Gavà, un espacio tranquilo y acogedor pensado para la terapia. Te enviaré la dirección cuando concertemos la cita.", "img": "conversa" },
+      { "tag": "Presencial", "title": "En Gavà", "text": "Soy psicóloga colaboradora en el centro Psicoparlem de Gavà, un espacio tranquilo y acogedor pensado para la terapia. Te enviaré la dirección cuando concertemos la cita.", "img": "consulta-2" },
       { "tag": "Online", "title": "Desde donde estés", "text": "Sesiones por videollamada, con la misma cercanía y confidencialidad que en consulta. Ideal si vives lejos, tienes poco tiempo o te sientes mejor en casa.", "img": "online" }
     ],
     "whoTitle": "Para quién",
@@ -149,7 +149,7 @@
   },
   "contact": {
     "kicker": "Contacto",
-    "title": "¿Hablamos?",
+    "title": "Empezamos cuando quieras",
     "lead": "Escríbeme y te llamaré para explicarte cómo trabajo y encontrar un horario para la primera sesión.",
     "name": "Nombre", "email": "Correo electrónico", "phone": "Teléfono (opcional)",
     "mode": "Modalidad preferida", "modeOptions": ["Presencial (Gavà)", "Online", "Aún no lo sé"],

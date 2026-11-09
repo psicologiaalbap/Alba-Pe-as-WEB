@@ -2,7 +2,7 @@
 title: "Adolescencia: cómo acompañar sin perder la conexión"
 slug: adolescencia-como-acompanar
 description: La adolescencia es una etapa de cambios intensos para toda la familia. Algunas claves para entender qué viven los adolescentes, cómo mantener el vínculo y cuándo puede ayudar la terapia.
-alt: Grupo de jóvenes sentados juntos mirando el paisaje
+alt: Grupo de jóvenes sentados juntos y sonriendo
 ---
 *«Antes me lo contaba todo y ahora casi no me habla.»* Es una de las frases que más escucho de padres y madres. La adolescencia es una etapa de **grandes cambios físicos, emocionales y sociales**, y es normal que la relación también se transforme.
 

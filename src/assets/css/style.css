@@ -169,7 +169,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .hero { position: relative; min-height: 100svh; display: flex; align-items: center; color: #fff; padding: calc(var(--header-h) + 40px) 0 90px; overflow: hidden; isolation: isolate; }
 .hero-media { position: absolute; inset: 0; z-index: -1; }
 .hero-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(31, 49, 39, .62) 0%, rgba(31, 49, 39, .32) 45%, rgba(31, 49, 39, 0) 80%), linear-gradient(0deg, rgba(31, 49, 39, .3), transparent 35%); }
-.hero-img { width: 100%; height: 115%; object-fit: cover; transform: translateY(var(--parallax, 0)); will-change: transform; }
+.hero-img { width: 100%; height: 115%; object-fit: cover; display: block; transform: translateY(var(--parallax, 0)); will-change: transform; }
 .hero-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: clamp(32px, 5vw, 80px); align-items: end; }
 .hero h1 { color: #fff; margin-bottom: .35em; text-shadow: 0 2px 24px rgba(31, 49, 39, .35); }
 .hero h1 em { color: var(--dot-3); }
@@ -302,7 +302,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
 .reviews { background: var(--sand); overflow: hidden; }
 .carousel { position: relative; max-width: 900px; margin-inline: auto; }
 .carousel-track { display: grid; }
-.review { grid-area: 1 / 1; margin: 0; background: var(--paper); border-radius: var(--radius-l); padding: clamp(28px, 5vw, 56px); box-shadow: var(--shadow); opacity: 0; transform: translateX(30px) rotate(1deg); transition: opacity .6s var(--ease), transform .7s var(--ease); pointer-events: none; position: relative; }
+.review { grid-area: 1 / 1; display: flex; flex-direction: column; justify-content: center; margin: 0; background: var(--paper); border-radius: var(--radius-l); padding: clamp(28px, 5vw, 56px); box-shadow: var(--shadow); opacity: 0; transform: translateX(30px) rotate(1deg); transition: opacity .6s var(--ease), transform .7s var(--ease); pointer-events: none; position: relative; }
 .review.is-active { opacity: 1; transform: none; pointer-events: auto; }
 .review-mark { position: absolute; top: -10px; left: 28px; font-family: var(--serif); font-size: 7rem; line-height: 1; color: var(--dot-1); }
 .review blockquote { margin: 0; }
@@ -493,3 +493,16 @@ body:not(.is-home) main { padding-top: var(--header-h); }
 .dark-hero .site-header:not(.is-scrolled) .logo-mark .ll, .menu-open .site-header .logo-mark .ll, .brand-light .logo-mark .ll { fill: #E4EDDF; }
 .dark-hero .site-header:not(.is-scrolled) .logo-mark .ll2, .menu-open .site-header .logo-mark .ll2, .brand-light .logo-mark .ll2 { fill: #C2CF7A; }
 .logo-mark path, .logo-mark rect { transition: fill .4s; }
+
+/* Portada amb vídeo: caixa «Com et sents» llegible sobre la llum del vídeo */
+.mood { background: rgba(31, 49, 39, .42); }
+@media (max-width: 900px) {
+  .hero-img { object-position: 18% center; }
+  .hero-media::after { background: linear-gradient(180deg, rgba(31, 49, 39, .32) 0%, rgba(31, 49, 39, .5) 100%); }
+  .mood { background: rgba(31, 49, 39, .5); }
+}
+/* Tauleta: targetes en dues columnes */
+@media (min-width: 600px) and (max-width: 900px) {
+  .mode-cards, .post-grid, .post-grid--2 { grid-template-columns: repeat(2, 1fr); }
+  .about-visual { max-width: 360px; margin-inline: auto; }
+}

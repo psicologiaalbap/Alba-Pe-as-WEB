@@ -2,7 +2,7 @@
 title: "Ansietat: què és i cinc estratègies per gestionar-la"
 slug: ansietat-que-es-estrategies
 description: L'ansietat és una resposta natural del cos, però quan es fa massa intensa ens limita. T'explico per què apareix i cinc estratègies pràctiques per calmar-la.
-alt: Mà en posició de meditació, símbol de calma
+alt: Persona escrivint en una llibreta al costat d'una tassa
 ---
 L'ansietat no és la teva enemiga. És un **sistema d'alarma** que el cos activa per protegir-nos davant d'un perill. El problema arriba quan l'alarma sona massa sovint, massa fort o sense un perill real a la vista.
 

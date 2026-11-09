@@ -2,7 +2,7 @@
 title: "Adolescence: how to support your teen without losing connection"
 slug: adolescence-supporting-teens
 description: Adolescence is a time of intense change for the whole family. Some keys to understanding what teenagers are going through, how to keep the bond and when therapy can help.
-alt: Group of young people sitting together looking at the view
+alt: Group of young people sitting together and smiling
 ---
 *"They used to tell me everything, and now they barely talk to me."* It's one of the things I hear most often from parents. Adolescence is a time of **major physical, emotional and social change**, and it's natural for the relationship to change too.
 

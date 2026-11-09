@@ -2,7 +2,7 @@
 title: "Anxiety: what it is and five strategies to manage it"
 slug: anxiety-what-it-is-strategies
 description: Anxiety is a natural response of the body, but when it becomes too intense it holds us back. Here's why it appears and five practical strategies to calm it.
-alt: Hand in a meditation pose, a symbol of calm
+alt: Person writing in a notebook next to a mug
 ---
 Anxiety is not your enemy. It's an **alarm system** your body switches on to protect you from danger. The problem comes when the alarm goes off too often, too loudly or with no real danger in sight.
 

@@ -2,7 +2,7 @@
 title: "Adolescència: com acompanyar sense perdre la connexió"
 slug: adolescencia-com-acompanyar
 description: L'adolescència és una etapa de canvis intensos per a tota la família. Algunes claus per entendre què viuen els adolescents i com mantenir el vincle, i quan pot ajudar la teràpia.
-alt: Grup de joves asseguts junts mirant el paisatge
+alt: Grup de joves asseguts junts i somrient
 ---
 *«Abans m'ho explicava tot i ara gairebé no em parla.»* És una de les frases que més sento de pares i mares. L'adolescència és una etapa de **grans canvis físics, emocionals i socials**, i és normal que la relació també es transformi.
 

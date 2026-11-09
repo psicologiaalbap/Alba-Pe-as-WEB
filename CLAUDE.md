@@ -54,3 +54,9 @@ Web estàtica i multilingüe (català per defecte, castellà, anglès i francès
 - Domini: quan es compri, canvia `siteUrl` a `site.json`.
 - Número de registre sanitari del centre Psicoparlem (`centreRegistry`), si el centre vol que hi aparegui.
 - Feed d'Instagram: crea un feed a behold.so i posa'n l'ID a `beholdFeedId`.
+
+## Notes de disseny recents
+- La portada fa servir un vídeo (`src/assets/video/hero-fulles-*.mp4`, Mixkit, llicència gratuïta) amb una imatge fixa (`hero-fulles`) mentre carrega o si l'usuari demana menys moviment. Al mòbil es carrega la versió de 540 px.
+- A les fotos de la consulta s'han difuminat cartells, logos, diplomes i dibuixos. Si n'afegeixes de noves, fes el mateix.
+- No facis servir fotos de persones que es puguin confondre amb Alba.
+- Contacte: no facis servir «Parlem?» ni «¿Hablamos?» (és la frase del centre).

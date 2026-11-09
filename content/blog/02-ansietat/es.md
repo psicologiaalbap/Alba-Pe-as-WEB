@@ -2,7 +2,7 @@
 title: "Ansiedad: qué es y cinco estrategias para gestionarla"
 slug: ansiedad-que-es-estrategias
 description: La ansiedad es una respuesta natural del cuerpo, pero cuando se vuelve demasiado intensa nos limita. Te explico por qué aparece y cinco estrategias prácticas para calmarla.
-alt: Mano en posición de meditación, símbolo de calma
+alt: Persona escribiendo en una libreta junto a una taza
 ---
 La ansiedad no es tu enemiga. Es un **sistema de alarma** que el cuerpo activa para protegernos ante un peligro. El problema llega cuando la alarma suena demasiado a menudo, demasiado fuerte o sin un peligro real a la vista.
 

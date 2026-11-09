@@ -2,7 +2,7 @@
 title: "Estime de soi : apprendre à se parler avec plus de douceur"
 slug: estime-de-soi-se-parler-avec-douceur
 description: La façon dont vous vous parlez influence ce que vous ressentez. Découvrez ce qu'est vraiment l'estime de soi et trois exercices simples pour cultiver une relation plus bienveillante avec vous-même.
-alt: Petit arbre en pot sur fond vert foncé
+alt: Petite plante qui pousse dans un pot
 ---
 Si une amie vous disait *« je ne suis bonne à rien »*, vous lui répondriez sûrement avec tendresse. Mais lorsque c'est nous qui nous le disons, nous y croyons souvent sans discuter. L'estime de soi est étroitement liée à **la voix intérieure** qui nous accompagne chaque jour.
 

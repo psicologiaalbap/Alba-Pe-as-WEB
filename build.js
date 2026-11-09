@@ -88,7 +88,7 @@ const img = (u, name, alt, cls = '', sizes = '(min-width: 900px) 50vw, 100vw', e
   `<img class="${cls}" src="${u(`/assets/img/${folder}/${name}-800.webp`)}" srcset="${u(`/assets/img/${folder}/${name}-800.webp`)} 800w, ${u(`/assets/img/${folder}/${name}-1600.webp`)} 1600w" sizes="${sizes}" alt="${esc(alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 
 const SECTIONS = ['about', 'services', 'areas', 'process', 'space', 'breathe', 'reviews', 'blog', 'faq', 'contact'];
-const MENU_IMG = { about: 'brots', services: 'conversa', areas: 'fulles', process: 'pont', space: 'consulta-1', breathe: 'llac', reviews: 'mans', blog: 'diari', faq: 'horitzo', contact: 'online' };
+const MENU_IMG = { about: 'brots', services: 'consulta-2', areas: 'fulles', process: 'pont', space: 'consulta-1', breathe: 'llac', reviews: 'mans', blog: 'diari', faq: 'horitzo', contact: 'online' };
 
 /* ---------- layout ---------- */
 function layout({ l, current, title, description, alternates, body, jsonld = [], ogImage, bodyClass = '', isHome = false }) {
@@ -192,7 +192,7 @@ function home(l) {
 
   const body = `
 <section class="hero" id="top">
-  <div class="hero-media">${img(u, 'hero-turons', '', 'hero-img', '100vw', true)}</div>
+  <div class="hero-media"><video class="hero-img hero-video" muted loop playsinline preload="none" poster="${u('/assets/img/photos/hero-fulles-1600.webp')}" data-src-small="${u('/assets/video/hero-fulles-540.mp4')}" data-src-large="${u('/assets/video/hero-fulles-1080.mp4')}" aria-hidden="true"></video></div>
   <div class="wrap hero-grid">
     <div class="hero-copy reveal">
       <p class="kicker kicker-light"><span class="kicker-num">${MARK}</span>${esc(t.hero.kicker)}</p>
@@ -240,7 +240,7 @@ function home(l) {
     <div class="section-head">${kicker(t.services.kicker, '02')}<h2 class="reveal">${esc(t.services.title)}</h2><p class="lead reveal">${esc(t.services.lead)}</p></div>
     <div class="mode-cards">${t.services.cards.map(c => `
       <article class="mode-card reveal" data-tilt>
-        <div class="mode-media">${img(u, c.img, '', '', '(min-width: 900px) 45vw, 100vw')}</div>
+        <div class="mode-media">${img(u, c.img, '', '', '(min-width: 900px) 45vw, 100vw', false, c.img.startsWith('consulta') ? 'consulta' : 'photos')}</div>
         <div class="mode-body"><span class="tag">${esc(c.tag)}</span><h3>${esc(c.title)}</h3><p>${esc(c.text)}</p></div>
       </article>`).join('')}
     </div>
@@ -330,7 +330,7 @@ function home(l) {
     </div>
     <div class="insta-card reveal" data-insta>
       <div class="insta-head"><span class="insta-avatar">${LOGO}</span><div><strong>@${site.instagram}</strong><small>Alba Peñas · ${esc(t.footer.role)}</small></div></div>
-      <div class="insta-grid-ph">${['brots', 'calma', 'diari', 'llac', 'arbre', 'mans'].map(n => `<span>${img(u, n, '', '', '200px')}</span>`).join('')}</div>
+      <div class="insta-grid-ph">${['brots', 'planteta', 'diari', 'llac', 'fulles', 'mans'].map(n => `<span>${img(u, n, '', '', '200px')}</span>`).join('')}</div>
       ${site.beholdFeedId ? `<button type="button" class="btn btn-small" data-insta-load>${esc(t.instagram.load)}</button><p class="note">${esc(t.instagram.consent)}</p>` : ''}
     </div>
   </div>

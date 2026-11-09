@@ -2,7 +2,7 @@
 title: "Anxiété : ce que c'est et cinq stratégies pour la gérer"
 slug: anxiete-strategies
 description: L'anxiété est une réaction naturelle du corps, mais lorsqu'elle devient trop intense, elle nous limite. Je vous explique pourquoi elle apparaît et cinq stratégies pratiques pour l'apaiser.
-alt: Main en position de méditation, symbole de calme
+alt: Personne écrivant dans un carnet à côté d'une tasse
 ---
 L'anxiété n'est pas votre ennemie. C'est un **système d'alarme** que le corps active pour nous protéger d'un danger. Le problème survient lorsque l'alarme sonne trop souvent, trop fort ou sans danger réel en vue.
 

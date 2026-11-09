@@ -55,7 +55,7 @@
     "title": "Individual therapy, close to you or from home",
     "lead": "Each session lasts one hour. You choose the format that feels most comfortable for you.",
     "cards": [
-      { "tag": "In person", "title": "In Gavà", "text": "I work as an associate psychologist at the Psicoparlem centre in Gavà, a calm and welcoming space designed for therapy. I'll send you the address when we book your appointment.", "img": "conversa" },
+      { "tag": "In person", "title": "In Gavà", "text": "I work as an associate psychologist at the Psicoparlem centre in Gavà, a calm and welcoming space designed for therapy. I'll send you the address when we book your appointment.", "img": "consulta-2" },
       { "tag": "Online", "title": "Wherever you are", "text": "Video sessions with the same warmth and confidentiality as in person. Ideal if you live far away, are short on time or simply feel better at home.", "img": "online" }
     ],
     "whoTitle": "Who I work with",
@@ -150,7 +150,7 @@
   },
   "contact": {
     "kicker": "Contact",
-    "title": "Shall we talk?",
+    "title": "We can start whenever you're ready",
     "lead": "Write to me and I'll call you to explain how I work and find a time for your first session.",
     "name": "Name", "email": "Email", "phone": "Phone (optional)",
     "mode": "Preferred format", "modeOptions": ["In person (Gavà)", "Online", "Not sure yet"],

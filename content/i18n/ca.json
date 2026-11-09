@@ -55,7 +55,7 @@
     "title": "Teràpia individual, a prop teu o des de casa",
     "lead": "Cada sessió dura una hora. Tu tries la modalitat que et faci sentir més còmode o còmoda.",
     "cards": [
-      { "tag": "Presencial", "title": "A Gavà", "text": "Sóc psicòloga col·laboradora al centre Psicoparlem de Gavà, un espai tranquil i acollidor pensat per a la teràpia. T'enviaré l'adreça quan concertem la cita.", "img": "conversa" },
+      { "tag": "Presencial", "title": "A Gavà", "text": "Sóc psicòloga col·laboradora al centre Psicoparlem de Gavà, un espai tranquil i acollidor pensat per a la teràpia. T'enviaré l'adreça quan concertem la cita.", "img": "consulta-2" },
       { "tag": "Online", "title": "Des d'on siguis", "text": "Sessions per videotrucada, amb la mateixa proximitat i confidencialitat que a la consulta. Ideal si vius lluny, tens poc temps o et sents millor a casa.", "img": "online" }
     ],
     "whoTitle": "Per a qui",
@@ -149,7 +149,7 @@
   },
   "contact": {
     "kicker": "Contacte",
-    "title": "Parlem?",
+    "title": "Comencem quan vulguis",
     "lead": "Escriu-me i et trucaré per explicar-te com treballo i trobar un horari per a la primera sessió.",
     "name": "Nom", "email": "Correu electrònic", "phone": "Telèfon (opcional)",
     "mode": "Modalitat preferida", "modeOptions": ["Presencial (Gavà)", "Online", "Encara no ho sé"],
