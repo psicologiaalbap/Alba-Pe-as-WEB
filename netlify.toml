@@ -1,6 +1,7 @@
 [build]
-  command = "npm run build"
-  publish = "dist"
+  # La web publicada es la carpeta site/ (HTML ya generado). No hace falta compilar.
+  command = ""
+  publish = "site"
 
 [build.environment]
   NODE_VERSION = "20"
