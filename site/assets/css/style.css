@@ -840,3 +840,18 @@ details[open] .faq-ico::before, details[open] .faq-ico::after { background: var(
 
 /* Instagram: sin fotos de muestra que no son de Alba */
 .insta-grid-ph { display: none !important; }
+
+/* Idiomas siempre visibles arriba, también en móvil */
+@media (max-width: 900px) {
+  .lang-mini { display: flex !important; font-size: .72rem; gap: 0; }
+  .lang-mini a { padding: .3em .38em; }
+  .header-actions { gap: 6px; }
+}
+@media (max-width: 420px) {
+  .menu-btn__label { display: none; }
+  .brand-name { font-size: 1.3rem; }
+}
+@media (max-width: 360px) {
+  .brand-name { font-size: 1.15rem; white-space: nowrap; }
+  .lang-mini a { padding: .3em .28em; }
+}
