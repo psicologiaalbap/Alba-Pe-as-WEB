@@ -1,5 +1,7 @@
 # Web d'Alba Peñas Psicologia: instruccions per a Claude
 
+> **Important (desembre 2026):** la web publicada ara és la carpeta `site/`, amb l'HTML ja generat i adaptat al manual de marca (verds matcha, oliva i pàl·lid). Netlify publica `site/` directament, sense `npm run build`. Els canvis de text i fotos es fan directament als HTML de `site/` (els 4 idiomes: `site/index.html` en català, `site/es/`, `site/en/`, `site/fr/`), i els estils a `site/assets/css/style.css`. El generador antic (`build.js`, `content/`, `src/`) ja no reflecteix la web actual i es conserva només com a referència.
+
 Web estàtica i multilingüe (català per defecte, castellà, anglès i francès) per a la psicòloga **Alba Peñas Pérez** (Psicòloga General Sanitària, Col. 32512, COPC). Es publica a **Netlify** a partir d'aquest repositori. Alba et donarà instruccions en castellà o en català: respon-li en el mateix idioma, amb paraules senzilles i sense tecnicismes.
 
 ## Ordres
@@ -57,6 +59,8 @@ Web estàtica i multilingüe (català per defecte, castellà, anglès i francès
 
 ## Notes de disseny recents
 - La portada fa servir la foto del camí del bosc (`hero-bosc`), amb una capa fosca suau només on hi ha el text. Es va provar un vídeo i Alba va preferir aquesta foto.
-- A les fotos de la consulta s'han difuminat cartells, logos, diplomes i dibuixos. Si n'afegeixes de noves, fes el mateix.
+- Alba va demanar (desembre 2026) que les fotos de la consulta NO estiguin difuminades: es fan servir les originals.
+- Foto d'Alba a «Sobre mi»: `site/assets/img/alba/alba-retrat-*.webp`, retallada just on comencen els dits, cantonades suaus (20 px).
+- El menú no mostra fotos ni la frase del bambú. El peu no porta frase sota el nom.
 - No facis servir fotos de persones que es puguin confondre amb Alba.
 - Contacte: no facis servir «Parlem?» ni «¿Hablamos?» (és la frase del centre).
