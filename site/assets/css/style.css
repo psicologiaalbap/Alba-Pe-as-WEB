@@ -837,3 +837,6 @@ details[open] .faq-ico::before, details[open] .faq-ico::after { background: var(
 @media (max-width: 600px) { .about-visual .about-photo { max-width: 280px; } }
 .menu-preview { display: none !important; }
 .menu-inner { align-items: center; }
+
+/* Instagram: sin fotos de muestra que no son de Alba */
+.insta-grid-ph { display: none !important; }
