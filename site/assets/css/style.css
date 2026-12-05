@@ -855,3 +855,5 @@ details[open] .faq-ico::before, details[open] .faq-ico::after { background: var(
   .brand-name { font-size: 1.15rem; white-space: nowrap; }
   .lang-mini a { padding: .3em .28em; }
 }
+.form-legal { font-size: .78rem; line-height: 1.45; opacity: .75; margin: 6px 0 14px; }
+.form-legal a { color: inherit; }
